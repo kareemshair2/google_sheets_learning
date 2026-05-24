@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التنسيق في Google Sheets - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="2">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">التنسيق في Google Sheets</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          30 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          beginner
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          3 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور الثاني: Formatting (التنسيق) في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">2.1</span>مقدمة</h2>
+<p>التنسيق هو فن جعل بياناتك ليست فقط مقروءة وواضحة، بل أيضًا جذابة ومفهومة بصريًا. في Google Sheets، لا يقتصر التنسيق على الجماليات فحسب، بل يلعب دورًا حاسمًا في إبراز المعلومات الهامة، تسهيل التحليل، وتحسين تجربة المستخدم. ستتعلم في هذا المحور كيفية استخدام أدوات التنسيق المختلفة لتحويل بياناتك الأولية إلى تقارير احترافية ولوحات معلومات فعالة.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">2.2</span>1. تنسيق الخطوط والنصوص</h2>
+<p>تغيير مظهر النص هو أحد أبسط وأكثر أشكال التنسيق شيوعًا، ولكنه فعال للغاية في تحسين وضوح البيانات.</p>
+<h3 class="subsection-title">1.1 أنواع الخطوط والأحجام (Fonts and Sizes)</h3>
+<ul class="content-list">
+<li>  <strong>تغيير نوع الخط:</strong> يمكنك اختيار خطوط مختلفة من القائمة المنسدلة للخطوط في شريط الأدوات. اختر خطوطًا واضحة وسهلة القراءة.</li>
+<li>  <strong>تغيير حجم الخط:</strong> لزيادة أو تقليل حجم النص، استخدم أداة حجم الخط. الأحجام الأكبر غالبًا ما تستخدم للعناوين، بينما الأحجام الأصغر للتفاصيل.</li>
+</ul>
+<h3 class="subsection-title">1.2 أنماط الخطوط (Font Styles)</h3>
+<ul class="content-list">
+<li>  <strong>غامق (Bold):</strong> لجعل النص أكثر بروزًا، استخدم أيقونة <strong>B</strong>.</li>
+<li>  <strong>مائل (Italic):</strong> لإبراز نص معين أو للإشارة إلى اقتباس، استخدم أيقونة <em>I</em>.</li>
+<li>  <strong>تسطير (Underline):</strong> لوضع خط تحت النص، استخدم أيقونة U.</li>
+<li>  <strong>لون النص (Text Color):</strong> لتغيير لون النص، استخدم أيقونة A مع شريط اللون. اختر ألوانًا تتباين جيدًا مع لون الخلفية.</li>
+</ul>
+<h3 class="subsection-title">1.3 المحاذاة والاتجاه (Alignment and Orientation)</h3>
+<ul class="content-list">
+<li>  <strong>المحاذاة الأفقية:</strong></li>
+<li>  <strong>محاذاة لليسار (Left Align):</strong> للنصوص عادةً.</li>
+<li>  <strong>توسيط (Center Align):</strong> للعناوين أو الأرقام في الجداول.</li>
+<li>  <strong>محاذاة لليمين (Right Align):</strong> للأرقام عادةً.</li>
+<li>  <strong>المحاذاة العمودية:</strong></li>
+<li>  <strong>أعلى (Top Align):</strong> يضع النص في الجزء العلوي من الخلية.</li>
+<li>  <strong>وسط (Middle Align):</strong> يضع النص في منتصف الخلية عموديًا.</li>
+<li>  <strong>أسفل (Bottom Align):</strong> يضع النص في الجزء السفلي من الخلية.</li>
+<li>  <strong>التفاف النص (Text Wrapping):</strong> إذا كان النص أطول من عرض الخلية، يمكنك استخدام هذه الميزة لجعله يلتف داخل الخلية بدلاً من أن يمتد خارجها. الخيارات هي: تجاوز (Overflow)، التفاف (Wrap)، قص (Clip).</li>
+<li>  <strong>تدوير النص (Text Rotation):</strong> لتدوير النص بزاوية معينة، وهو مفيد للعناوين الطويلة في الأعمدة الضيقة.</li>
+</ul>
+<h2 class="section-title" id="section-11"><span class="section-number">2.6</span>2. تنسيق الأرقام والعملات والتواريخ</h2>
+<p>تنسيق الأرقام بشكل صحيح أمر بالغ الأهمية لسهولة القراءة والدقة.</p>
+<h3 class="subsection-title">2.1 تنسيق الأرقام العامة (General Number Formatting)</h3>
+<ul class="content-list">
+<li>  <strong>رقم (Number):</strong> يعرض الأرقام مع فاصل الآلاف (إن وجد) وعدد محدد من المنازل العشرية.</li>
+<li>  <strong>عملة (Currency):</strong> يعرض الأرقام كقيم عملة، مع رمز العملة وفاصل الآلاف والمنازل العشرية.</li>
+<li>  <strong>نسبة مئوية (Percent):</strong> يحول الرقم إلى نسبة مئوية ويضيف رمز النسبة المئوية (%).</li>
+<li>  <strong>علمي (Scientific):</strong> يستخدم للقيم الكبيرة جدًا أو الصغيرة جدًا.</li>
+</ul>
+<h3 class="subsection-title">2.2 تنسيق التواريخ والأوقات (Date and Time Formatting)</h3>
+<ul class="content-list">
+<li>  <strong>تاريخ (Date):</strong> يعرض التواريخ بتنسيقات مختلفة (مثل DD/MM/YYYY أو Month DD, YYYY).</li>
+<li>  <strong>وقت (Time):</strong> يعرض الأوقات بتنسيقات مختلفة (مثل HH:MM:SS).</li>
+<li>  <strong>تاريخ ووقت (Date Time):</strong> يجمع بين تنسيقات التاريخ والوقت.</li>
+<li>  <strong>مدة (Duration):</strong> لعرض الفترات الزمنية (مثل ساعات:دقائق:ثواني).</li>
+</ul>
+<h3 class="subsection-title">2.3 زيادة/تقليل المنازل العشرية (Increase/Decrease Decimal Places)</h3>
+<p>يمكنك التحكم في عدد المنازل العشرية المعروضة للأرقام باستخدام الأيقونات المخصصة في شريط الأدوات.</p>
+<h2 class="section-title" id="section-19"><span class="section-number">2.10</span>3. تنسيق الخلايا والحدود والخلفيات</h2>
+<p>هذه الأدوات تساعد في تنظيم البيانات بصريًا وإنشاء فواصل واضحة.</p>
+<h3 class="subsection-title">3.1 لون التعبئة (Fill Color)</h3>
+<p>لتغيير لون خلفية الخلية، استخدم أيقونة دلو الطلاء. يمكن أن يساعد استخدام الألوان في تجميع البيانات ذات الصلة أو إبراز الصفوف/الأعمدة الهامة.</p>
+<h3 class="subsection-title">3.2 الحدود (Borders)</h3>
+<ul class="content-list">
+<li>  <strong>إضافة حدود:</strong> يمكنك إضافة حدود حول الخلايا أو نطاقات الخلايا باستخدام أداة الحدود. يمكنك اختيار نمط الخط، سمكه، ولونه.</li>
+<li>  <strong>أنواع الحدود:</strong> حدود خارجية، حدود داخلية، حدود لجميع الخلايا، إلخ.</li>
+</ul>
+<h3 class="subsection-title">3.3 دمج الخلايا (Merge Cells)</h3>
+<p>لدمج خليتين أو أكثر في خلية واحدة أكبر. غالبًا ما يستخدم للعناوين التي تمتد عبر عدة أعمدة.</p>
+<h2 class="section-title" id="section-27"><span class="section-number">2.14</span>4. نسخ التنسيق (Paint Format)</h2>
+<p>هذه الأداة توفر الكثير من الوقت. تسمح لك بنسخ التنسيق من خلية أو نطاق معين وتطبيقه على خلية أو نطاق آخر دون نسخ المحتوى.</p>
+<p class="highlight-text"><strong>كيفية الاستخدام:</strong></p>
+<ol class="content-list">
+<li> حدد الخلية أو النطاق الذي يحتوي على التنسيق الذي تريد نسخه.</li>
+<li> انقر على أيقونة "نسخ التنسيق" (الفرشاة) في شريط الأدوات.</li>
+<li> انقر على الخلية أو اسحب لتحديد النطاق الذي تريد تطبيق التنسيق عليه.</li>
+</ol>
+<h2 class="section-title" id="section-31"><span class="section-number">2.15</span>5. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: تنسيق جدول بيانات بسيط</strong></p>
+<p>لنفترض أن لديك جدول بيانات يحتوي على بيانات مبيعات. قم بتطبيق التنسيقات التالية:</p>
+<ol class="content-list">
+<li> اجعل عنوان الجدول (الخلية A1) بخط غامق، حجم 14، ومحاذاة للوسط، ولون تعبئة أزرق فاتح.</li>
+<li> اجعل رؤوس الأعمدة (مثل A2:D2) بخط غامق، ولون تعبئة رمادي فاتح.</li>
+<li> قم بتنسيق عمود "المبيعات" كعملة (مثل الدولار الأمريكي).</li>
+<li>4.  أضف حدودًا لجميع الخلايا في الجدول.</li>
+</ol>
+<p class="highlight-text"><strong>الخطوات:</strong></p>
+<ol class="content-list">
+<li> حدد الخلية A1. من شريط الأدوات، اختر خطًا غامقًا، حجم 14، محاذاة للوسط، ولون تعبئة أزرق فاتح.</li>
+<li> حدد النطاق A2:D2. من شريط الأدوات، اختر خطًا غامقًا ولون تعبئة رمادي فاتح.</li>
+<li> حدد عمود المبيعات (مثلاً C3:C10). من قائمة "تنسيق" (Format) > "رقم" (Number) > "عملة" (Currency).</li>
+<li>4.  حدد الجدول بأكمله. من شريط الأدوات، انقر على أيقونة الحدود واختر "جميع الحدود" (All borders).</li>
+</ol>
+<p><strong>سؤال 1:</strong> ما هي الأداة التي تستخدمها لدمج خليتين أو أكثر في خلية واحدة؟</p>
+<p><strong>الإجابة:</strong> أداة دمج الخلايا (Merge Cells).</p>
+<p><strong>سؤال 2:</strong> كيف يمكنك جعل النص يلتف داخل الخلية بدلاً من أن يمتد خارجها؟</p>
+<p><strong>الإجابة:</strong> باستخدام ميزة التفاف النص (Text Wrapping) واختيار خيار "التفاف" (Wrap).</p>
+<p><strong>سؤال 3:</strong> لديك تنسيق معين في الخلية A1 وتريد تطبيقه على النطاق B1:B10 بسرعة. ما هي الأداة التي ستستخدمها؟</p>
+<p><strong>الإجابة:</strong> أداة نسخ التنسيق (Paint Format).</p>
+<h2 class="section-title" id="section-43"><span class="section-number">2.16</span>6. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>الاتساق هو المفتاح:</strong> حافظ على اتساق التنسيق عبر جدول البيانات الخاص بك. هذا يجعل البيانات أسهل في القراءة والفهم.</li>
+<li>  <strong>استخدام الألوان بحكمة:</strong> لا تبالغ في استخدام الألوان. استخدمها لإبراز المعلومات الهامة أو لتمييز الفئات، وليس لمجرد الزينة.</li>
+<li>  <strong>التنسيق الشرطي:</strong> بينما نناقش التنسيق الأساسي هنا، تذكر أن التنسيق الشرطي (الذي سيتم تغطيته في المحور التالي) هو أداة قوية لتطبيق التنسيقات تلقائيًا بناءً على قواعد معينة.</li>
+<li>  <strong>أنماط الخلايا (Cell Styles):</strong> لإنشاء تنسيقات مخصصة يمكنك تطبيقها بسرعة على خلايا مختلفة، استكشف خيارات أنماط الخلايا (Format > Theme and style > Cell styles).</li>
+<li>  <strong>الطباعة:</strong> تذكر أن التنسيق الجيد يساهم في طباعة أفضل. استخدم معاينة الطباعة (File > Print) للتحقق من مظهر جدول البيانات قبل الطباعة.</li>
+</ul>
+<h2 class="section-title" id="section-45"><span class="section-number">2.17</span>7. ملخص المحور الثاني</h2>
+<p>في هذا المحور، استعرضنا مجموعة واسعة من أدوات التنسيق المتاحة في Google Sheets. من تنسيق الخطوط والنصوص، إلى الأرقام والتواريخ، وصولاً إلى تنسيق الخلايا والحدود والخلفيات. تعلمنا أيضًا كيفية استخدام أداة نسخ التنسيق لزيادة الكفاءة. إتقان هذه الأدوات سيساعدك على تقديم بياناتك بشكل احترافي وواضح، مما يسهل على الآخرين فهمها وتحليلها، ويجعل عملك أكثر تأثيرًا.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-2"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-2').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-2" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-1.html" class="btn btn-secondary" style="text-decoration: none;">← واجهة برنامج Google Sheets</a>
+        <a href="lesson-3.html" class="btn btn-primary" style="text-decoration: none;">التنسيق الشرطي →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. تنسيق الخطوط والنصوص</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. تنسيق الأرقام والعملات والتواريخ</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. تنسيق الخلايا والحدود والخلفيات</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. نسخ التنسيق (Paint Format)</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-7" class="toc-link">7. ملخص المحور الثاني</a></li>
+        <li class="toc-item"><a href="#simulator-2" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-2" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <div style="font-size: 0.8rem; color: var(--text-secondary);">لا توجد دوال في هذا الدرس</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-2', { rows: 6, cols: 5 });
+    app.currentLesson = 2;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

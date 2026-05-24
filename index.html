@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Sheets Masterclass - دورة إتقان Google Sheets المتقدمة</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">دورة إتقان Google Sheets المتقدمة</div>
+      </div>
+    </a>
+
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث في الدورة... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini">
+          <div class="progress-fill-mini" id="progressBar" style="width: 0%"></div>
+        </div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <!-- Left Sidebar -->
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList">
+        <!-- Populated by JS -->
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Section -->
+      <div style="text-align: center; padding: 60px 20px; margin-bottom: 40px; background: linear-gradient(135deg, rgba(66,133,244,0.05), rgba(52,168,83,0.05)); border-radius: 24px; border: 1px solid var(--border-color);">
+        <div style="font-size: 4rem; margin-bottom: 20px;">📊</div>
+        <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 16px; color: var(--text-primary); line-height: 1.3;">
+          أتقن Google Sheets<br>
+          <span class="text-gradient">من المبتدئ إلى الخبير</span>
+        </h1>
+        <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 32px; line-height: 1.8;">
+          دورة شاملة ومتكاملة تغطي جميع جوانب Google Sheets من الواجهة الأساسية إلى الصيغ المتقدمة والمشاريع العملية
+        </p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="lessons/lesson-1.html" class="btn btn-primary" style="text-decoration: none;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            ابدأ التعلم الآن
+          </a>
+          <button class="btn btn-secondary" onclick="document.getElementById('progress-dashboard').scrollIntoView({behavior: 'smooth'})">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            تابع تقدمك
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Dashboard -->
+      <div id="progress-dashboard"></div>
+
+      <!-- Course Modules Grid -->
+      <h2 style="font-size: 1.8rem; font-weight: 700; margin: 48px 0 24px; color: var(--text-primary);">محتوى الدورة</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px;" id="courseGrid">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Features Section -->
+      <div style="margin: 64px 0; padding: 40px; background: var(--bg-secondary); border-radius: 24px; border: 1px solid var(--border-color);">
+        <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 32px; text-align: center; color: var(--text-primary);">مميزات المنصة</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 24px;">
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">🎯</div>
+            <h3 style="font-weight: 700; margin-bottom: 8px; color: var(--text-primary);">اختبارات تفاعلية</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">اختبر معرفتك بعد كل درس مع أسئلة فورية وشروحات مفصلة</p>
+          </div>
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">🔢</div>
+            <h3 style="font-weight: 700; margin-bottom: 8px; color: var(--text-primary);">محاكي Sheets</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">تدرب على الصيغ مباشرة في المتصفح مع محاكي Google Sheets</p>
+          </div>
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">🏆</div>
+            <h3 style="font-weight: 700; margin-bottom: 8px; color: var(--text-primary);">شهادة إتمام</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">احصل على شهادة معتمدة عند إتمام جميع الدروس والاختبارات</p>
+          </div>
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; margin-bottom: 12px;">📱</div>
+            <h3 style="font-weight: 700; margin-bottom: 8px; color: var(--text-primary);">تصميم متجاوب</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">تعلم من أي جهاز - كمبيوتر، تابلت، أو هاتف محمول</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate Preview -->
+      <div style="margin: 48px 0; text-align: center;">
+        <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 24px; color: var(--text-primary);">شهادة إتمام الدورة</h2>
+        <div id="certificate-preview" style="max-width: 600px; margin: 0 auto;">
+          <div style="padding: 40px; background: linear-gradient(135deg, #fff, #f8f9fa); border-radius: 16px; border: 2px solid var(--border-color); box-shadow: var(--shadow-lg);">
+            <div style="font-size: 3rem; margin-bottom: 16px;">🎓</div>
+            <h3 style="font-size: 1.3rem; font-weight: 700; color: var(--gray-800); margin-bottom: 8px;">Google Sheets Masterclass</h3>
+            <p style="color: var(--gray-600); margin-bottom: 20px;">أكمل الدورة بنجاح واحصل على شهادتك</p>
+            <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+              <div style="text-align: center; padding: 12px 20px; background: white; border-radius: 8px; border: 1px solid var(--gray-200);">
+                <div style="font-weight: 700; color: var(--accent-blue);">14</div>
+                <div style="font-size: 0.75rem; color: var(--gray-500);">درس</div>
+              </div>
+              <div style="text-align: center; padding: 12px 20px; background: white; border-radius: 8px; border: 1px solid var(--gray-200);">
+                <div style="font-weight: 700; color: var(--accent-green);">56</div>
+                <div style="font-size: 0.75rem; color: var(--gray-500);">اختبار</div>
+              </div>
+              <div style="text-align: center; padding: 12px 20px; background: white; border-radius: 8px; border: 1px solid var(--gray-200);">
+                <div style="font-weight: 700; color: var(--accent-yellow);">25+</div>
+                <div style="font-size: 0.75rem; color: var(--gray-500);">ساعة</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar-right">
+      <div class="toc-title">الوصول السريع</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#progress-dashboard" class="toc-link">تقدمك</a></li>
+        <li class="toc-item"><a href="#courseGrid" class="toc-link">الدروس</a></li>
+        <li class="toc-item"><a href="certificates/certificate-template.html" class="toc-link">الشهادة</a></li>
+      </ul>
+
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الإنجازات</div>
+        <div id="sidebar-achievements" style="margin-top: 12px;">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+  <script src="assets/search.js"></script>
+  <script src="assets/tracker.js"></script>
+  <script>
+    // Populate course grid
+    async function populateCourse() {
+      try {
+        const res = await fetch('data/lessons.json');
+        const lessons = await res.json();
+
+        const grid = document.getElementById('courseGrid');
+        grid.innerHTML = lessons.map(lesson => `
+          <a href="${lesson.file}" style="text-decoration: none; display: block;">
+            <div style="padding: 24px; background: var(--card-bg); border-radius: 16px; border: 1px solid var(--card-border); transition: all 0.3s ease; height: 100%;" 
+                 onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='var(--shadow-lg)'" 
+                 onmouseout="this.style.transform=''; this.style.boxShadow=''">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                <div style="width: 48px; height: 48px; border-radius: 12px; background: linear-gradient(135deg, var(--accent-blue), var(--accent-green)); display: flex; align-items: center; justify-content: center; color: white;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    ${getIconSvg(lesson.icon)}
+                  </svg>
+                </div>
+                <div>
+                  <div style="font-weight: 700; color: var(--text-primary); margin-bottom: 4px;">${lesson.title}</div>
+                  <div style="font-size: 0.8rem; color: var(--text-secondary);">${lesson.time}</div>
+                </div>
+              </div>
+              <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px;">
+                ${lesson.tags.slice(0, 3).map(tag => `<span style="font-size: 0.7rem; padding: 4px 10px; background: var(--bg-secondary); border-radius: 20px; color: var(--text-secondary);">${tag}</span>`).join('')}
+              </div>
+              <div style="display: flex; align-items: center; justify-content: space-between;">
+                <span class="difficulty-badge difficulty-${lesson.difficulty}">${lesson.difficulty}</span>
+                <span style="font-size: 0.8rem; color: var(--text-secondary);">${lesson.questions_count} أسئلة</span>
+              </div>
+            </div>
+          </a>
+        `).join('');
+
+        // Render progress dashboard
+        tracker.renderDashboard('progress-dashboard');
+
+        // Render sidebar achievements
+        const achievements = tracker.getAchievements();
+        document.getElementById('sidebar-achievements').innerHTML = achievements.slice(0, 4).map(ach => `
+          <div style="display: flex; align-items: center; gap: 10px; padding: 8px; border-radius: 8px; ${ach.unlocked ? '' : 'opacity: 0.5; filter: grayscale(1);'}">
+            <span style="font-size: 1.5rem;">${ach.icon}</span>
+            <div>
+              <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-primary);">${ach.name}</div>
+              <div style="font-size: 0.7rem; color: var(--text-secondary);">${ach.desc}</div>
+            </div>
+          </div>
+        `).join('');
+
+      } catch (e) {
+        console.error('Failed to load course data:', e);
+      }
+    }
+
+    function getIconSvg(icon) {
+      const icons = {
+        'layout-dashboard': '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>',
+        'palette': '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.01 17.461 2 12 2z"/>',
+        'paintbrush': '<path d="M18.375 2.625a3.875 3.875 0 0 0-5.48 0l-9.27 9.27a2.25 2.25 0 0 0 0 3.182l2.363 2.363a2.25 2.25 0 0 0 3.182 0l9.27-9.27a3.875 3.875 0 0 0 0-5.48v0z"/><path d="M10.5 12l3 3"/>',
+        'shield-check': '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>',
+        'calculator': '<rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="8" y1="14" x2="8" y2="14"/><line x1="16" y1="18" x2="16" y2="18"/><line x1="12" y1="18" x2="12" y2="18"/><line x1="8" y1="18" x2="8" y2="18"/>',
+        'briefcase': '<rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+        'bar-chart-3': '<line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/>',
+        'type': '<polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/>',
+        'git-branch': '<line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/>',
+        'search': '<circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>',
+        'filter': '<polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>',
+        'calendar-clock': '<path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h18"/><circle cx="16" cy="16" r="6"/>',
+        'zap': '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
+        'alert-triangle': '<path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>'
+      };
+      return icons[icon] || icons['layout-dashboard'];
+    }
+
+    populateCourse();
+  </script>
+</body>
+</html>

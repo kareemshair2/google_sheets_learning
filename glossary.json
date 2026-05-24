@@ -1,0 +1,406 @@
+{
+  "formulas": [
+    {
+      "name": "SUM",
+      "description": "تجمع مجموعة من الأرقام",
+      "syntax": "=SUM(...)",
+      "category": "function"
+    },
+    {
+      "name": "AVERAGE",
+      "description": "تحسب المتوسط الحسابي",
+      "syntax": "=AVERAGE(...)",
+      "category": "function"
+    },
+    {
+      "name": "COUNT",
+      "description": "تعد الخلايا التي تحتوي على أرقام",
+      "syntax": "=COUNT(...)",
+      "category": "function"
+    },
+    {
+      "name": "COUNTA",
+      "description": "تعد الخلايا غير الفارغة",
+      "syntax": "=COUNTA(...)",
+      "category": "function"
+    },
+    {
+      "name": "COUNTIF",
+      "description": "تعد الخلايا التي تستوفي شرطًا",
+      "syntax": "=COUNTIF(...)",
+      "category": "function"
+    },
+    {
+      "name": "COUNTIFS",
+      "description": "تعد الخلايا التي تستوفي شروطًا متعددة",
+      "syntax": "=COUNTIFS(...)",
+      "category": "function"
+    },
+    {
+      "name": "MAX",
+      "description": "تُرجع أكبر قيمة",
+      "syntax": "=MAX(...)",
+      "category": "function"
+    },
+    {
+      "name": "MIN",
+      "description": "تُرجع أصغر قيمة",
+      "syntax": "=MIN(...)",
+      "category": "function"
+    },
+    {
+      "name": "IF",
+      "description": "تقييم شرط وإرجاع قيمة",
+      "syntax": "=IF(...)",
+      "category": "function"
+    },
+    {
+      "name": "IFS",
+      "description": "تقييم شروط متعددة",
+      "syntax": "=IFS(...)",
+      "category": "function"
+    },
+    {
+      "name": "AND",
+      "description": "تُرجع TRUE إذا كانت جميع الشروط صحيحة",
+      "syntax": "=AND(...)",
+      "category": "function"
+    },
+    {
+      "name": "OR",
+      "description": "تُرجع TRUE إذا كان أي شرط صحيح",
+      "syntax": "=OR(...)",
+      "category": "function"
+    },
+    {
+      "name": "VLOOKUP",
+      "description": "البحث العمودي في جدول",
+      "syntax": "=VLOOKUP(...)",
+      "category": "function"
+    },
+    {
+      "name": "HLOOKUP",
+      "description": "البحث الأفقي في جدول",
+      "syntax": "=HLOOKUP(...)",
+      "category": "function"
+    },
+    {
+      "name": "INDEX",
+      "description": "إرجاع قيمة من موضع محدد",
+      "syntax": "=INDEX(...)",
+      "category": "function"
+    },
+    {
+      "name": "MATCH",
+      "description": "البحث عن موضع قيمة",
+      "syntax": "=MATCH(...)",
+      "category": "function"
+    },
+    {
+      "name": "XLOOKUP",
+      "description": "البحث المتقدم البديل لـ VLOOKUP",
+      "syntax": "=XLOOKUP(...)",
+      "category": "function"
+    },
+    {
+      "name": "FILTER",
+      "description": "تصفية البيانات بناءً على شروط",
+      "syntax": "=FILTER(...)",
+      "category": "function"
+    },
+    {
+      "name": "SORT",
+      "description": "ترتيب البيانات",
+      "syntax": "=SORT(...)",
+      "category": "function"
+    },
+    {
+      "name": "SORTN",
+      "description": "ترتيب وإرجاع أفضل N نتيجة",
+      "syntax": "=SORTN(...)",
+      "category": "function"
+    },
+    {
+      "name": "UNIQUE",
+      "description": "استخراج القيم الفريدة",
+      "syntax": "=UNIQUE(...)",
+      "category": "function"
+    },
+    {
+      "name": "QUERY",
+      "description": "استعلام البيانات بلغة SQL-like",
+      "syntax": "=QUERY(...)",
+      "category": "function"
+    },
+    {
+      "name": "ARRAYFORMULA",
+      "description": "تطبيق صيغة على نطاق كامل",
+      "syntax": "=ARRAYFORMULA(...)",
+      "category": "function"
+    },
+    {
+      "name": "IMPORTRANGE",
+      "description": "استيراد بيانات من جدول آخر",
+      "syntax": "=IMPORTRANGE(...)",
+      "category": "function"
+    },
+    {
+      "name": "SUMPRODUCT",
+      "description": "مجموع حاصل الضرب",
+      "syntax": "=SUMPRODUCT(...)",
+      "category": "function"
+    },
+    {
+      "name": "TODAY",
+      "description": "تاريخ اليوم",
+      "syntax": "=TODAY(...)",
+      "category": "function"
+    },
+    {
+      "name": "NOW",
+      "description": "التاريخ والوقت الحالي",
+      "syntax": "=NOW(...)",
+      "category": "function"
+    },
+    {
+      "name": "DATE",
+      "description": "إنشاء تاريخ",
+      "syntax": "=DATE(...)",
+      "category": "function"
+    },
+    {
+      "name": "DATEDIF",
+      "description": "الفرق بين تاريخين",
+      "syntax": "=DATEDIF(...)",
+      "category": "function"
+    },
+    {
+      "name": "EDATE",
+      "description": "تاريخ بعد عدد من الأشهر",
+      "syntax": "=EDATE(...)",
+      "category": "function"
+    },
+    {
+      "name": "EOMONTH",
+      "description": "آخر يوم في الشهر",
+      "syntax": "=EOMONTH(...)",
+      "category": "function"
+    },
+    {
+      "name": "NETWORKDAYS",
+      "description": "عدد أيام العمل",
+      "syntax": "=NETWORKDAYS(...)",
+      "category": "function"
+    },
+    {
+      "name": "WORKDAY",
+      "description": "تاريخ بعد أيام عمل",
+      "syntax": "=WORKDAY(...)",
+      "category": "function"
+    },
+    {
+      "name": "LEFT",
+      "description": "استخراج أحرف من اليسار",
+      "syntax": "=LEFT(...)",
+      "category": "function"
+    },
+    {
+      "name": "RIGHT",
+      "description": "استخراج أحرف من اليمين",
+      "syntax": "=RIGHT(...)",
+      "category": "function"
+    },
+    {
+      "name": "MID",
+      "description": "استخراج أحرف من المنتصف",
+      "syntax": "=MID(...)",
+      "category": "function"
+    },
+    {
+      "name": "CONCATENATE",
+      "description": "دمج النصوص",
+      "syntax": "=CONCATENATE(...)",
+      "category": "function"
+    },
+    {
+      "name": "TRIM",
+      "description": "إزالة المسافات الزائدة",
+      "syntax": "=TRIM(...)",
+      "category": "function"
+    },
+    {
+      "name": "UPPER",
+      "description": "تحويل إلى أحرف كبيرة",
+      "syntax": "=UPPER(...)",
+      "category": "function"
+    },
+    {
+      "name": "LOWER",
+      "description": "تحويل إلى أحرف صغيرة",
+      "syntax": "=LOWER(...)",
+      "category": "function"
+    },
+    {
+      "name": "PROPER",
+      "description": "حرف كبير لكل كلمة",
+      "syntax": "=PROPER(...)",
+      "category": "function"
+    },
+    {
+      "name": "LEN",
+      "description": "طول النص",
+      "syntax": "=LEN(...)",
+      "category": "function"
+    },
+    {
+      "name": "SUBSTITUTE",
+      "description": "استبدال نص في سلسلة",
+      "syntax": "=SUBSTITUTE(...)",
+      "category": "function"
+    },
+    {
+      "name": "IFERROR",
+      "description": "معالجة الأخطاء",
+      "syntax": "=IFERROR(...)",
+      "category": "function"
+    },
+    {
+      "name": "IFNA",
+      "description": "معالجة خطأ N/A",
+      "syntax": "=IFNA(...)",
+      "category": "function"
+    },
+    {
+      "name": "STDEV",
+      "description": "الانحراف المعياري للعينة",
+      "syntax": "=STDEV(...)",
+      "category": "function"
+    },
+    {
+      "name": "STDEVP",
+      "description": "الانحراف المعياري للسكان",
+      "syntax": "=STDEVP(...)",
+      "category": "function"
+    },
+    {
+      "name": "VAR",
+      "description": "التباين للعينة",
+      "syntax": "=VAR(...)",
+      "category": "function"
+    },
+    {
+      "name": "VARP",
+      "description": "التباين للسكان",
+      "syntax": "=VARP(...)",
+      "category": "function"
+    },
+    {
+      "name": "MEDIAN",
+      "description": "القيمة الوسيطة",
+      "syntax": "=MEDIAN(...)",
+      "category": "function"
+    },
+    {
+      "name": "MODE",
+      "description": "القيمة الأكثر تكرارًا",
+      "syntax": "=MODE(...)",
+      "category": "function"
+    },
+    {
+      "name": "LARGE",
+      "description": "القيمة الكبرى رقم N",
+      "syntax": "=LARGE(...)",
+      "category": "function"
+    },
+    {
+      "name": "SMALL",
+      "description": "القيمة الصغرى رقم N",
+      "syntax": "=SMALL(...)",
+      "category": "function"
+    },
+    {
+      "name": "FIND",
+      "description": "البحث عن نص (حساس)",
+      "syntax": "=FIND(...)",
+      "category": "function"
+    },
+    {
+      "name": "SEARCH",
+      "description": "البحث عن نص (غير حساس)",
+      "syntax": "=SEARCH(...)",
+      "category": "function"
+    },
+    {
+      "name": "REPLACE",
+      "description": "استبدال نص بموضع معين",
+      "syntax": "=REPLACE(...)",
+      "category": "function"
+    },
+    {
+      "name": "REPT",
+      "description": "تكرار نص",
+      "syntax": "=REPT(...)",
+      "category": "function"
+    },
+    {
+      "name": "INDIRECT",
+      "description": "مرجع غير مباشر",
+      "syntax": "=INDIRECT(...)",
+      "category": "function"
+    },
+    {
+      "name": "GOOGLEFINANCE",
+      "description": "بيانات مالية من Google",
+      "syntax": "=GOOGLEFINANCE(...)",
+      "category": "function"
+    },
+    {
+      "name": "AGGREGATE",
+      "description": "تجميع مرن مع خيارات متعددة",
+      "syntax": "=AGGREGATE(...)",
+      "category": "function"
+    }
+  ],
+  "terms": [
+    {
+      "term": "الخلية النشطة",
+      "definition": "الخلية المحددة حاليًا في جدول البيانات"
+    },
+    {
+      "term": "النطاق",
+      "definition": "مجموعة من الخلايا المتجاورة"
+    },
+    {
+      "term": "المرجع المطلق",
+      "definition": "مرجع ثابت لا يتغير عند النسخ ($A$1)"
+    },
+    {
+      "term": "المرجع النسبي",
+      "definition": "مرجع يتغير عند النسخ (A1)"
+    },
+    {
+      "term": "التنسيق الشرطي",
+      "definition": "تطبيق تنسيق تلقائي بناءً على قواعد"
+    },
+    {
+      "term": "التحقق من صحة البيانات",
+      "definition": "تقييد الإدخال بناءً على قواعد"
+    },
+    {
+      "term": "القائمة المنسدلة",
+      "definition": "قائمة محددة مسبقًا للاختيار منها"
+    },
+    {
+      "term": "جدول محوري",
+      "definition": "جدول تفاعلي لتلخيص البيانات"
+    },
+    {
+      "term": "الصيغة المصفوفية",
+      "definition": "صيغة تعمل على نطاق كامل من البيانات"
+    },
+    {
+      "term": "الانحراف المعياري",
+      "definition": "مقياس لتشتت البيانات حول المتوسط"
+    }
+  ]
+}

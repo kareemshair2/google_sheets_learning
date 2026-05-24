@@ -1,0 +1,241 @@
+[
+  {
+    "id": 1,
+    "title": "واجهة برنامج Google Sheets",
+    "title_en": "Program Interface",
+    "icon": "layout-dashboard",
+    "difficulty": "beginner",
+    "time": "25 min",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ],
+    "file": "lessons/lesson-1.html",
+    "questions_count": 3
+  },
+  {
+    "id": 2,
+    "title": "التنسيق في Google Sheets",
+    "title_en": "Formatting",
+    "icon": "palette",
+    "difficulty": "beginner",
+    "time": "30 min",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ],
+    "file": "lessons/lesson-2.html",
+    "questions_count": 3
+  },
+  {
+    "id": 3,
+    "title": "التنسيق الشرطي",
+    "title_en": "Conditional Formatting",
+    "icon": "paintbrush",
+    "difficulty": "intermediate",
+    "time": "35 min",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ],
+    "file": "lessons/lesson-3.html",
+    "questions_count": 4
+  },
+  {
+    "id": 4,
+    "title": "التحقق من صحة البيانات",
+    "title_en": "Data Validation",
+    "icon": "shield-check",
+    "difficulty": "intermediate",
+    "time": "30 min",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ],
+    "file": "lessons/lesson-4.html",
+    "questions_count": 4
+  },
+  {
+    "id": 5,
+    "title": "الدوال الحسابية الأساسية",
+    "title_en": "Basic Arithmetic Functions",
+    "icon": "calculator",
+    "difficulty": "beginner",
+    "time": "40 min",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ],
+    "file": "lessons/lesson-5.html",
+    "questions_count": 4
+  },
+  {
+    "id": 6,
+    "title": "مشاريع عملية",
+    "title_en": "Practical Projects",
+    "icon": "briefcase",
+    "difficulty": "advanced",
+    "time": "60 min",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ],
+    "file": "lessons/lesson-6.html",
+    "questions_count": 0
+  },
+  {
+    "id": 7,
+    "title": "دوال العداد والإحصاء",
+    "title_en": "Counting & Statistical Functions",
+    "icon": "bar-chart-3",
+    "difficulty": "intermediate",
+    "time": "35 min",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ],
+    "file": "lessons/lesson-7.html",
+    "questions_count": 4
+  },
+  {
+    "id": 8,
+    "title": "دوال النصوص",
+    "title_en": "Text Functions",
+    "icon": "type",
+    "difficulty": "intermediate",
+    "time": "30 min",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ],
+    "file": "lessons/lesson-8.html",
+    "questions_count": 4
+  },
+  {
+    "id": 9,
+    "title": "دوال المنطق",
+    "title_en": "Logical Functions",
+    "icon": "git-branch",
+    "difficulty": "intermediate",
+    "time": "35 min",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ],
+    "file": "lessons/lesson-9.html",
+    "questions_count": 4
+  },
+  {
+    "id": 10,
+    "title": "دوال البحث والمرجع",
+    "title_en": "Lookup & Reference Functions",
+    "icon": "search",
+    "difficulty": "advanced",
+    "time": "45 min",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ],
+    "file": "lessons/lesson-10.html",
+    "questions_count": 4
+  },
+  {
+    "id": 11,
+    "title": "دوال التصفية والترتيب",
+    "title_en": "Filter & Sort Functions",
+    "icon": "filter",
+    "difficulty": "advanced",
+    "time": "40 min",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ],
+    "file": "lessons/lesson-11.html",
+    "questions_count": 4
+  },
+  {
+    "id": 12,
+    "title": "دوال التاريخ والوقت",
+    "title_en": "Date & Time Functions",
+    "icon": "calendar-clock",
+    "difficulty": "intermediate",
+    "time": "30 min",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ],
+    "file": "lessons/lesson-12.html",
+    "questions_count": 4
+  },
+  {
+    "id": 13,
+    "title": "الصيغ المتقدمة",
+    "title_en": "Advanced Formulas",
+    "icon": "zap",
+    "difficulty": "advanced",
+    "time": "50 min",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ],
+    "file": "lessons/lesson-13.html",
+    "questions_count": 4
+  },
+  {
+    "id": 14,
+    "title": "الأخطاء في Google Sheets",
+    "title_en": "Errors in Google Sheets",
+    "icon": "alert-triangle",
+    "difficulty": "intermediate",
+    "time": "25 min",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ],
+    "file": "lessons/lesson-14.html",
+    "questions_count": 4
+  }
+]

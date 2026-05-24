@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوال البحث والمرجع - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="10">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">دوال البحث والمرجع</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          45 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          advanced
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور التاسع: دوال البحث والمرجع في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">10.1</span>مقدمة</h2>
+<p>تُعد دوال البحث والمرجع من أقوى الأدوات في Google Sheets، حيث تسمح لك باستخراج بيانات محددة من جداول كبيرة بناءً على معايير معينة. بدلاً من البحث اليدوي عن المعلومات، تمكنك هذه الدوال من أتمتة عملية استرجاع البيانات، مما يوفر الوقت ويقلل من الأخطاء. سواء كنت بحاجة إلى جلب معلومات المنتج من قائمة أسعار، أو البحث عن تفاصيل الموظف من قاعدة بيانات، فإن إتقان هذه الدوال أمر بالغ الأهمية لأي مستخدم متقدم لـ Google Sheets. في هذا المحور، سنتعمق في أهم دوال البحث والمرجع، وكيفية استخدامها بفعالية، مع أمثلة عملية وملاحظات احترافية.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">10.2</span>1. دالة VLOOKUP (البحث العمودي)</h2>
+<p>تُعد دالة <code class="inline-code">VLOOKUP</code> واحدة من أكثر دوال البحث استخدامًا. تبحث عن قيمة في العمود الأول من نطاق معين، ثم تُرجع قيمة من نفس الصف في عمود آخر تحدده.</p>
+<h3 class="subsection-title">1.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">VLOOKUP(search_key, range, index, [is_sorted])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">search_key</code>: القيمة التي تريد البحث عنها في العمود الأول من <code class="inline-code">range</code>.</li>
+<li>  <code class="inline-code">range</code>: النطاق الذي يحتوي على البيانات التي تريد البحث فيها. يجب أن يكون العمود الأول من هذا النطاق هو العمود الذي يحتوي على <code class="inline-code">search_key</code>.</li>
+<li>  <code class="inline-code">index</code>: رقم العمود (من <code class="inline-code">range</code>) الذي يحتوي على القيمة التي تريد إرجاعها. (العمود الأول هو 1، الثاني هو 2، وهكذا).</li>
+<li>  <code class="inline-code">is_sorted</code>: (اختياري) قيمة منطقية تحدد ما إذا كان العمود الأول من <code class="inline-code">range</code> مرتبًا تصاعديًا.</li>
+<li>  <code class="inline-code">TRUE</code> (أو حذفه): البحث عن تطابق تقريبي. إذا لم يتم العثور على تطابق تام، فسيتم إرجاع أكبر قيمة أقل من <code class="inline-code">search_key</code>. يتطلب أن يكون العمود الأول مرتبًا تصاعديًا.</li>
+<li>  <code class="inline-code">FALSE</code>: البحث عن تطابق تام. إذا لم يتم العثور على تطابق تام، فسيتم إرجاع خطأ <code class="inline-code">#N/A</code>.</li>
+</ul>
+<h3 class="subsection-title">1.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=VLOOKUP("Apple", A2:C10, 2, FALSE)</code>: تبحث عن "Apple" في العمود A من النطاق A2:C10، وتُرجع القيمة من العمود الثاني (B) في نفس الصف. تتطلب تطابقًا تامًا.</li>
+<li>  <code class="inline-code">=VLOOKUP(B1, Products!A:D, 3, FALSE)</code>: تبحث عن القيمة في B1 في العمود A من ورقة "Products"، وتُرجع القيمة من العمود الثالث (C) في نفس الصف.</li>
+</ul>
+<p class="highlight-text"><strong>ملاحظات هامة حول VLOOKUP:</strong></p>
+<ul class="content-list">
+<li>  تبحث دائمًا من اليسار إلى اليمين. يجب أن تكون قيمة البحث في العمود الأول من النطاق المحدد.</li>
+<li>  إذا كان هناك عدة تطابقات، فإنها تُرجع أول تطابق تجده.</li>
+<li>  استخدم <code class="inline-code">FALSE</code> (أو <code class="inline-code">0</code>) لـ <code class="inline-code">is_sorted</code> للحصول على تطابق تام، وهو الأكثر شيوعًا.</li>
+</ul>
+<h2 class="section-title" id="section-12"><span class="section-number">10.5</span>2. دالة HLOOKUP (البحث الأفقي)</h2>
+<p>تُعد دالة <code class="inline-code">HLOOKUP</code> مشابهة لـ <code class="inline-code">VLOOKUP</code>، ولكنها تبحث عن قيمة في الصف الأول من نطاق معين، ثم تُرجع قيمة من نفس العمود في صف آخر تحدده.</p>
+<h3 class="subsection-title">2.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">HLOOKUP(search_key, range, index, [is_sorted])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">search_key</code>: القيمة التي تريد البحث عنها في الصف الأول من <code class="inline-code">range</code>.</li>
+<li>  <code class="inline-code">range</code>: النطاق الذي يحتوي على البيانات التي تريد البحث فيها. يجب أن يكون الصف الأول من هذا النطاق هو الصف الذي يحتوي على <code class="inline-code">search_key</code>.</li>
+<li>  <code class="inline-code">index</code>: رقم الصف (من <code class="inline-code">range</code>) الذي يحتوي على القيمة التي تريد إرجاعها. (الصف الأول هو 1، الثاني هو 2، وهكذا).</li>
+<li>  <code class="inline-code">is_sorted</code>: (اختياري) قيمة منطقية تحدد ما إذا كان الصف الأول من <code class="inline-code">range</code> مرتبًا تصاعديًا (نفس منطق <code class="inline-code">VLOOKUP</code>).</li>
+</ul>
+<h3 class="subsection-title">2.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=HLOOKUP("January", A1:E5, 2, FALSE)</code>: تبحث عن "January" في الصف الأول من النطاق A1:E5، وتُرجع القيمة من الصف الثاني في نفس العمود.</li>
+</ul>
+<h2 class="section-title" id="section-19"><span class="section-number">10.8</span>3. دالة INDEX (الفهرس)</h2>
+<p>تُرجع دالة <code class="inline-code">INDEX</code> محتوى خلية عند تقاطع صف وعمود معينين داخل نطاق محدد. إنها قوية جدًا عند دمجها مع دوال أخرى مثل <code class="inline-code">MATCH</code>.</p>
+<h3 class="subsection-title">3.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">INDEX(reference, [row_num], [column_num])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">reference</code>: النطاق الذي تريد استخراج القيمة منه.</li>
+<li>  <code class="inline-code">row_num</code>: (اختياري) رقم الصف داخل <code class="inline-code">reference</code> الذي تريد إرجاع القيمة منه.</li>
+<li>  <code class="inline-code">column_num</code>: (اختياري) رقم العمود داخل <code class="inline-code">reference</code> الذي تريد إرجاع القيمة منه.</li>
+</ul>
+<h3 class="subsection-title">3.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=INDEX(A1:C10, 3, 2)</code>: تُرجع القيمة الموجودة في الصف الثالث والعمود الثاني من النطاق A1:C10 (أي الخلية B3).</li>
+</ul>
+<h2 class="section-title" id="section-26"><span class="section-number">10.11</span>4. دالة MATCH (المطابقة)</h2>
+<p>تُرجع دالة <code class="inline-code">MATCH</code> الموضع النسبي لعنصر معين داخل نطاق (صف أو عمود). إنها مفيدة جدًا للعثور على رقم الصف أو العمود الذي يحتوي على قيمة معينة، ثم استخدام هذا الرقم مع دالة <code class="inline-code">INDEX</code>.</p>
+<h3 class="subsection-title">4.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">MATCH(search_key, range, [search_type])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">search_key</code>: القيمة التي تريد البحث عنها.</li>
+<li>  <code class="inline-code">range</code>: النطاق (صف أو عمود واحد) الذي تريد البحث فيه.</li>
+<li>  <code class="inline-code">search_type</code>: (اختياري) يحدد نوع المطابقة:</li>
+<li>  <code class="inline-code">0</code>: تطابق تام. (الأكثر شيوعًا).</li>
+<li>  <code class="inline-code">1</code>: تطابق تقريبي. تبحث عن أكبر قيمة أقل من أو تساوي <code class="inline-code">search_key</code>. يتطلب أن يكون النطاق مرتبًا تصاعديًا.</li>
+<li>  <code class="inline-code">-1</code>: تطابق تقريبي. تبحث عن أصغر قيمة أكبر من أو تساوي <code class="inline-code">search_key</code>. يتطلب أن يكون النطاق مرتبًا تنازليًا.</li>
+</ul>
+<h3 class="subsection-title">4.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=MATCH("Banana", A1:A10, 0)</code>: تبحث عن "Banana" في النطاق A1:A10 وتُرجع موضعها النسبي (مثلاً 5 إذا كانت في الخلية A5).</li>
+<li>  <code class="inline-code">=MATCH(B1, C1:C10, 0)</code>: تبحث عن القيمة في B1 في النطاق C1:C10 وتُرجع موضعها.</li>
+</ul>
+<h2 class="section-title" id="section-33"><span class="section-number">10.14</span>5. دمج INDEX و MATCH (بديل قوي لـ VLOOKUP)</h2>
+<p>يُعد دمج <code class="inline-code">INDEX</code> و <code class="inline-code">MATCH</code> أكثر مرونة وقوة من <code class="inline-code">VLOOKUP</code>، لأنه لا يقتصر على البحث من اليسار إلى اليمين ويمكنه البحث في أي عمود وإرجاع قيمة من أي عمود آخر.</p>
+<h3 class="subsection-title">5.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">=INDEX(column_to_return, MATCH(search_key, column_to_search_in, 0))</code></p>
+<h3 class="subsection-title">5.2 أمثلة</h3>
+<p>لنفترض أن لديك جدول بيانات حيث:</p>
+<ul class="content-list">
+<li>  العمود A: معرف المنتج (Product ID)</li>
+<li>  العمود B: اسم المنتج (Product Name)</li>
+<li>  العمود C: السعر (Price)</li>
+</ul>
+<p>وتريد البحث عن السعر بناءً على اسم المنتج.</p>
+<ul class="content-list">
+<li>  <code class="inline-code">=INDEX(C:C, MATCH("Laptop", B:B, 0))</code>: تبحث عن "Laptop" في العمود B، وتُرجع رقم الصف الذي توجد فيه. ثم تستخدم هذا الرقم مع <code class="inline-code">INDEX</code> لجلب القيمة من العمود C في ذلك الصف.</li>
+</ul>
+<h2 class="section-title" id="section-42"><span class="section-number">10.17</span>6. دالة XLOOKUP (البحث المتقدم)</h2>
+<p>تُعد دالة <code class="inline-code">XLOOKUP</code> إضافة حديثة وقوية في Google Sheets، وهي مصممة لتكون بديلاً أكثر مرونة وسهولة في الاستخدام لـ <code class="inline-code">VLOOKUP</code> و <code class="inline-code">HLOOKUP</code> وحتى <code class="inline-code">INDEX/MATCH</code> في كثير من الحالات.</p>
+<h3 class="subsection-title">6.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">XLOOKUP(search_key, lookup_range, result_range, [missing_value], [match_mode], [search_mode])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">search_key</code>: القيمة التي تريد البحث عنها.</li>
+<li>  <code class="inline-code">lookup_range</code>: النطاق (صف أو عمود واحد) الذي تريد البحث فيه عن <code class="inline-code">search_key</code>.</li>
+<li>  <code class="inline-code">result_range</code>: النطاق (صف أو عمود واحد) الذي يحتوي على القيمة التي تريد إرجاعها.</li>
+<li>  <code class="inline-code">missing_value</code>: (اختياري) القيمة التي يتم إرجاعها إذا لم يتم العثور على تطابق. إذا تم حذفه، تُرجع <code class="inline-code">#N/A</code>.</li>
+<li>  <code class="inline-code">match_mode</code>: (اختياري) يحدد نوع المطابقة:</li>
+<li>  <code class="inline-code">0</code>: تطابق تام (افتراضي).</li>
+<li>  <code class="inline-code">-1</code>: تطابق تام أو العنصر التالي الأصغر.</li>
+<li>  <code class="inline-code">1</code>: تطابق تام أو العنصر التالي الأكبر.</li>
+<li>  <code class="inline-code">2</code>: تطابق حرف بدل (Wildcard match).</li>
+<li>  <code class="inline-code">search_mode</code>: (اختياري) يحدد اتجاه البحث:</li>
+<li>  <code class="inline-code">1</code>: البحث من الأول إلى الأخير (افتراضي).</li>
+<li>  <code class="inline-code">-1</code>: البحث من الأخير إلى الأول.</li>
+<li>  <code class="inline-code">2</code>: بحث ثنائي (يتطلب نطاقًا مرتبًا تصاعديًا).</li>
+<li>  <code class="inline-code">-2</code>: بحث ثنائي (يتطلب نطاقًا مرتبًا تنازليًا).</li>
+</ul>
+<h3 class="subsection-title">6.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=XLOOKUP("Keyboard", B:B, C:C, "غير موجود")</code>: تبحث عن "Keyboard" في العمود B، وتُرجع السعر من العمود C. إذا لم يتم العثور عليها، تُرجع "غير موجود".</li>
+<li>  <code class="inline-code">=XLOOKUP(A1, Product_IDs, Product_Names)</code>: تبحث عن معرف المنتج في A1 في نطاق <code class="inline-code">Product_IDs</code> وتُرجع اسم المنتج من نطاق <code class="inline-code">Product_Names</code>.</li>
+</ul>
+<p class="highlight-text"><strong>مزايا XLOOKUP:</strong></p>
+<ul class="content-list">
+<li>  يمكنها البحث في أي اتجاه (يسار/يمين، أعلى/أسفل).</li>
+<li>  يمكنها إرجاع نطاق كامل بدلاً من خلية واحدة.</li>
+<li>  تتضمن معالجة الأخطاء المدمجة (<code class="inline-code">missing_value</code>).</li>
+<li>  تدعم أنواع مطابقة وبحث متعددة.</li>
+</ul>
+<h2 class="section-title" id="section-51"><span class="section-number">10.20</span>7. دالة INDIRECT (المرجع غير المباشر)</h2>
+<p>تُرجع دالة <code class="inline-code">INDIRECT</code> مرجعًا محددًا بواسطة سلسلة نصية. إنها مفيدة لإنشاء مراجع ديناميكية للخلايا أو النطاقات.</p>
+<h3 class="subsection-title">7.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">INDIRECT(cell_reference_as_string, [is_A1_notation])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">cell_reference_as_string</code>: سلسلة نصية تمثل مرجع خلية أو نطاق (مثلاً "A1", "Sheet2!B5").</li>
+<li>  <code class="inline-code">is_A1_notation</code>: (اختياري) قيمة منطقية تحدد ما إذا كان المرجع يستخدم نمط A1 (TRUE) أو نمط R1C1 (FALSE). الافتراضي هو TRUE.</li>
+</ul>
+<h3 class="subsection-title">7.2 أمثلة</h3>
+<ul class="content-list">
+<li>  إذا كانت الخلية A1 تحتوي على النص "B5"، فإن <code class="inline-code">=INDIRECT(A1)</code> ستُرجع القيمة الموجودة في الخلية B5.</li>
+<li>  إذا كانت الخلية A1 تحتوي على "Sheet2" والخلية B1 تحتوي على "C10"، فإن <code class="inline-code">=INDIRECT(A1&"!"&B1)</code> ستُرجع القيمة الموجودة في الخلية C10 من ورقة "Sheet2".</li>
+</ul>
+<h2 class="section-title" id="section-58"><span class="section-number">10.23</span>8. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: البحث عن سعر منتج</strong></p>
+<p>لديك جدول بيانات للمنتجات في <code class="inline-code">Sheet1</code> يحتوي على:</p>
+<ul class="content-list">
+<li>  العمود A: معرف المنتج (Product ID)</li>
+<li>  العمود B: اسم المنتج (Product Name)</li>
+<li>  العمود C: السعر (Price)</li>
+</ul>
+<p>في <code class="inline-code">Sheet2</code>، لديك قائمة بالمنتجات التي تريد معرفة أسعارها. في الخلية A2 من <code class="inline-code">Sheet2</code>، لديك اسم المنتج "Laptop".</p>
+<ul class="content-list">
+<li>  <strong>لاستخدام VLOOKUP (إذا كان اسم المنتج في العمود الأول):</strong></li>
+<li><code class="inline-code">=VLOOKUP(A2, Sheet1!B:C, 2, FALSE)</code></li>
+<li>  <strong>لاستخدام INDEX/MATCH (إذا كان اسم المنتج ليس في العمود الأول):</strong></li>
+<li><code class="inline-code">=INDEX(Sheet1!C:C, MATCH(A2, Sheet1!B:B, 0))</code></li>
+<li>  <strong>لاستخدام XLOOKUP (الأكثر مرونة):</strong></li>
+<li><code class="inline-code">=XLOOKUP(A2, Sheet1!B:B, Sheet1!C:C, "المنتج غير موجود")</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 2: جلب معلومات الموظف</strong></p>
+<p>لديك جدول بيانات للموظفين في <code class="inline-code">Employees</code> يحتوي على:</p>
+<ul class="content-list">
+<li>  العمود A: معرف الموظف (Employee ID)</li>
+<li>  العمود B: اسم الموظف (Employee Name)</li>
+<li>  العمود C: القسم (Department)</li>
+<li>  العمود D: البريد الإلكتروني (Email)</li>
+</ul>
+<p>تريد في ورقة أخرى، عند إدخال معرف الموظف في الخلية A1، أن يتم جلب اسمه وقسمه وبريده الإلكتروني تلقائيًا.</p>
+<ul class="content-list">
+<li>  <strong>لجلب اسم الموظف:</strong></li>
+<li><code class="inline-code">=XLOOKUP(A1, Employees!A:A, Employees!B:B, "الموظف غير موجود")</code></li>
+<li>  <strong>لجلب القسم:</strong></li>
+<li><code class="inline-code">=XLOOKUP(A1, Employees!A:A, Employees!C:C, "الموظف غير موجود")</code></li>
+<li>  <strong>لجلب البريد الإلكتروني:</strong></li>
+<li><code class="inline-code">=XLOOKUP(A1, Employees!A:A, Employees!D:D, "الموظف غير موجود")</code></li>
+</ul>
+<p><strong>سؤال 1:</strong> ما هو القيد الرئيسي لدالة <code class="inline-code">VLOOKUP</code>؟</p>
+<p><strong>الإجابة:</strong> القيد الرئيسي هو أنها تبحث دائمًا عن قيمة البحث في العمود الأول من النطاق المحدد، ولا يمكنها البحث إلى اليسار.</p>
+<p><strong>سؤال 2:</strong> كيف يمكنك استخدام <code class="inline-code">INDEX</code> و <code class="inline-code">MATCH</code> معًا للبحث عن قيمة في عمود وإرجاع قيمة من عمود آخر، حتى لو كان عمود البحث ليس العمود الأول؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">=INDEX(column_to_return, MATCH(search_key, column_to_search_in, 0))</code>.</p>
+<p><strong>سؤال 3:</strong> ما هي الدالة الأحدث والأكثر مرونة التي يمكن أن تحل محل <code class="inline-code">VLOOKUP</code> و <code class="inline-code">HLOOKUP</code> و <code class="inline-code">INDEX/MATCH</code> في معظم السيناريوهات؟</p>
+<p><strong>الإجابة:</strong> دالة <code class="inline-code">XLOOKUP</code>.</p>
+<p><strong>سؤال 4:</strong> إذا كانت الخلية <code class="inline-code">A1</code> تحتوي على النص "Sheet3!D5"، فماذا ستُرجع الصيغة <code class="inline-code">=INDIRECT(A1)</code>؟</p>
+<p><strong>الإجابة:</strong> ستُرجع القيمة الموجودة في الخلية <code class="inline-code">D5</code> من ورقة العمل المسماة <code class="inline-code">Sheet3</code>.</p>
+<h2 class="section-title" id="section-77"><span class="section-number">10.24</span>9. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>استخدام التطابق التام (FALSE أو 0):</strong> في معظم حالات البحث، سترغب في الحصول على تطابق تام. لذا، تذكر دائمًا استخدام <code class="inline-code">FALSE</code> لـ <code class="inline-code">VLOOKUP</code> و <code class="inline-code">HLOOKUP</code>، و <code class="inline-code">0</code> لـ <code class="inline-code">MATCH</code> و <code class="inline-code">XLOOKUP</code> (إذا لم تكن بحاجة إلى تطابق تقريبي).</li>
+<li>  <strong>تثبيت النطاقات:</strong> عند نسخ صيغ البحث والمرجع، تأكد من تثبيت النطاقات باستخدام علامات الدولار (<code class="inline-code">$</code>) (مثلاً <code class="inline-code">A$2:C$10</code> أو <code class="inline-code">A:A</code>) لمنعها من التغير بشكل غير مقصود.</li>
+<li>  <strong>التعامل مع الأخطاء (<code class="inline-code">#N/A</code>):</strong> إذا لم يتم العثور على قيمة البحث، فستُرجع دوال مثل <code class="inline-code">VLOOKUP</code> و <code class="inline-code">MATCH</code> خطأ <code class="inline-code">#N/A</code>. استخدم دالة <code class="inline-code">IFERROR</code> (المغطاة في المحور السابق) للتعامل مع هذه الأخطاء بأناقة وعرض رسالة مخصصة بدلاً من الخطأ.</li>
+<li>  <strong>XLOOKUP هي المستقبل:</strong> إذا كانت متاحة في إصدار Google Sheets الذي تستخدمه، فابدأ في استخدام <code class="inline-code">XLOOKUP</code> بدلاً من <code class="inline-code">VLOOKUP</code> و <code class="inline-code">INDEX/MATCH</code> لتبسيط صيغك وزيادة مرونتها.</li>
+<li>  <strong>أداء الدوال:</strong> في جداول البيانات الكبيرة جدًا، قد تؤثر دوال البحث والمرجع على الأداء. حاول تقليل استخدامها على نطاق واسع أو استخدمها على نطاقات محددة بدلاً من أعمدة كاملة إذا كان الأداء يمثل مشكلة.</li>
+<li>  <strong>البيانات المرتبة:</strong> إذا كنت تستخدم <code class="inline-code">VLOOKUP</code> أو <code class="inline-code">HLOOKUP</code> أو <code class="inline-code">MATCH</code> مع تطابق تقريبي (<code class="inline-code">TRUE</code> أو <code class="inline-code">1</code> أو <code class="inline-code">-1</code>)، فتأكد من أن عمود البحث (أو الصف) مرتب تصاعديًا (أو تنازليًا) بشكل صحيح لتجنب النتائج غير المتوقعة.</li>
+</ul>
+<h2 class="section-title" id="section-79"><span class="section-number">10.25</span>10. ملخص المحور التاسع</h2>
+<p>في هذا المحور، استكشفنا دوال البحث والمرجع الأساسية والمتقدمة في Google Sheets. تعلمنا كيفية استخدام <code class="inline-code">VLOOKUP</code> للبحث العمودي، و <code class="inline-code">HLOOKUP</code> للبحث الأفقي. تعمقنا في قوة ومرونة دمج <code class="inline-code">INDEX</code> و <code class="inline-code">MATCH</code> كبديل لـ <code class="inline-code">VLOOKUP</code>، ثم قدمنا دالة <code class="inline-code">XLOOKUP</code> الحديثة كحل شامل وأكثر كفاءة. أخيرًا، استعرضنا دالة <code class="inline-code">INDIRECT</code> لإنشاء مراجع ديناميكية. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية استخراج البيانات بفعالية من جداول البيانات الكبيرة، مما يقلل من العمل اليدوي ويزيد من دقة تحليلاتك. إتقان هذه الدوال سيجعلك قادرًا على بناء حلول بيانات أكثر تعقيدًا وديناميكية في Google Sheets.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-10"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-10').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-10" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-9.html" class="btn btn-secondary" style="text-decoration: none;">← دوال المنطق</a>
+        <a href="lesson-11.html" class="btn btn-primary" style="text-decoration: none;">دوال التصفية والترتيب →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. دالة VLOOKUP (البحث العمودي)</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. دالة HLOOKUP (البحث الأفقي)</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. دالة INDEX (الفهرس)</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. دالة MATCH (المطابقة)</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. دمج INDEX و MATCH (بديل قوي لـ VLOOKUP)</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. دالة XLOOKUP (البحث المتقدم)</a></li><li class="toc-item"><a href="#section-7" class="toc-link">7. دالة INDIRECT (المرجع غير المباشر)</a></li><li class="toc-item"><a href="#section-8" class="toc-link">8. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-9" class="toc-link">9. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-10" class="toc-link">10. ملخص المحور التاسع</a></li>
+        <li class="toc-item"><a href="#simulator-10" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-10" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=INDIRECT</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=HLOOKUP</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=MATCH</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=INDEX</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=VLOOKUP</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=XLOOKUP</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-10', { rows: 6, cols: 5 });
+    app.currentLesson = 10;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

@@ -1,0 +1,4922 @@
+[
+  {
+    "id": "lesson-1",
+    "type": "lesson",
+    "title": "واجهة برنامج Google Sheets",
+    "content": "المحور الأول: واجهة برنامج Google Sheets\n1.1مقدمة\nتُعد جداول بيانات Google Sheets أداة قوية ومرنة لمعالجة البيانات، تحليلها، وتصورها. سواء كنت مستخدمًا جديدًا أو خبيرًا، فإن فهم واجهة البرنامج هو الخطوة الأولى لإتقان هذه الأداة. ستأخذك هذه الوحدة في جولة تفصيلية عبر المكونات الرئيسية لواجهة Google Sheets، مع التركيز على كيفية التفاعل معها لزيادة إنتاجيتك.\n1.21. نظرة عامة على الواجهة الرئيسية\nعند فتح أي جدول بيانات جديد أو موجود في Google Sheets، ستلاحظ مجموعة من العناصر المنظمة بعناية. هذه العنا",
+    "url": "lessons/lesson-1.html",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lesson-1-section-1",
+    "type": "section",
+    "title": "واجهة برنامج Google Sheets - 1.1مقدمة",
+    "content": "1.1مقدمة",
+    "url": "lessons/lesson-1.html",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lesson-1-section-2",
+    "type": "section",
+    "title": "واجهة برنامج Google Sheets - 1.21. نظرة عامة على الواجهة الرئيسية",
+    "content": "1.21. نظرة عامة على الواجهة الرئيسية",
+    "url": "lessons/lesson-1.html",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lesson-1-section-3",
+    "type": "section",
+    "title": "واجهة برنامج Google Sheets - 1.92. التنقل والتحديد",
+    "content": "1.92. التنقل والتحديد",
+    "url": "lessons/lesson-1.html",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lesson-1-section-4",
+    "type": "section",
+    "title": "واجهة برنامج Google Sheets - 1.103. أمثلة وأسئلة",
+    "content": "1.103. أمثلة وأسئلة",
+    "url": "lessons/lesson-1.html",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lesson-1-section-5",
+    "type": "section",
+    "title": "واجهة برنامج Google Sheets - 1.114. ملاحظات احترافية",
+    "content": "1.114. ملاحظات احترافية",
+    "url": "lessons/lesson-1.html",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lesson-1-section-6",
+    "type": "section",
+    "title": "واجهة برنامج Google Sheets - 1.125. ملخص المحور الأول",
+    "content": "1.125. ملخص المحور الأول",
+    "url": "lessons/lesson-1.html",
+    "tags": [
+      "interface",
+      "basics",
+      "navigation"
+    ]
+  },
+  {
+    "id": "lesson-2",
+    "type": "lesson",
+    "title": "التنسيق في Google Sheets",
+    "content": "المحور الثاني: Formatting (التنسيق) في Google Sheets\n2.1مقدمة\nالتنسيق هو فن جعل بياناتك ليست فقط مقروءة وواضحة، بل أيضًا جذابة ومفهومة بصريًا. في Google Sheets، لا يقتصر التنسيق على الجماليات فحسب، بل يلعب دورًا حاسمًا في إبراز المعلومات الهامة، تسهيل التحليل، وتحسين تجربة المستخدم. ستتعلم في هذا المحور كيفية استخدام أدوات التنسيق المختلفة لتحويل بياناتك الأولية إلى تقارير احترافية ولوحات معلومات فعالة.\n2.21. تنسيق الخطوط والنصوص\nتغيير مظهر النص هو أحد أبسط وأكثر أشكال التنسيق شيوعًا، ولكنه فعال",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-8",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.1مقدمة",
+    "content": "2.1مقدمة",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-9",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.21. تنسيق الخطوط والنصوص",
+    "content": "2.21. تنسيق الخطوط والنصوص",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-10",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.62. تنسيق الأرقام والعملات والتواريخ",
+    "content": "2.62. تنسيق الأرقام والعملات والتواريخ",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-11",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.103. تنسيق الخلايا والحدود والخلفيات",
+    "content": "2.103. تنسيق الخلايا والحدود والخلفيات",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-12",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.144. نسخ التنسيق (Paint Format)",
+    "content": "2.144. نسخ التنسيق (Paint Format)",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-13",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.155. أمثلة وأسئلة",
+    "content": "2.155. أمثلة وأسئلة",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-14",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.166. ملاحظات احترافية",
+    "content": "2.166. ملاحظات احترافية",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-2-section-15",
+    "type": "section",
+    "title": "التنسيق في Google Sheets - 2.177. ملخص المحور الثاني",
+    "content": "2.177. ملخص المحور الثاني",
+    "url": "lessons/lesson-2.html",
+    "tags": [
+      "formatting",
+      "fonts",
+      "colors",
+      "borders"
+    ]
+  },
+  {
+    "id": "lesson-3",
+    "type": "lesson",
+    "title": "التنسيق الشرطي",
+    "content": "المحور الثالث: Conditional Formatting (التنسيق الشرطي) في Google Sheets\n3.1مقدمة\nالتنسيق الشرطي هو أداة قوية في Google Sheets تسمح لك بتطبيق تنسيقات معينة على الخلايا بناءً على قواعد محددة. بدلاً من تنسيق الخلايا يدويًا، يمكنك جعل Google Sheets يقوم بذلك تلقائيًا عندما تستوفي البيانات شروطًا معينة. هذه الميزة لا تجعل جداول البيانات أكثر جاذبية بصريًا فحسب، بل تساعد أيضًا في إبراز الأنماط، القيم الشاذة، والبيانات الهامة بسرعة وفعالية، مما يسهل التحليل واتخاذ القرارات.\n3.21. أساسيات التنسيق الشرطي",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-section-17",
+    "type": "section",
+    "title": "التنسيق الشرطي - 3.1مقدمة",
+    "content": "3.1مقدمة",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-section-18",
+    "type": "section",
+    "title": "التنسيق الشرطي - 3.21. أساسيات التنسيق الشرطي",
+    "content": "3.21. أساسيات التنسيق الشرطي",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-section-19",
+    "type": "section",
+    "title": "التنسيق الشرطي - 3.92. إدارة قواعد التنسيق الشرطي",
+    "content": "3.92. إدارة قواعد التنسيق الشرطي",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-section-20",
+    "type": "section",
+    "title": "التنسيق الشرطي - 3.103. أمثلة عملية",
+    "content": "3.103. أمثلة عملية",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-section-21",
+    "type": "section",
+    "title": "التنسيق الشرطي - 3.114. أسئلة وإجابات",
+    "content": "3.114. أسئلة وإجابات",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-section-22",
+    "type": "section",
+    "title": "التنسيق الشرطي - 3.125. ملاحظات احترافية",
+    "content": "3.125. ملاحظات احترافية",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-section-23",
+    "type": "section",
+    "title": "التنسيق الشرطي - 3.136. ملخص المحور الثالث",
+    "content": "3.136. ملخص المحور الثالث",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-3-formula-24",
+    "type": "formula",
+    "title": "AVERAGE(B2:B100)=",
+    "content": "AVERAGE(B2:B100)=",
+    "url": "lessons/lesson-3.html",
+    "tags": [
+      "formula",
+      "conditional",
+      "rules",
+      "color-scale",
+      "formulas"
+    ]
+  },
+  {
+    "id": "lesson-4",
+    "type": "lesson",
+    "title": "التحقق من صحة البيانات",
+    "content": "المحور الرابع: Data Validation (التحقق من صحة البيانات) في Google Sheets\n4.1مقدمة\nيُعد التحقق من صحة البيانات (Data Validation) ميزة حيوية في Google Sheets تضمن دقة وسلامة البيانات المدخلة. بدلاً من السماح للمستخدمين بإدخال أي شيء في أي خلية، يمكنك تحديد قواعد وشروط معينة يجب أن تلتزم بها البيانات. هذه الأداة تقلل من الأخطاء، تحسن جودة البيانات، وتجعل جداول البيانات أكثر موثوقية وسهولة في الاستخدام، خاصة عند العمل مع فرق أو عند جمع البيانات من مصادر متعددة.\n4.21. أساسيات التحقق من صحة البيانات\nل",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-section-26",
+    "type": "section",
+    "title": "التحقق من صحة البيانات - 4.1مقدمة",
+    "content": "4.1مقدمة",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-section-27",
+    "type": "section",
+    "title": "التحقق من صحة البيانات - 4.21. أساسيات التحقق من صحة البيانات",
+    "content": "4.21. أساسيات التحقق من صحة البيانات",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-section-28",
+    "type": "section",
+    "title": "التحقق من صحة البيانات - 4.142. إدارة قواعد التحقق من صحة البيانات",
+    "content": "4.142. إدارة قواعد التحقق من صحة البيانات",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-section-29",
+    "type": "section",
+    "title": "التحقق من صحة البيانات - 4.153. أمثلة عملية",
+    "content": "4.153. أمثلة عملية",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-section-30",
+    "type": "section",
+    "title": "التحقق من صحة البيانات - 4.164. أسئلة وإجابات",
+    "content": "4.164. أسئلة وإجابات",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-section-31",
+    "type": "section",
+    "title": "التحقق من صحة البيانات - 4.175. ملاحظات احترافية",
+    "content": "4.175. ملاحظات احترافية",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-section-32",
+    "type": "section",
+    "title": "التحقق من صحة البيانات - 4.186. ملخص المحور الرابع",
+    "content": "4.186. ملخص المحور الرابع",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-formula-33",
+    "type": "formula",
+    "title": "=F2>E2",
+    "content": "=F2>E2",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "formula",
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-4-formula-34",
+    "type": "formula",
+    "title": "=LEN(G2)=5",
+    "content": "=LEN(G2)=5",
+    "url": "lessons/lesson-4.html",
+    "tags": [
+      "formula",
+      "validation",
+      "dropdown",
+      "rules",
+      "data-quality"
+    ]
+  },
+  {
+    "id": "lesson-5",
+    "type": "lesson",
+    "title": "الدوال الحسابية الأساسية",
+    "content": "المحور الخامس: الدوال الحسابية الأساسية في Google Sheets\n5.1مقدمة\nتُعد الدوال الحسابية الأساسية العمود الفقري لأي تحليل بيانات في Google Sheets. إنها تسمح لك بإجراء عمليات رياضية بسيطة ومعقدة على الأرقام، مما يحول البيانات الأولية إلى معلومات ذات معنى. سواء كنت تجمع مبيعات، تحسب متوسط درجات، أو تجري عمليات طرح وضرب، فإن فهم هذه الدوال هو المفتاح لإتقان جداول البيانات. في هذا المحور، سنتعمق في أهم الدوال الحسابية، وكيفية استخدامها بفعالية، مع أمثلة عملية وملاحظات احترافية.\n5.21. العمليات الحسابية",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-36",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.1مقدمة",
+    "content": "5.1مقدمة",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-37",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.21. العمليات الحسابية الأساسية (Basic Arithmetic Operations)",
+    "content": "5.21. العمليات الحسابية الأساسية (Basic Arithmetic Operations)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-38",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.32. دالة SUM (الجمع)",
+    "content": "5.32. دالة SUM (الجمع)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-39",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.63. دالة AVERAGE (المتوسط)",
+    "content": "5.63. دالة AVERAGE (المتوسط)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-40",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.94. دالة MAX (الحد الأقصى) ودالة MIN (الحد الأدنى)",
+    "content": "5.94. دالة MAX (الحد الأقصى) ودالة MIN (الحد الأدنى)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-41",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.125. دالة COUNT (العد)",
+    "content": "5.125. دالة COUNT (العد)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-42",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.156. دالة PRODUCT (الضرب)",
+    "content": "5.156. دالة PRODUCT (الضرب)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-43",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.187. دالة QUOTIENT (ناتج القسمة الصحيح)",
+    "content": "5.187. دالة QUOTIENT (ناتج القسمة الصحيح)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-44",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.218. دالة MOD (باقي القسمة)",
+    "content": "5.218. دالة MOD (باقي القسمة)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-45",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.249. أمثلة وأسئلة",
+    "content": "5.249. أمثلة وأسئلة",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-46",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.2510. ملاحظات احترافية",
+    "content": "5.2510. ملاحظات احترافية",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-section-47",
+    "type": "section",
+    "title": "الدوال الحسابية الأساسية - 5.2611. ملخص المحور الخامس",
+    "content": "5.2611. ملخص المحور الخامس",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-48",
+    "type": "formula",
+    "title": "=10+5",
+    "content": "=10+5",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-49",
+    "type": "formula",
+    "title": "=10-5",
+    "content": "=10-5",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-50",
+    "type": "formula",
+    "title": "=10*5",
+    "content": "=10*5",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-51",
+    "type": "formula",
+    "title": "=10/5",
+    "content": "=10/5",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-52",
+    "type": "formula",
+    "title": "=10^2",
+    "content": "=10^2",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-53",
+    "type": "formula",
+    "title": "=10%",
+    "content": "=10%",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-54",
+    "type": "formula",
+    "title": "=SUM(A1:A10)",
+    "content": "=SUM(A1:A10)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-55",
+    "type": "formula",
+    "title": "=SUM(B1, B5, B9)",
+    "content": "=SUM(B1, B5, B9)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-56",
+    "type": "formula",
+    "title": "=SUM(C1:C5, 10, D1)",
+    "content": "=SUM(C1:C5, 10, D1)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-57",
+    "type": "formula",
+    "title": "=AVERAGE(A1:A10)",
+    "content": "=AVERAGE(A1:A10)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-58",
+    "type": "formula",
+    "title": "=AVERAGE(B1, B5, B9)",
+    "content": "=AVERAGE(B1, B5, B9)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-59",
+    "type": "formula",
+    "title": "=MAX(A1:A10)",
+    "content": "=MAX(A1:A10)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-60",
+    "type": "formula",
+    "title": "=MIN(B1, B5, B9)",
+    "content": "=MIN(B1, B5, B9)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-61",
+    "type": "formula",
+    "title": "=COUNT(A1:A10)",
+    "content": "=COUNT(A1:A10)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-62",
+    "type": "formula",
+    "title": "=PRODUCT(A1:A3)",
+    "content": "=PRODUCT(A1:A3)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-63",
+    "type": "formula",
+    "title": "=PRODUCT(B1, 5, C1:C2)",
+    "content": "=PRODUCT(B1, 5, C1:C2)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-64",
+    "type": "formula",
+    "title": "=QUOTIENT(10, 3)",
+    "content": "=QUOTIENT(10, 3)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-65",
+    "type": "formula",
+    "title": "=QUOTIENT(A1, B1)",
+    "content": "=QUOTIENT(A1, B1)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-66",
+    "type": "formula",
+    "title": "=MOD(10, 3)",
+    "content": "=MOD(10, 3)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-67",
+    "type": "formula",
+    "title": "=MOD(A1, B1)",
+    "content": "=MOD(A1, B1)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-68",
+    "type": "formula",
+    "title": "=SUM(B2:B12)",
+    "content": "=SUM(B2:B12)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-69",
+    "type": "formula",
+    "title": "=AVERAGE(B2:B12)",
+    "content": "=AVERAGE(B2:B12)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-70",
+    "type": "formula",
+    "title": "=MAX(C2:C20)",
+    "content": "=MAX(C2:C20)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-71",
+    "type": "formula",
+    "title": "=MIN(C2:C20)",
+    "content": "=MIN(C2:C20)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-72",
+    "type": "formula",
+    "title": "=COUNT(D2:D50)",
+    "content": "=COUNT(D2:D50)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-73",
+    "type": "formula",
+    "title": "=SUM(A1:A5)",
+    "content": "=SUM(A1:A5)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-74",
+    "type": "formula",
+    "title": "=AVERAGE(B1:B3)",
+    "content": "=AVERAGE(B1:B3)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-75",
+    "type": "formula",
+    "title": "=MAX(C2:C100)",
+    "content": "=MAX(C2:C100)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-5-formula-76",
+    "type": "formula",
+    "title": "=MOD(17, 5)",
+    "content": "=MOD(17, 5)",
+    "url": "lessons/lesson-5.html",
+    "tags": [
+      "formula",
+      "sum",
+      "average",
+      "max",
+      "min",
+      "count",
+      "math"
+    ]
+  },
+  {
+    "id": "lesson-6",
+    "type": "lesson",
+    "title": "مشاريع عملية",
+    "content": "مشاريع عملية على Google Sheets\nفي هذا القسم، سنقدم خمسة مشاريع عملية متكاملة على Google Sheets، مصممة لتطبيق المفاهيم والدوال التي تعلمتها في المحاور السابقة. كل مشروع سيشمل وصفًا تفصيليًا، خطوات التنفيذ، وتوضيحًا للدوال والأدوات المستخدمة، بالإضافة إلى ملاحظات احترافية.\n6.1المشروع الأول: نظام تتبع الميزانية الشخصية\nالوصف\nيهدف هذا المشروع إلى بناء نظام بسيط وفعال لتتبع الميزانية الشخصية، مما يساعد المستخدم على مراقبة دخله ومصروفاته وتحديد أين تذهب أمواله. سيتضمن جدول بيانات لإدخال المعاملات، لوح",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-section-78",
+    "type": "section",
+    "title": "مشاريع عملية - 6.1المشروع الأول: نظام تتبع الميزانية الشخصية",
+    "content": "6.1المشروع الأول: نظام تتبع الميزانية الشخصية",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-section-79",
+    "type": "section",
+    "title": "مشاريع عملية - 6.9المشروع الثاني: نظام إدارة المخزون البسيط",
+    "content": "6.9المشروع الثاني: نظام إدارة المخزون البسيط",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-section-80",
+    "type": "section",
+    "title": "مشاريع عملية - 6.18المشروع الثالث: نظام تتبع المهام والمشاريع",
+    "content": "6.18المشروع الثالث: نظام تتبع المهام والمشاريع",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-section-81",
+    "type": "section",
+    "title": "مشاريع عملية - 6.27المشروع الرابع: نظام إدارة علاقات العملاء (CRM) بسيط",
+    "content": "6.27المشروع الرابع: نظام إدارة علاقات العملاء (CRM) بسيط",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-section-82",
+    "type": "section",
+    "title": "مشاريع عملية - 6.35المشروع الخامس: نظام تتبع الحضور والانصراف للموظفين",
+    "content": "6.35المشروع الخامس: نظام تتبع الحضور والانصراف للموظفين",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-section-83",
+    "type": "section",
+    "title": "مشاريع عملية - 6.45الخلاصة",
+    "content": "6.45الخلاصة",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-84",
+    "type": "formula",
+    "title": "=SUMIFS(المعاملات!E:E, المعاملات!D:D, \"دخل\", المعا",
+    "content": "=SUMIFS(المعاملات!E:E, المعاملات!D:D, \"دخل\", المعاملات!A:A, \">=\"&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{\"يناير\",\"فبراير\",\"مارس\",\"أبريل\",\"مايو\",\"يونيو\",\"يوليو\",\"أغسطس\",\"سبتمبر\",\"أكتوبر\",\"نوفمبر\",\"ديسمبر\"},0),1),-1)+1, المعاملات!A:A, \"<=\"&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{\"يناير\",\"فبراير\",\"مارس\",\"أبريل\",\"مايو\",\"يونيو\",\"يوليو\",\"أغسطس\",\"سبتمبر\",\"أكتوبر\",\"نوفمبر\",\"ديسمبر\"},0),1),0))",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-85",
+    "type": "formula",
+    "title": "=SUMIFS(المعاملات!E:E, المعاملات!D:D, \"مصروف\", الم",
+    "content": "=SUMIFS(المعاملات!E:E, المعاملات!D:D, \"مصروف\", المعاملات!A:A, \">=\"&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{\"يناير\",\"فبراير\",\"مارس\",\"مارس\",\"أبريل\",\"مايو\",\"يونيو\",\"يوليو\",\"أغسطس\",\"سبتمبر\",\"أكتوبر\",\"نوفمبر\",\"ديسمبر\"},0),1),-1)+1, المعاملات!A:A, \"<=\"&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{\"يناير\",\"فبراير\",\"مارس\",\"أبريل\",\"مايو\",\"يونيو\",\"يوليو\",\"أغسطس\",\"سبتمبر\",\"أكتوبر\",\"نوفمبر\",\"ديسمبر\"},0),1),0))",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-86",
+    "type": "formula",
+    "title": "=B3-B4",
+    "content": "=B3-B4",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-87",
+    "type": "formula",
+    "title": "=QUERY(المعاملات!A:E, \"SELECT C, SUM(E) WHERE D = ",
+    "content": "=QUERY(المعاملات!A:E, \"SELECT C, SUM(E) WHERE D = 'مصروف' AND MONTH(A)+1 = \"&MATCH(B1,{\"يناير\",\"فبراير\",\"مارس\",\"أبريل\",\"مايو\",\"يونيو\",\"يوليو\",\"أغسطس\",\"سبتمبر\",\"أكتوبر\",\"نوفمبر\",\"ديسمبر\"},0)&\" GROUP BY C ORDER BY SUM(E) DESC LABEL SUM(E) 'إجمالي المصروفات'\", 1)",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-88",
+    "type": "formula",
+    "title": "=SUMIF(الواردات!B:B, A2, الواردات!C:C) - SUMIF(الص",
+    "content": "=SUMIF(الواردات!B:B, A2, الواردات!C:C) - SUMIF(الصادرات!B:B, A2, الصادرات!C:C)",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-89",
+    "type": "formula",
+    "title": "=IF(F2<=0, \"نفد\", IF(F2<=E2, \"منخفض\", \"كافٍ\"))",
+    "content": "=IF(F2<=0, \"نفد\", IF(F2<=E2, \"منخفض\", \"كافٍ\"))",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-90",
+    "type": "formula",
+    "title": "=IF(F2=\"مكتملة\", 0, IF(D2=\"\", \"\", D2-TODAY()))",
+    "content": "=IF(F2=\"مكتملة\", 0, IF(D2=\"\", \"\", D2-TODAY()))",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-91",
+    "type": "formula",
+    "title": "=IF(F2=\"مكتملة\", \"مكتملة\", IF(H2<0, \"متأخر\", IF(H2",
+    "content": "=IF(F2=\"مكتملة\", \"مكتملة\", IF(H2<0, \"متأخر\", IF(H2<=7, \"قريب\", \"في الموعد\")))",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-92",
+    "type": "formula",
+    "title": "=MAX(FILTER(التفاعلات!A:A, التفاعلات!B:B=A2))",
+    "content": "=MAX(FILTER(التفاعلات!A:A, التفاعلات!B:B=A2))",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-93",
+    "type": "formula",
+    "title": "=IFNA(MAX(FILTER(التفاعلات!A:A, التفاعلات!B:B=A2))",
+    "content": "=IFNA(MAX(FILTER(التفاعلات!A:A, التفاعلات!B:B=A2)), \"لا يوجد تفاعل\")",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-94",
+    "type": "formula",
+    "title": "=IF(AND(C2<>\"\", D2<>\"\"), (D2-C2)*24, \"\")",
+    "content": "=IF(AND(C2<>\"\", D2<>\"\"), (D2-C2)*24, \"\")",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-95",
+    "type": "formula",
+    "title": "=IF(E2=\"\", \"\", IF(E2=VLOOKUP(B2, الموظفون!A:D, 4, ",
+    "content": "=IF(E2=\"\", \"\", IF(E2=VLOOKUP(B2, الموظفون!A:D, 4, FALSE), \"كامل\", IF(E2<VLOOKUP(B2, الموظفون!A:D, 4, FALSE), \"ناقص\", \"إضافي\")))",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-6-formula-96",
+    "type": "formula",
+    "title": "=SUMIFS(سجل الدوام!E:E, سجل الدوام!B:B, A4, سجل ال",
+    "content": "=SUMIFS(سجل الدوام!E:E, سجل الدوام!B:B, A4, سجل الدوام!A:A, \">=\"&$B$1, سجل الدوام!A:A, \"<=\"&$B$2)",
+    "url": "lessons/lesson-6.html",
+    "tags": [
+      "formula",
+      "projects",
+      "budget",
+      "inventory",
+      "crm",
+      "attendance"
+    ]
+  },
+  {
+    "id": "lesson-7",
+    "type": "lesson",
+    "title": "دوال العداد والإحصاء",
+    "content": "المحور السادس: دوال العداد والإحصاء في Google Sheets\n7.1مقدمة\nتُعد دوال العداد والإحصاء أدوات لا غنى عنها في Google Sheets لتحليل مجموعات البيانات الكبيرة واستخلاص معلومات قيمة منها. سواء كنت بحاجة إلى عد الخلايا التي تستوفي شروطًا معينة، أو حساب التكرارات، أو فهم التوزيع الإحصائي لبياناتك، فإن هذه الدوال توفر لك المرونة والقوة اللازمة. في هذا المحور، سنتناول مجموعة من دوال العداد والإحصاء الشائعة، مع التركيز على كيفية استخدامها لتحليل البيانات بفعالية.\n7.21. دوال العد (Counting Functions)\nتستخد",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-section-98",
+    "type": "section",
+    "title": "دوال العداد والإحصاء - 7.1مقدمة",
+    "content": "7.1مقدمة",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-section-99",
+    "type": "section",
+    "title": "دوال العداد والإحصاء - 7.21. دوال العد (Counting Functions)",
+    "content": "7.21. دوال العد (Counting Functions)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-section-100",
+    "type": "section",
+    "title": "دوال العداد والإحصاء - 7.82. دوال الإحصاء (Statistical Functions)",
+    "content": "7.82. دوال الإحصاء (Statistical Functions)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-section-101",
+    "type": "section",
+    "title": "دوال العداد والإحصاء - 7.173. أمثلة وأسئلة",
+    "content": "7.173. أمثلة وأسئلة",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-section-102",
+    "type": "section",
+    "title": "دوال العداد والإحصاء - 7.184. ملاحظات احترافية",
+    "content": "7.184. ملاحظات احترافية",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-section-103",
+    "type": "section",
+    "title": "دوال العداد والإحصاء - 7.195. ملخص المحور السادس",
+    "content": "7.195. ملخص المحور السادس",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-104",
+    "type": "formula",
+    "title": "=COUNT(A1:A10)",
+    "content": "=COUNT(A1:A10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-105",
+    "type": "formula",
+    "title": "=COUNTA(B1:B10)",
+    "content": "=COUNTA(B1:B10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-106",
+    "type": "formula",
+    "title": "=COUNTBLANK(C1:C10)",
+    "content": "=COUNTBLANK(C1:C10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-107",
+    "type": "formula",
+    "title": "=COUNTIF(E1:E10, \">50\")",
+    "content": "=COUNTIF(E1:E10, \">50\")",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-108",
+    "type": "formula",
+    "title": "=COUNTIFS(F1:F10, \">100\", G1:G10, \"Completed\")",
+    "content": "=COUNTIFS(F1:F10, \">100\", G1:G10, \"Completed\")",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-109",
+    "type": "formula",
+    "title": "=AVERAGE(A1:A10)",
+    "content": "=AVERAGE(A1:A10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-110",
+    "type": "formula",
+    "title": "=MEDIAN(B1:B10)",
+    "content": "=MEDIAN(B1:B10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-111",
+    "type": "formula",
+    "title": "=MODE(C1:C10)",
+    "content": "=MODE(C1:C10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-112",
+    "type": "formula",
+    "title": "=STDEV(D1:D10)",
+    "content": "=STDEV(D1:D10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-113",
+    "type": "formula",
+    "title": "=STDEVP(E1:E10)",
+    "content": "=STDEVP(E1:E10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-114",
+    "type": "formula",
+    "title": "=VAR(F1:F10)",
+    "content": "=VAR(F1:F10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-115",
+    "type": "formula",
+    "title": "=VARP(G1:G10)",
+    "content": "=VARP(G1:G10)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-116",
+    "type": "formula",
+    "title": "=COUNTA(B2:B100)",
+    "content": "=COUNTA(B2:B100)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-117",
+    "type": "formula",
+    "title": "=COUNTIF(D2:D100, \"تم التسليم\")",
+    "content": "=COUNTIF(D2:D100, \"تم التسليم\")",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-118",
+    "type": "formula",
+    "title": "=COUNTIFS(C2:C100, \"الشمال\", D2:D100, \"تم التسليم\"",
+    "content": "=COUNTIFS(C2:C100, \"الشمال\", D2:D100, \"تم التسليم\")",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-119",
+    "type": "formula",
+    "title": "=AVERAGE(B2:B100)",
+    "content": "=AVERAGE(B2:B100)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-120",
+    "type": "formula",
+    "title": "=LARGE(B2:B100, 2)",
+    "content": "=LARGE(B2:B100, 2)",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-7-formula-121",
+    "type": "formula",
+    "title": "=COUNTIF(F2:F50, \">90\")",
+    "content": "=COUNTIF(F2:F50, \">90\")",
+    "url": "lessons/lesson-7.html",
+    "tags": [
+      "formula",
+      "count",
+      "countif",
+      "average",
+      "stdev",
+      "median",
+      "statistics"
+    ]
+  },
+  {
+    "id": "lesson-8",
+    "type": "lesson",
+    "title": "دوال النصوص",
+    "content": "المحور السابع: دوال النصوص في Google Sheets\n8.1مقدمة\nتُعد دوال النصوص في Google Sheets أدوات قوية لمعالجة البيانات النصية، والتي غالبًا ما تكون جزءًا كبيرًا من أي مجموعة بيانات. سواء كنت بحاجة إلى استخراج أجزاء معينة من النصوص، دمج سلاسل نصية، تغيير حالة الأحرف، أو تنظيف البيانات النصية، فإن هذه الدوال توفر لك المرونة والتحكم اللازمين. في هذا المحور، سنتناول مجموعة من دوال النصوص الشائعة، وكيفية استخدامها لتحويل وتنظيم بياناتك النصية بفعالية.\n8.21. دوال استخراج النصوص (Extracting Text)\n1.1 دالة ",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-123",
+    "type": "section",
+    "title": "دوال النصوص - 8.1مقدمة",
+    "content": "8.1مقدمة",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-124",
+    "type": "section",
+    "title": "دوال النصوص - 8.21. دوال استخراج النصوص (Extracting Text)",
+    "content": "8.21. دوال استخراج النصوص (Extracting Text)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-125",
+    "type": "section",
+    "title": "دوال النصوص - 8.62. دوال البحث عن النصوص (Finding Text)",
+    "content": "8.62. دوال البحث عن النصوص (Finding Text)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-126",
+    "type": "section",
+    "title": "دوال النصوص - 8.93. دوال دمج النصوص (Concatenating Text)",
+    "content": "8.93. دوال دمج النصوص (Concatenating Text)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-127",
+    "type": "section",
+    "title": "دوال النصوص - 8.124. دوال تغيير حالة الأحرف (Changing Case)",
+    "content": "8.124. دوال تغيير حالة الأحرف (Changing Case)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-128",
+    "type": "section",
+    "title": "دوال النصوص - 8.165. دوال تنظيف النصوص (Cleaning Text)",
+    "content": "8.165. دوال تنظيف النصوص (Cleaning Text)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-129",
+    "type": "section",
+    "title": "دوال النصوص - 8.196. دوال استبدال النصوص (Replacing Text)",
+    "content": "8.196. دوال استبدال النصوص (Replacing Text)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-130",
+    "type": "section",
+    "title": "دوال النصوص - 8.227. دوال أخرى مفيدة",
+    "content": "8.227. دوال أخرى مفيدة",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-131",
+    "type": "section",
+    "title": "دوال النصوص - 8.258. أمثلة وأسئلة",
+    "content": "8.258. أمثلة وأسئلة",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-132",
+    "type": "section",
+    "title": "دوال النصوص - 8.269. ملاحظات احترافية",
+    "content": "8.269. ملاحظات احترافية",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-section-133",
+    "type": "section",
+    "title": "دوال النصوص - 8.2710. ملخص المحور السابع",
+    "content": "8.2710. ملخص المحور السابع",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-134",
+    "type": "formula",
+    "title": "=LEFT(\"Google Sheets\", 6)",
+    "content": "=LEFT(\"Google Sheets\", 6)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-135",
+    "type": "formula",
+    "title": "=RIGHT(\"Google Sheets\", 6)",
+    "content": "=RIGHT(\"Google Sheets\", 6)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-136",
+    "type": "formula",
+    "title": "=MID(\"Google Sheets\", 8, 6)",
+    "content": "=MID(\"Google Sheets\", 8, 6)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-137",
+    "type": "formula",
+    "title": "=FIND(\"Sheets\", \"Google Sheets\")",
+    "content": "=FIND(\"Sheets\", \"Google Sheets\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-138",
+    "type": "formula",
+    "title": "=SEARCH(\"sheets\", \"Google Sheets\")",
+    "content": "=SEARCH(\"sheets\", \"Google Sheets\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-139",
+    "type": "formula",
+    "title": "=CONCATENATE(\"Hello\", \" \", \"World\")",
+    "content": "=CONCATENATE(\"Hello\", \" \", \"World\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-140",
+    "type": "formula",
+    "title": "=\"Hello\" & \" \" & \"World\"",
+    "content": "=\"Hello\" & \" \" & \"World\"",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-141",
+    "type": "formula",
+    "title": "=UPPER(\"google sheets\")",
+    "content": "=UPPER(\"google sheets\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-142",
+    "type": "formula",
+    "title": "=LOWER(\"GOOGLE SHEETS\")",
+    "content": "=LOWER(\"GOOGLE SHEETS\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-143",
+    "type": "formula",
+    "title": "=PROPER(\"google sheets is great\")",
+    "content": "=PROPER(\"google sheets is great\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-144",
+    "type": "formula",
+    "title": "=TRIM(\"  Hello   World  \")",
+    "content": "=TRIM(\"  Hello   World  \")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-145",
+    "type": "formula",
+    "title": "=CLEAN(A1)",
+    "content": "=CLEAN(A1)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-146",
+    "type": "formula",
+    "title": "=SUBSTITUTE(\"Hello World\", \"World\", \"Google\")",
+    "content": "=SUBSTITUTE(\"Hello World\", \"World\", \"Google\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-147",
+    "type": "formula",
+    "title": "=REPLACE(\"Google Sheets\", 8, 6, \"Docs\")",
+    "content": "=REPLACE(\"Google Sheets\", 8, 6, \"Docs\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-148",
+    "type": "formula",
+    "title": "=LEN(\"Google Sheets\")",
+    "content": "=LEN(\"Google Sheets\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-149",
+    "type": "formula",
+    "title": "=REPT(\"-\", 5)",
+    "content": "=REPT(\"-\", 5)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-150",
+    "type": "formula",
+    "title": "=RIGHT(A1, LEN(A1) - FIND(\"@\", A1))",
+    "content": "=RIGHT(A1, LEN(A1) - FIND(\"@\", A1))",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-151",
+    "type": "formula",
+    "title": "=A1 & \" \" & B1",
+    "content": "=A1 & \" \" & B1",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-152",
+    "type": "formula",
+    "title": "=CONCATENATE(A1, \" \", B1)",
+    "content": "=CONCATENATE(A1, \" \", B1)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-153",
+    "type": "formula",
+    "title": "=TRIM(A1)",
+    "content": "=TRIM(A1)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-154",
+    "type": "formula",
+    "title": "=RIGHT(B1, 8)",
+    "content": "=RIGHT(B1, 8)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-155",
+    "type": "formula",
+    "title": "=MID(B1, 6, 8)",
+    "content": "=MID(B1, 6, 8)",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-8-formula-156",
+    "type": "formula",
+    "title": "=SUBSTITUTE(\"This is an old text\", \"old\", \"new\")",
+    "content": "=SUBSTITUTE(\"This is an old text\", \"old\", \"new\")",
+    "url": "lessons/lesson-8.html",
+    "tags": [
+      "formula",
+      "text",
+      "concatenate",
+      "left",
+      "right",
+      "mid",
+      "trim"
+    ]
+  },
+  {
+    "id": "lesson-9",
+    "type": "lesson",
+    "title": "دوال المنطق",
+    "content": "المحور الثامن: دوال المنطق في Google Sheets\n9.1مقدمة\nتُعد دوال المنطق في Google Sheets أدوات أساسية لاتخاذ القرارات بناءً على شروط معينة. تسمح لك هذه الدوال بتقييم تعبيرات منطقية (True/False) وتنفيذ إجراءات مختلفة بناءً على نتيجة هذا التقييم. سواء كنت بحاجة إلى تصنيف البيانات، التحقق من شروط متعددة، أو التعامل مع حالات مختلفة، فإن دوال المنطق تمنحك القدرة على بناء جداول بيانات ديناميكية وذكية. في هذا المحور، سنتعمق في أهم الدوال المنطقية، وكيفية استخدامها بفعالية، مع أمثلة عملية وملاحظات احترافي",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-158",
+    "type": "section",
+    "title": "دوال المنطق - 9.1مقدمة",
+    "content": "9.1مقدمة",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-159",
+    "type": "section",
+    "title": "دوال المنطق - 9.21. دالة IF (إذا)",
+    "content": "9.21. دالة IF (إذا)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-160",
+    "type": "section",
+    "title": "دوال المنطق - 9.52. دالة IFS (إذا متعددة الشروط)",
+    "content": "9.52. دالة IFS (إذا متعددة الشروط)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-161",
+    "type": "section",
+    "title": "دوال المنطق - 9.83. دالة AND (و)",
+    "content": "9.83. دالة AND (و)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-162",
+    "type": "section",
+    "title": "دوال المنطق - 9.114. دالة OR (أو)",
+    "content": "9.114. دالة OR (أو)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-163",
+    "type": "section",
+    "title": "دوال المنطق - 9.145. دالة NOT (ليس)",
+    "content": "9.145. دالة NOT (ليس)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-164",
+    "type": "section",
+    "title": "دوال المنطق - 9.176. دالة XOR (حصري أو)",
+    "content": "9.176. دالة XOR (حصري أو)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-165",
+    "type": "section",
+    "title": "دوال المنطق - 9.207. دالة IFERROR (إذا كان هناك خطأ)",
+    "content": "9.207. دالة IFERROR (إذا كان هناك خطأ)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-166",
+    "type": "section",
+    "title": "دوال المنطق - 9.238. أمثلة وأسئلة",
+    "content": "9.238. أمثلة وأسئلة",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-167",
+    "type": "section",
+    "title": "دوال المنطق - 9.249. ملاحظات احترافية",
+    "content": "9.249. ملاحظات احترافية",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-section-168",
+    "type": "section",
+    "title": "دوال المنطق - 9.2510. ملخص المحور الثامن",
+    "content": "9.2510. ملخص المحور الثامن",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-169",
+    "type": "formula",
+    "title": "=IF(A1>10, \"كبير\", \"صغير\")",
+    "content": "=IF(A1>10, \"كبير\", \"صغير\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-170",
+    "type": "formula",
+    "title": "=IF(B2=\"مكتمل\", \"تم\", \"قيد الانتظار\")",
+    "content": "=IF(B2=\"مكتمل\", \"تم\", \"قيد الانتظار\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-171",
+    "type": "formula",
+    "title": "=IFS(A1>90, \"ممتاز\", A1>80, \"جيد جداً\", A1>70, \"جي",
+    "content": "=IFS(A1>90, \"ممتاز\", A1>80, \"جيد جداً\", A1>70, \"جيد\", TRUE, \"مقبول\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-172",
+    "type": "formula",
+    "title": "=AND(A1>10, B1<20)",
+    "content": "=AND(A1>10, B1<20)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-173",
+    "type": "formula",
+    "title": "=IF(AND(C1=\"نعم\", D1>5), \"مؤهل\", \"غير مؤهل\")",
+    "content": "=IF(AND(C1=\"نعم\", D1>5), \"مؤهل\", \"غير مؤهل\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-174",
+    "type": "formula",
+    "title": "=OR(A1>10, B1<20)",
+    "content": "=OR(A1>10, B1<20)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-175",
+    "type": "formula",
+    "title": "=IF(OR(E1=\"عاجل\", F1=\"هام\"), \"مراجعة فورية\", \"مراج",
+    "content": "=IF(OR(E1=\"عاجل\", F1=\"هام\"), \"مراجعة فورية\", \"مراجعة عادية\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-176",
+    "type": "formula",
+    "title": "=NOT(A1=10)",
+    "content": "=NOT(A1=10)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-177",
+    "type": "formula",
+    "title": "=IF(NOT(ISBLANK(B1)), \"الخلية ليست فارغة\", \"الخلية",
+    "content": "=IF(NOT(ISBLANK(B1)), \"الخلية ليست فارغة\", \"الخلية فارغة\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-178",
+    "type": "formula",
+    "title": "=XOR(TRUE, FALSE)",
+    "content": "=XOR(TRUE, FALSE)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-179",
+    "type": "formula",
+    "title": "=XOR(TRUE, TRUE)",
+    "content": "=XOR(TRUE, TRUE)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-180",
+    "type": "formula",
+    "title": "=XOR(A1>10, B1<5)",
+    "content": "=XOR(A1>10, B1<5)",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-181",
+    "type": "formula",
+    "title": "=IFERROR(A1/B1, \"خطأ في القسمة\")",
+    "content": "=IFERROR(A1/B1, \"خطأ في القسمة\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-182",
+    "type": "formula",
+    "title": "=IFERROR(VLOOKUP(C1, D:E, 2, FALSE), \"غير موجود\")",
+    "content": "=IFERROR(VLOOKUP(C1, D:E, 2, FALSE), \"غير موجود\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-183",
+    "type": "formula",
+    "title": "=IF(A2>=50, \"ناجح\", \"راسب\")",
+    "content": "=IF(A2>=50, \"ناجح\", \"راسب\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-184",
+    "type": "formula",
+    "title": "=IF(AND(B2>100, C2>500), \"طلب كبير\", \"طلب عادي\")",
+    "content": "=IF(AND(B2>100, C2>500), \"طلب كبير\", \"طلب عادي\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-185",
+    "type": "formula",
+    "title": "=IF(OR(D2=\"نعم\", E2=\"نعم\"), \"طلب منتج أو خدمة\", \"ل",
+    "content": "=IF(OR(D2=\"نعم\", E2=\"نعم\"), \"طلب منتج أو خدمة\", \"لا يوجد طلب\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-186",
+    "type": "formula",
+    "title": "=IFERROR(AVERAGE(F2:F10), \"لا توجد بيانات لحساب ال",
+    "content": "=IFERROR(AVERAGE(F2:F10), \"لا توجد بيانات لحساب المتوسط\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-187",
+    "type": "formula",
+    "title": "AND(A1>10, B1=\"موافق\")",
+    "content": "AND(A1>10, B1=\"موافق\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-9-formula-188",
+    "type": "formula",
+    "title": "=IFERROR(VLOOKUP(lookup_value, range, index, FALSE",
+    "content": "=IFERROR(VLOOKUP(lookup_value, range, index, FALSE), \"لا يوجد بيانات\")",
+    "url": "lessons/lesson-9.html",
+    "tags": [
+      "formula",
+      "if",
+      "and",
+      "or",
+      "not",
+      "ifs",
+      "logical"
+    ]
+  },
+  {
+    "id": "lesson-10",
+    "type": "lesson",
+    "title": "دوال البحث والمرجع",
+    "content": "المحور التاسع: دوال البحث والمرجع في Google Sheets\n10.1مقدمة\nتُعد دوال البحث والمرجع من أقوى الأدوات في Google Sheets، حيث تسمح لك باستخراج بيانات محددة من جداول كبيرة بناءً على معايير معينة. بدلاً من البحث اليدوي عن المعلومات، تمكنك هذه الدوال من أتمتة عملية استرجاع البيانات، مما يوفر الوقت ويقلل من الأخطاء. سواء كنت بحاجة إلى جلب معلومات المنتج من قائمة أسعار، أو البحث عن تفاصيل الموظف من قاعدة بيانات، فإن إتقان هذه الدوال أمر بالغ الأهمية لأي مستخدم متقدم لـ Google Sheets. في هذا المحور، سنتع",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-190",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.1مقدمة",
+    "content": "10.1مقدمة",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-191",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.21. دالة VLOOKUP (البحث العمودي)",
+    "content": "10.21. دالة VLOOKUP (البحث العمودي)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-192",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.52. دالة HLOOKUP (البحث الأفقي)",
+    "content": "10.52. دالة HLOOKUP (البحث الأفقي)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-193",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.83. دالة INDEX (الفهرس)",
+    "content": "10.83. دالة INDEX (الفهرس)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-194",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.114. دالة MATCH (المطابقة)",
+    "content": "10.114. دالة MATCH (المطابقة)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-195",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.145. دمج INDEX و MATCH (بديل قوي لـ VLOOKUP)",
+    "content": "10.145. دمج INDEX و MATCH (بديل قوي لـ VLOOKUP)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-196",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.176. دالة XLOOKUP (البحث المتقدم)",
+    "content": "10.176. دالة XLOOKUP (البحث المتقدم)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-197",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.207. دالة INDIRECT (المرجع غير المباشر)",
+    "content": "10.207. دالة INDIRECT (المرجع غير المباشر)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-198",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.238. أمثلة وأسئلة",
+    "content": "10.238. أمثلة وأسئلة",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-199",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.249. ملاحظات احترافية",
+    "content": "10.249. ملاحظات احترافية",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-section-200",
+    "type": "section",
+    "title": "دوال البحث والمرجع - 10.2510. ملخص المحور التاسع",
+    "content": "10.2510. ملخص المحور التاسع",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-201",
+    "type": "formula",
+    "title": "=VLOOKUP(\"Apple\", A2:C10, 2, FALSE)",
+    "content": "=VLOOKUP(\"Apple\", A2:C10, 2, FALSE)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-202",
+    "type": "formula",
+    "title": "=VLOOKUP(B1, Products!A:D, 3, FALSE)",
+    "content": "=VLOOKUP(B1, Products!A:D, 3, FALSE)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-203",
+    "type": "formula",
+    "title": "=HLOOKUP(\"January\", A1:E5, 2, FALSE)",
+    "content": "=HLOOKUP(\"January\", A1:E5, 2, FALSE)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-204",
+    "type": "formula",
+    "title": "=INDEX(A1:C10, 3, 2)",
+    "content": "=INDEX(A1:C10, 3, 2)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-205",
+    "type": "formula",
+    "title": "=MATCH(\"Banana\", A1:A10, 0)",
+    "content": "=MATCH(\"Banana\", A1:A10, 0)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-206",
+    "type": "formula",
+    "title": "=MATCH(B1, C1:C10, 0)",
+    "content": "=MATCH(B1, C1:C10, 0)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-207",
+    "type": "formula",
+    "title": "=INDEX(column_to_return, MATCH(search_key, column_",
+    "content": "=INDEX(column_to_return, MATCH(search_key, column_to_search_in, 0))",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-208",
+    "type": "formula",
+    "title": "=INDEX(C:C, MATCH(\"Laptop\", B:B, 0))",
+    "content": "=INDEX(C:C, MATCH(\"Laptop\", B:B, 0))",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-209",
+    "type": "formula",
+    "title": "=XLOOKUP(\"Keyboard\", B:B, C:C, \"غير موجود\")",
+    "content": "=XLOOKUP(\"Keyboard\", B:B, C:C, \"غير موجود\")",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-210",
+    "type": "formula",
+    "title": "=XLOOKUP(A1, Product_IDs, Product_Names)",
+    "content": "=XLOOKUP(A1, Product_IDs, Product_Names)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-211",
+    "type": "formula",
+    "title": "=INDIRECT(A1)",
+    "content": "=INDIRECT(A1)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-212",
+    "type": "formula",
+    "title": "=INDIRECT(A1&\"!\"&B1)",
+    "content": "=INDIRECT(A1&\"!\"&B1)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-213",
+    "type": "formula",
+    "title": "=VLOOKUP(A2, Sheet1!B:C, 2, FALSE)",
+    "content": "=VLOOKUP(A2, Sheet1!B:C, 2, FALSE)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-214",
+    "type": "formula",
+    "title": "=INDEX(Sheet1!C:C, MATCH(A2, Sheet1!B:B, 0))",
+    "content": "=INDEX(Sheet1!C:C, MATCH(A2, Sheet1!B:B, 0))",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-215",
+    "type": "formula",
+    "title": "=XLOOKUP(A2, Sheet1!B:B, Sheet1!C:C, \"المنتج غير م",
+    "content": "=XLOOKUP(A2, Sheet1!B:B, Sheet1!C:C, \"المنتج غير موجود\")",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-216",
+    "type": "formula",
+    "title": "=XLOOKUP(A1, Employees!A:A, Employees!B:B, \"الموظف",
+    "content": "=XLOOKUP(A1, Employees!A:A, Employees!B:B, \"الموظف غير موجود\")",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-217",
+    "type": "formula",
+    "title": "=XLOOKUP(A1, Employees!A:A, Employees!C:C, \"الموظف",
+    "content": "=XLOOKUP(A1, Employees!A:A, Employees!C:C, \"الموظف غير موجود\")",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-218",
+    "type": "formula",
+    "title": "=XLOOKUP(A1, Employees!A:A, Employees!D:D, \"الموظف",
+    "content": "=XLOOKUP(A1, Employees!A:A, Employees!D:D, \"الموظف غير موجود\")",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-219",
+    "type": "formula",
+    "title": "=INDEX(column_to_return, MATCH(search_key, column_",
+    "content": "=INDEX(column_to_return, MATCH(search_key, column_to_search_in, 0))",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-10-formula-220",
+    "type": "formula",
+    "title": "=INDIRECT(A1)",
+    "content": "=INDIRECT(A1)",
+    "url": "lessons/lesson-10.html",
+    "tags": [
+      "formula",
+      "vlookup",
+      "xlookup",
+      "index",
+      "match",
+      "hlookup",
+      "indirect"
+    ]
+  },
+  {
+    "id": "lesson-11",
+    "type": "lesson",
+    "title": "دوال التصفية والترتيب",
+    "content": "المحور العاشر: دوال التصفية والترتيب في Google Sheets\n11.1مقدمة\nتُعد التصفية والترتيب من العمليات الأساسية في تحليل البيانات، حيث تسمح لك بتنظيم بياناتك والتركيز على المعلومات الأكثر أهمية. في Google Sheets، لا يقتصر الأمر على التصفية والترتيب اليدوي فحسب، بل توفر الدوال المتقدمة مثل FILTER و SORT و SORTN و UNIQUE القدرة على إجراء هذه العمليات ديناميكيًا باستخدام الصيغ. هذا يعني أن نتائج التصفية والترتيب يمكن أن تتغير تلقائيًا مع تغير البيانات الأصلية، مما يمنحك مرونة وقوة تحليلية لا مثيل لها. ف",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-222",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.1مقدمة",
+    "content": "11.1مقدمة",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-223",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.21. الترتيب اليدوي للبيانات (Manual Sorting)",
+    "content": "11.21. الترتيب اليدوي للبيانات (Manual Sorting)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-224",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.52. التصفية اليدوية للبيانات (Manual Filtering)",
+    "content": "11.52. التصفية اليدوية للبيانات (Manual Filtering)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-225",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.93. دالة FILTER (التصفية الديناميكية)",
+    "content": "11.93. دالة FILTER (التصفية الديناميكية)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-226",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.124. دالة SORT (الترتيب الديناميكي)",
+    "content": "11.124. دالة SORT (الترتيب الديناميكي)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-227",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.155. دالة SORTN (الترتيب مع تحديد عدد النتائج)",
+    "content": "11.155. دالة SORTN (الترتيب مع تحديد عدد النتائج)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-228",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.186. دالة UNIQUE (استخراج القيم الفريدة)",
+    "content": "11.186. دالة UNIQUE (استخراج القيم الفريدة)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-229",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.217. أمثلة وأسئلة",
+    "content": "11.217. أمثلة وأسئلة",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-230",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.228. ملاحظات احترافية",
+    "content": "11.228. ملاحظات احترافية",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-section-231",
+    "type": "section",
+    "title": "دوال التصفية والترتيب - 11.239. ملخص المحور العاشر",
+    "content": "11.239. ملخص المحور العاشر",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-232",
+    "type": "formula",
+    "title": "=FILTER(A2:C100, B2:B100>100)",
+    "content": "=FILTER(A2:C100, B2:B100>100)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-233",
+    "type": "formula",
+    "title": "=FILTER(A2:D100, C2:C100=\"الشمال\", D2:D100=\"تم الت",
+    "content": "=FILTER(A2:D100, C2:C100=\"الشمال\", D2:D100=\"تم التسليم\")",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-234",
+    "type": "formula",
+    "title": "=FILTER(A2:C100, (LEFT(A2:A100, 1)=\"A\") + (LEFT(A2",
+    "content": "=FILTER(A2:C100, (LEFT(A2:A100, 1)=\"A\") + (LEFT(A2:A100, 1)=\"B\"))",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-235",
+    "type": "formula",
+    "title": "=SORT(A2:C100, 2, TRUE)",
+    "content": "=SORT(A2:C100, 2, TRUE)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-236",
+    "type": "formula",
+    "title": "=SORT(A2:C100, 3, FALSE, 1, TRUE)",
+    "content": "=SORT(A2:C100, 3, FALSE, 1, TRUE)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-237",
+    "type": "formula",
+    "title": "=SORTN(A2:C100, 5, 0, 2, FALSE)",
+    "content": "=SORTN(A2:C100, 5, 0, 2, FALSE)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-238",
+    "type": "formula",
+    "title": "=SORTN(A2:C100, 3, 0, 2, TRUE)",
+    "content": "=SORTN(A2:C100, 3, 0, 2, TRUE)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-239",
+    "type": "formula",
+    "title": "=UNIQUE(A2:A100)",
+    "content": "=UNIQUE(A2:A100)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-240",
+    "type": "formula",
+    "title": "=UNIQUE(C2:C100)",
+    "content": "=UNIQUE(C2:C100)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-241",
+    "type": "formula",
+    "title": "=SORT(FILTER(A2:C100, B2:B100>500), 2, FALSE)",
+    "content": "=SORT(FILTER(A2:C100, B2:B100>500), 2, FALSE)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-242",
+    "type": "formula",
+    "title": "=UNIQUE(FILTER(A2:A100, B2:B100=\"الجنوب\"))",
+    "content": "=UNIQUE(FILTER(A2:A100, B2:B100=\"الجنوب\"))",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-243",
+    "type": "formula",
+    "title": "=SORTN(B2:B100, 10, 0, 1, FALSE)",
+    "content": "=SORTN(B2:B100, 10, 0, 1, FALSE)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-244",
+    "type": "formula",
+    "title": "=FILTER(A2:C100, C2:C100>=50, C2:C100<=100)",
+    "content": "=FILTER(A2:C100, C2:C100>=50, C2:C100<=100)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-11-formula-245",
+    "type": "formula",
+    "title": "=UNIQUE(D:D)",
+    "content": "=UNIQUE(D:D)",
+    "url": "lessons/lesson-11.html",
+    "tags": [
+      "formula",
+      "filter",
+      "sort",
+      "sortn",
+      "unique",
+      "query"
+    ]
+  },
+  {
+    "id": "lesson-12",
+    "type": "lesson",
+    "title": "دوال التاريخ والوقت",
+    "content": "المحور الحادي عشر: دوال التاريخ والوقت في Google Sheets\n12.1مقدمة\nتُعد دوال التاريخ والوقت في Google Sheets أدوات أساسية للتعامل مع البيانات الزمنية، والتي غالبًا ما تكون جزءًا لا يتجزأ من أي تحليل بيانات. سواء كنت بحاجة إلى حساب الفروقات بين التواريخ، استخراج مكونات معينة من التاريخ أو الوقت، أو تنسيقها بطرق مختلفة، فإن هذه الدوال توفر لك المرونة والدقة اللازمة. في هذا المحور، سنتناول مجموعة من دوال التاريخ والوقت الشائعة، وكيفية استخدامها لتحليل وتتبع الأحداث الزمنية بفعالية.\n12.21. فهم التوار",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-247",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.1مقدمة",
+    "content": "12.1مقدمة",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-248",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.21. فهم التواريخ والأوقات في Google Sheets",
+    "content": "12.21. فهم التواريخ والأوقات في Google Sheets",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-249",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.32. دوال التاريخ الأساسية",
+    "content": "12.32. دوال التاريخ الأساسية",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-250",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.83. دوال الوقت الأساسية",
+    "content": "12.83. دوال الوقت الأساسية",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-251",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.114. دوال حساب الفروقات الزمنية",
+    "content": "12.114. دوال حساب الفروقات الزمنية",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-252",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.165. دوال أيام العمل",
+    "content": "12.165. دوال أيام العمل",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-253",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.196. دوال أخرى مفيدة",
+    "content": "12.196. دوال أخرى مفيدة",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-254",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.237. أمثلة وأسئلة",
+    "content": "12.237. أمثلة وأسئلة",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-255",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.248. ملاحظات احترافية",
+    "content": "12.248. ملاحظات احترافية",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-section-256",
+    "type": "section",
+    "title": "دوال التاريخ والوقت - 12.259. ملخص المحور الحادي عشر",
+    "content": "12.259. ملخص المحور الحادي عشر",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-257",
+    "type": "formula",
+    "title": "=TODAY()",
+    "content": "=TODAY()",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-258",
+    "type": "formula",
+    "title": "=NOW()",
+    "content": "=NOW()",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-259",
+    "type": "formula",
+    "title": "=DATE(2024, 1, 15)",
+    "content": "=DATE(2024, 1, 15)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-260",
+    "type": "formula",
+    "title": "=YEAR(A1)",
+    "content": "=YEAR(A1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-261",
+    "type": "formula",
+    "title": "=MONTH(A1)",
+    "content": "=MONTH(A1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-262",
+    "type": "formula",
+    "title": "=DAY(A1)",
+    "content": "=DAY(A1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-263",
+    "type": "formula",
+    "title": "=TIME(14, 30, 0)",
+    "content": "=TIME(14, 30, 0)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-264",
+    "type": "formula",
+    "title": "=HOUR(A1)",
+    "content": "=HOUR(A1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-265",
+    "type": "formula",
+    "title": "=MINUTE(A1)",
+    "content": "=MINUTE(A1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-266",
+    "type": "formula",
+    "title": "=SECOND(A1)",
+    "content": "=SECOND(A1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-267",
+    "type": "formula",
+    "title": "=A1-B1",
+    "content": "=A1-B1",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-268",
+    "type": "formula",
+    "title": "=DATEDIF(A1, B1, \"Y\")",
+    "content": "=DATEDIF(A1, B1, \"Y\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-269",
+    "type": "formula",
+    "title": "=DATEDIF(A1, B1, \"M\")",
+    "content": "=DATEDIF(A1, B1, \"M\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-270",
+    "type": "formula",
+    "title": "=DATEDIF(A1, B1, \"D\")",
+    "content": "=DATEDIF(A1, B1, \"D\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-271",
+    "type": "formula",
+    "title": "=DATEDIF(A1, B1, \"YM\")",
+    "content": "=DATEDIF(A1, B1, \"YM\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-272",
+    "type": "formula",
+    "title": "=EDATE(\"2024-01-15\", 3)",
+    "content": "=EDATE(\"2024-01-15\", 3)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-273",
+    "type": "formula",
+    "title": "=EOMONTH(\"2024-01-15\", 0)",
+    "content": "=EOMONTH(\"2024-01-15\", 0)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-274",
+    "type": "formula",
+    "title": "=EOMONTH(\"2024-01-15\", 1)",
+    "content": "=EOMONTH(\"2024-01-15\", 1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-275",
+    "type": "formula",
+    "title": "=NETWORKDAYS(\"2024-01-01\", \"2024-01-31\", {\"2024-01",
+    "content": "=NETWORKDAYS(\"2024-01-01\", \"2024-01-31\", {\"2024-01-01\", \"2024-01-06\"})",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-276",
+    "type": "formula",
+    "title": "=WORKDAY(\"2024-01-01\", 10, {\"2024-01-06\"})",
+    "content": "=WORKDAY(\"2024-01-01\", 10, {\"2024-01-06\"})",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-277",
+    "type": "formula",
+    "title": "=WEEKDAY(\"2024-01-01\")",
+    "content": "=WEEKDAY(\"2024-01-01\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-278",
+    "type": "formula",
+    "title": "=WEEKNUM(\"2024-01-01\")",
+    "content": "=WEEKNUM(\"2024-01-01\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-279",
+    "type": "formula",
+    "title": "=ISOWEEKNUM(\"2024-01-01\")",
+    "content": "=ISOWEEKNUM(\"2024-01-01\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-280",
+    "type": "formula",
+    "title": "=DATEDIF(A1, TODAY(), \"Y\")",
+    "content": "=DATEDIF(A1, TODAY(), \"Y\")",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-281",
+    "type": "formula",
+    "title": "=WORKDAY(B1, 30, H1:H5)",
+    "content": "=WORKDAY(B1, 30, H1:H5)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-282",
+    "type": "formula",
+    "title": "=OR(WEEKDAY(C1, 2)=6, WEEKDAY(C1, 2)=7)",
+    "content": "=OR(WEEKDAY(C1, 2)=6, WEEKDAY(C1, 2)=7)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-283",
+    "type": "formula",
+    "title": "=DATE(2024,1,15) - DATE(2024,1,1)",
+    "content": "=DATE(2024,1,15) - DATE(2024,1,1)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-12-formula-284",
+    "type": "formula",
+    "title": "=EOMONTH(A1, 2)",
+    "content": "=EOMONTH(A1, 2)",
+    "url": "lessons/lesson-12.html",
+    "tags": [
+      "formula",
+      "date",
+      "time",
+      "today",
+      "now",
+      "datedif",
+      "networkdays"
+    ]
+  },
+  {
+    "id": "lesson-13",
+    "type": "lesson",
+    "title": "الصيغ المتقدمة",
+    "content": "المحور الثاني عشر: ADV Formulas (الصيغ المتقدمة) في Google Sheets\n13.1مقدمة\nبعد إتقان الدوال الأساسية والمتوسطة، حان الوقت للانتقال إلى عالم الصيغ المتقدمة في Google Sheets. هذه الصيغ تفتح آفاقًا جديدة لتحليل البيانات، أتمتة المهام، وإنشاء حلول قوية تتجاوز مجرد العمليات الحسابية البسيطة. ستتعلم في هذا المحور كيفية استخدام دوال المصفوفات، دوال الاستعلام، والدوال المدمجة لإنشاء صيغ ديناميكية وفعالة يمكنها التعامل مع مجموعات بيانات معقدة. إتقان هذه الصيغ سيحولك من مستخدم عادي إلى خبير في Google She",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-286",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.1مقدمة",
+    "content": "13.1مقدمة",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-287",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.21. دوال المصفوفات (Array Formulas)",
+    "content": "13.21. دوال المصفوفات (Array Formulas)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-288",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.72. دالة QUERY (الاستعلام)",
+    "content": "13.72. دالة QUERY (الاستعلام)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-289",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.113. دوال التجميع المتقدمة (Advanced Aggregation Functions)",
+    "content": "13.113. دوال التجميع المتقدمة (Advanced Aggregation Functions)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-290",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.144. دوال متقدمة أخرى",
+    "content": "13.144. دوال متقدمة أخرى",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-291",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.175. أمثلة وأسئلة",
+    "content": "13.175. أمثلة وأسئلة",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-292",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.186. ملاحظات احترافية",
+    "content": "13.186. ملاحظات احترافية",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-section-293",
+    "type": "section",
+    "title": "الصيغ المتقدمة - 13.197. ملخص المحور الثاني عشر",
+    "content": "13.197. ملخص المحور الثاني عشر",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-294",
+    "type": "formula",
+    "title": "=A2*B2",
+    "content": "=A2*B2",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-295",
+    "type": "formula",
+    "title": "=ARRAYFORMULA(A2:A10 * B2:B10)",
+    "content": "=ARRAYFORMULA(A2:A10 * B2:B10)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-296",
+    "type": "formula",
+    "title": "=ARRAYFORMULA(SUM(IF(C2:C10=\"المنتج أ\", D2:D10, 0)",
+    "content": "=ARRAYFORMULA(SUM(IF(C2:C10=\"المنتج أ\", D2:D10, 0)))",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-297",
+    "type": "formula",
+    "title": "=ARRAYFORMULA(A2:A10 & \" \" & B2:B10)",
+    "content": "=ARRAYFORMULA(A2:A10 & \" \" & B2:B10)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-298",
+    "type": "formula",
+    "title": "=QUERY(A1:D100, \"SELECT A, B, C WHERE B > 500 ORDE",
+    "content": "=QUERY(A1:D100, \"SELECT A, B, C WHERE B > 500 ORDER BY B DESC\", 1)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-299",
+    "type": "formula",
+    "title": "=QUERY(A1:C100, \"SELECT B, SUM(C) GROUP BY B LABEL",
+    "content": "=QUERY(A1:C100, \"SELECT B, SUM(C) GROUP BY B LABEL SUM(C) 'Total Sales'\", 1)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-300",
+    "type": "formula",
+    "title": "=SUMPRODUCT((A2:A10=\"المنتج أ\") <em> B2:B10 </em> ",
+    "content": "=SUMPRODUCT((A2:A10=\"المنتج أ\") <em> B2:B10 </em> C2:C10)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-301",
+    "type": "formula",
+    "title": "(A2:A10=\"المنتج أ\")",
+    "content": "(A2:A10=\"المنتج أ\")",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-302",
+    "type": "formula",
+    "title": "=AGGREGATE(9, 7, B2:B100)",
+    "content": "=AGGREGATE(9, 7, B2:B100)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-303",
+    "type": "formula",
+    "title": "=IMPORTRANGE(\"https://docs.google.com/spreadsheets",
+    "content": "=IMPORTRANGE(\"https://docs.google.com/spreadsheets/d/1abc...xyz/edit\", \"Sheet1!A1:C10\")",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-304",
+    "type": "formula",
+    "title": "=GOOGLEFINANCE(\"NASDAQ:GOOG\", \"price\")",
+    "content": "=GOOGLEFINANCE(\"NASDAQ:GOOG\", \"price\")",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-305",
+    "type": "formula",
+    "title": "=GOOGLEFINANCE(\"GOOG\", \"price\", TODAY()-30, TODAY(",
+    "content": "=GOOGLEFINANCE(\"GOOG\", \"price\", TODAY()-30, TODAY())",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-306",
+    "type": "formula",
+    "title": "=QUERY(Sheet1!A:D, \"SELECT B, SUM(C<em>D) WHERE A ",
+    "content": "=QUERY(Sheet1!A:D, \"SELECT B, SUM(C<em>D) WHERE A = '\"&A1&\"' GROUP BY B LABEL SUM(C</em>D) 'Total Sales'\", 1)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-307",
+    "type": "formula",
+    "title": "=AVERAGE(FILTER(Sheet1!B:C, Sheet1!B:B>=70, Sheet1",
+    "content": "=AVERAGE(FILTER(Sheet1!B:C, Sheet1!B:B>=70, Sheet1!C:C>=70))",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-13-formula-308",
+    "type": "formula",
+    "title": "=SUMPRODUCT((Product_Column=\"Specific Product\") <e",
+    "content": "=SUMPRODUCT((Product_Column=\"Specific Product\") <em> Quantity_Column </em> Unit_Price_Column)",
+    "url": "lessons/lesson-13.html",
+    "tags": [
+      "formula",
+      "arrayformula",
+      "query",
+      "sumproduct",
+      "importrange",
+      "googlefinance"
+    ]
+  },
+  {
+    "id": "lesson-14",
+    "type": "lesson",
+    "title": "الأخطاء في Google Sheets",
+    "content": "المحور الثالث عشر: Errors in Google Sheets (الأخطاء في Google Sheets)\n14.1مقدمة\nعند العمل مع Google Sheets، خاصة مع الصيغ المعقدة والبيانات الكبيرة، من الشائع جدًا مواجهة الأخطاء. هذه الأخطاء ليست بالضرورة علامة على الفشل، بل هي مؤشرات تساعدك على تحديد المشكلات في صيغك أو بياناتك وتصحيحها. فهم أنواع الأخطاء المختلفة، أسبابها، وكيفية معالجتها هو مهارة أساسية لأي مستخدم لـ Google Sheets. في هذا المحور، سنتعرف على الأخطاء الأكثر شيوعًا في Google Sheets، وكيفية تشخيصها، وتصحيحها، وحتى منعها باستخدام",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-section-310",
+    "type": "section",
+    "title": "الأخطاء في Google Sheets - 14.1مقدمة",
+    "content": "14.1مقدمة",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-section-311",
+    "type": "section",
+    "title": "الأخطاء في Google Sheets - 14.21. أنواع الأخطاء الشائعة وأسبابها",
+    "content": "14.21. أنواع الأخطاء الشائعة وأسبابها",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-section-312",
+    "type": "section",
+    "title": "الأخطاء في Google Sheets - 14.102. معالجة الأخطاء (Error Handling)",
+    "content": "14.102. معالجة الأخطاء (Error Handling)",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-section-313",
+    "type": "section",
+    "title": "الأخطاء في Google Sheets - 14.143. أمثلة وأسئلة",
+    "content": "14.143. أمثلة وأسئلة",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-section-314",
+    "type": "section",
+    "title": "الأخطاء في Google Sheets - 14.154. ملاحظات احترافية",
+    "content": "14.154. ملاحظات احترافية",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-section-315",
+    "type": "section",
+    "title": "الأخطاء في Google Sheets - 14.165. ملخص المحور الثالث عشر",
+    "content": "14.165. ملخص المحور الثالث عشر",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-316",
+    "type": "formula",
+    "title": "=IFERROR(A1/B1, \"لا يمكن القسمة على صفر\")",
+    "content": "=IFERROR(A1/B1, \"لا يمكن القسمة على صفر\")",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-317",
+    "type": "formula",
+    "title": "=IFNA(VLOOKUP(C1, D:E, 2, FALSE), \"المنتج غير موجو",
+    "content": "=IFNA(VLOOKUP(C1, D:E, 2, FALSE), \"المنتج غير موجود\")",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-318",
+    "type": "formula",
+    "title": "=IF(ISERROR(A1/B1), \"خطأ\", A1/B1)",
+    "content": "=IF(ISERROR(A1/B1), \"خطأ\", A1/B1)",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-319",
+    "type": "formula",
+    "title": "=B1/A1",
+    "content": "=B1/A1",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-320",
+    "type": "formula",
+    "title": "=IFERROR(B1/A1, \"---\")",
+    "content": "=IFERROR(B1/A1, \"---\")",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-321",
+    "type": "formula",
+    "title": "=IF(A1=0, \"---\", B1/A1)",
+    "content": "=IF(A1=0, \"---\", B1/A1)",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-322",
+    "type": "formula",
+    "title": "=VLOOKUP(A2, Products!B:C, 2, FALSE)",
+    "content": "=VLOOKUP(A2, Products!B:C, 2, FALSE)",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-323",
+    "type": "formula",
+    "title": "=IFNA(VLOOKUP(A2, Products!B:C, 2, FALSE), \"غير مت",
+    "content": "=IFNA(VLOOKUP(A2, Products!B:C, 2, FALSE), \"غير متوفر\")",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-324",
+    "type": "formula",
+    "title": "=IFERROR(VLOOKUP(A2, Products!B:C, 2, FALSE), \"غير",
+    "content": "=IFERROR(VLOOKUP(A2, Products!B:C, 2, FALSE), \"غير متوفر\")",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  },
+  {
+    "id": "lesson-14-formula-325",
+    "type": "formula",
+    "title": "=IF(AND(ISNUMBER(A1), ISNUMBER(B1)), A1+B1, \"أدخل ",
+    "content": "=IF(AND(ISNUMBER(A1), ISNUMBER(B1)), A1+B1, \"أدخل أرقامًا صحيحة\")",
+    "url": "lessons/lesson-14.html",
+    "tags": [
+      "formula",
+      "errors",
+      "iferror",
+      "ifna",
+      "debugging",
+      "troubleshooting"
+    ]
+  }
+]

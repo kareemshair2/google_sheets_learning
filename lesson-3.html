@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التنسيق الشرطي - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="3">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">التنسيق الشرطي</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          35 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          intermediate
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور الثالث: Conditional Formatting (التنسيق الشرطي) في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">3.1</span>مقدمة</h2>
+<p>التنسيق الشرطي هو أداة قوية في Google Sheets تسمح لك بتطبيق تنسيقات معينة على الخلايا بناءً على قواعد محددة. بدلاً من تنسيق الخلايا يدويًا، يمكنك جعل Google Sheets يقوم بذلك تلقائيًا عندما تستوفي البيانات شروطًا معينة. هذه الميزة لا تجعل جداول البيانات أكثر جاذبية بصريًا فحسب، بل تساعد أيضًا في إبراز الأنماط، القيم الشاذة، والبيانات الهامة بسرعة وفعالية، مما يسهل التحليل واتخاذ القرارات.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">3.2</span>1. أساسيات التنسيق الشرطي</h2>
+<p>للوصول إلى التنسيق الشرطي، اذهب إلى <code class="inline-code">تنسيق (Format) > التنسيق الشرطي (Conditional formatting)</code>. سيظهر شريط جانبي يسمح لك بإدارة قواعد التنسيق.</p>
+<h3 class="subsection-title">1.1 تحديد النطاق (Apply to range)</h3>
+<p>أول خطوة هي تحديد الخلايا أو النطاق الذي تريد تطبيق التنسيق الشرطي عليه. يمكن أن يكون هذا خلية واحدة، عمودًا كاملاً، صفًا كاملاً، أو نطاقًا متعدد الخلايا.</p>
+<h3 class="subsection-title">1.2 قواعد التنسيق (Format rules)</h3>
+<p>هنا تكمن قوة التنسيق الشرطي. يمكنك اختيار نوع القاعدة التي ستحدد متى يتم تطبيق التنسيق.</p>
+<h4 class="subsubsection-title">1.2.1 قواعد تستند إلى قيم الخلايا (Format cells if...)</h4>
+<p>هذه هي القواعد الأكثر شيوعًا وتطبيقًا، وتسمح لك بتنسيق الخلايا بناءً على محتواها أو قيمتها.</p>
+<ul class="content-list">
+<li>  <strong>الخلية ليست فارغة (Is not empty):</strong> تنسيق أي خلية تحتوي على بيانات.</li>
+<li>  <strong>الخلية فارغة (Is empty):</strong> تنسيق أي خلية لا تحتوي على بيانات.</li>
+<li>  <strong>النص يتضمن (Text contains):</strong> تنسيق الخلايا التي تحتوي على نص معين.</li>
+<li>  <strong>النص لا يتضمن (Text does not contain):</strong> تنسيق الخلايا التي لا تحتوي على نص معين.</li>
+<li>  <strong>النص يبدأ بـ (Text starts with):</strong> تنسيق الخلايا التي يبدأ نصها بحرف أو كلمة معينة.</li>
+<li>  <strong>النص ينتهي بـ (Text ends with):</strong> تنسيق الخلايا التي ينتهي نصها بحرف أو كلمة معينة.</li>
+<li>  <strong>النص مطابق تمامًا لـ (Text is exactly):</strong> تنسيق الخلايا التي يتطابق نصها تمامًا مع نص معين.</li>
+<li>  <strong>التاريخ هو (Date is):</strong> تنسيق الخلايا بناءً على تاريخ محدد (اليوم، الأمس، الغد، في الأسبوع الماضي، في الشهر الماضي، إلخ).</li>
+<li>  <strong>أكبر من (Greater than):</strong> تنسيق الخلايا التي تكون قيمتها أكبر من قيمة معينة.</li>
+<li>  <strong>أكبر من أو يساوي (Greater than or equal to):</strong> تنسيق الخلايا التي تكون قيمتها أكبر من أو تساوي قيمة معينة.</li>
+<li>  <strong>أقل من (Less than):</strong> تنسيق الخلايا التي تكون قيمتها أقل من قيمة معينة.</li>
+<li>  <strong>أقل من أو يساوي (Less than or equal to):</strong> تنسيق الخلايا التي تكون قيمتها أقل من أو تساوي قيمة معينة.</li>
+<li>  <strong>يساوي (Is equal to):</strong> تنسيق الخلايا التي تكون قيمتها مساوية لقيمة معينة.</li>
+<li>  <strong>لا يساوي (Is not equal to):</strong> تنسيق الخلايا التي تكون قيمتها غير مساوية لقيمة معينة.</li>
+<li>  <strong>بين (Is between):</strong> تنسيق الخلايا التي تكون قيمتها بين قيمتين محددتين.</li>
+<li>  <strong>ليس بين (Is not between):</strong> تنسيق الخلايا التي تكون قيمتها ليست بين قيمتين محددتين.</li>
+</ul>
+<h4 class="subsubsection-title">1.2.2 قواعد تستند إلى مقياس الألوان (Color scale)</h4>
+<p>تطبق تدرجًا لونيًا على نطاق من الخلايا بناءً على قيمها، مما يسهل رؤية التوزيع والتباين في البيانات. يمكنك تحديد لون للحد الأدنى، نقطة المنتصف، والحد الأقصى للقيم.</p>
+<h4 class="subsubsection-title">1.2.3 قواعد تستند إلى صيغة مخصصة (Custom formula is)</h4>
+<p>هذه هي القاعدة الأكثر مرونة وقوة. تسمح لك بكتابة صيغة منطقية (True/False) لتحديد الخلايا التي سيتم تنسيقها. يجب أن تشير الصيغة إلى الخلية الأولى في النطاق المحدد (عادةً الخلية العلوية اليسرى) دون استخدام علامات الدولار ($) لتثبيت الصف أو العمود، ما لم تكن تريد تطبيق القاعدة على صف أو عمود بأكمله بشكل مطلق.</p>
+<h3 class="subsection-title">1.3 نمط التنسيق (Formatting style)</h3>
+<p>بعد تحديد القاعدة، يمكنك اختيار التنسيق الذي سيتم تطبيقه على الخلايا التي تستوفي الشرط. يشمل ذلك:</p>
+<ul class="content-list">
+<li>  لون النص</li>
+<li>  لون التعبئة (الخلفية)</li>
+<li>  غامق (Bold)</li>
+<li>  مائل (Italic)</li>
+<li>  تسطير (Underline)</li>
+<li>  يتوسطه خط (Strikethrough)</li>
+</ul>
+<h2 class="section-title" id="section-19"><span class="section-number">3.9</span>2. إدارة قواعد التنسيق الشرطي</h2>
+<p>يمكنك إضافة، تعديل، أو حذف قواعد التنسيق الشرطي من الشريط الجانبي. الأهم من ذلك، يمكنك تغيير ترتيب القواعد. إذا كانت هناك قواعد متعددة تنطبق على نفس الخلية، فسيتم تطبيق القاعدة الأعلى في القائمة أولاً. إذا كانت القاعدة الأعلى تتضمن تنسيقًا معينًا (مثل لون التعبئة)، والقاعدة التالية تتضمن نفس التنسيق، فستتجاوز القاعدة الأعلى القاعدة التي تليها.</p>
+<h2 class="section-title" id="section-21"><span class="section-number">3.10</span>3. أمثلة عملية</h2>
+<p class="highlight-text"><strong>مثال 1: تمييز القيم فوق المتوسط</strong></p>
+<p>لنفترض أن لديك عمودًا من درجات الطلاب (B2:B100) وتريد تمييز الدرجات التي تزيد عن المتوسط باللون الأخضر.</p>
+<ol class="content-list">
+<li> حدد النطاق <code class="inline-code">B2:B100</code>.</li>
+<li> اذهب إلى <code class="inline-code">تنسيق > التنسيق الشرطي</code>.</li>
+<li> في قسم <code class="inline-code">قواعد التنسيق</code>، اختر <code class="inline-code">أكبر من (Greater than)</code>.</li>
+<li>4.  في حقل <code class="inline-code">القيمة أو الصيغة</code>، اكتب <code class="inline-code">AVERAGE(B2:B100)=</code> (تأكد من كتابة علامة = قبل الدالة).</li>
+<li>5.  اختر لون تعبئة أخضر فاتح.</li>
+<li>6.  انقر على <code class="inline-code">تم (Done)</code>.</li>
+</ol>
+<p class="highlight-text"><strong>مثال 2: تمييز الصفوف بناءً على قيمة في عمود معين</strong></p>
+<p>لنفترض أن لديك جدول بيانات للموظفين (A2:D100) وتريد تمييز الصفوف التي يكون فيها قسم الموظف (العمود C) هو "المبيعات" باللون الأزرق.</p>
+<ol class="content-list">
+<li> حدد النطاق <code class="inline-code">A2:D100</code> (الجدول بأكمله).</li>
+<li> اذهب إلى <code class="inline-code">تنسيق > التنسيق الشرطي</code>.</li>
+<li> في قسم <code class="inline-code">قواعد التنسيق</code>، اختر <code class="inline-code">صيغة مخصصة هي (Custom formula is)</code>.</li>
+<li>4.  في حقل <code class="inline-code">القيمة أو الصيغة</code>، اكتب `=C2=</li>
+<li>'المبيعات'<code class="inline-code">. لاحظ استخدام </code>C2<code class="inline-code"> (الخلية الأولى في العمود C ضمن النطاق المحدد) وبدون علامة الدولار </code>$` قبل الرقم 2، لكي يتم تطبيق القاعدة على كل صف بشكل صحيح.</li>
+<li>5.  اختر لون تعبئة أزرق فاتح.</li>
+<li>6.  انقر على <code class="inline-code">تم (Done)</code>.</li>
+</ol>
+<p class="highlight-text"><strong>مثال 3: مقياس الألوان لدرجات الحرارة</strong></p>
+<p>لنفترض أن لديك عمودًا من درجات الحرارة (E2:E50) وتريد تطبيق مقياس ألوان يوضح القيم الساخنة باللون الأحمر والباردة باللون الأزرق.</p>
+<ol class="content-list">
+<li> حدد النطاق <code class="inline-code">E2:E50</code>.</li>
+<li> اذهب إلى <code class="inline-code">تنسيق > التنسيق الشرطي</code>.</li>
+<li> في قسم <code class="inline-code">قواعد التنسيق</code>، اختر <code class="inline-code">مقياس الألوان (Color scale)</code>.</li>
+<li>4.  اختر الألوان المناسبة للحد الأدنى (أزرق)، نقطة المنتصف (أبيض/أصفر)، والحد الأقصى (أحمر).</li>
+<li>5.  انقر على <code class="inline-code">تم (Done)</code>.</li>
+</ol>
+<h2 class="section-title" id="section-31"><span class="section-number">3.11</span>4. أسئلة وإجابات</h2>
+<p><strong>سؤال 1:</strong> ما هو الغرض الرئيسي من التنسيق الشرطي؟</p>
+<p><strong>الإجابة:</strong> الغرض الرئيسي من التنسيق الشرطي هو تطبيق تنسيقات معينة على الخلايا تلقائيًا بناءً على قواعد محددة، مما يساعد في إبراز الأنماط، القيم الشاذة، والبيانات الهامة لتسهيل التحليل واتخاذ القرارات.</p>
+<p><strong>سؤال 2:</strong> إذا أردت تمييز جميع الخلايا في عمود "الكمية" التي تقل قيمتها عن 100، فما هي القاعدة التي ستستخدمها؟</p>
+<p><strong>الإجابة:</strong> سأستخدم قاعدة <code class="inline-code">أقل من (Less than)</code> وأدخل القيمة <code class="inline-code">100</code>.</p>
+<p><strong>سؤال 3:</strong> كيف يمكنك تمييز الصف بأكمله إذا كانت قيمة خلية معينة في هذا الصف تستوفي شرطًا ما؟</p>
+<p><strong>الإجابة:</strong> يجب تحديد النطاق الذي يغطي الصفوف بأكملها (مثلاً A2:Z100) ثم استخدام قاعدة <code class="inline-code">صيغة مخصصة هي (Custom formula is)</code>. في الصيغة، يجب الإشارة إلى الخلية في العمود الذي يحتوي على الشرط، مع تثبيت العمود فقط (مثلاً <code class="inline-code">$C2</code> إذا كان الشرط في العمود C) لضمان تطبيق القاعدة على الصف بأكمله.</p>
+<p><strong>سؤال 4:</strong> لديك عدة قواعد تنسيق شرطي تنطبق على نفس النطاق. كيف يحدد Google Sheets أي قاعدة يتم تطبيقها؟</p>
+<p><strong>الإجابة:</strong> يطبق Google Sheets القواعد بالترتيب الذي تظهر به في الشريط الجانبي للتنسيق الشرطي. القاعدة الأعلى في القائمة لها الأولوية. إذا كانت قاعدتان تتضمنان نفس التنسيق (مثل لون التعبئة)، فإن القاعدة الأعلى ستتجاوز القاعدة التي تليها.</p>
+<h2 class="section-title" id="section-40"><span class="section-number">3.12</span>5. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>الترتيب مهم:</strong> تذكر دائمًا أن ترتيب قواعد التنسيق الشرطي يؤثر على كيفية تطبيقها. إذا كانت لديك قواعد متضاربة، فستفوز القاعدة الأعلى في القائمة.</li>
+<li>  <strong>استخدام الصيغ المخصصة:</strong> لا تخف من استخدام الصيغ المخصصة. إنها تفتح عالمًا من الإمكانيات لتطبيق تنسيقات معقدة وديناميكية. تذكر أن الصيغة يجب أن تعود بقيمة <code class="inline-code">TRUE</code> أو <code class="inline-code">FALSE</code>.</li>
+<li>  <strong>تجنب الإفراط في التنسيق:</strong> على الرغم من أن التنسيق الشرطي قوي، إلا أن الإفراط في استخدامه يمكن أن يجعل جدول البيانات فوضويًا ويصعب قراءته. استخدمه باعتدال لإبراز المعلومات الأكثر أهمية فقط.</li>
+<li>  <strong>التحقق من النطاق:</strong> تأكد دائمًا من أن النطاق الذي تطبق عليه القاعدة صحيح. خطأ في النطاق يمكن أن يؤدي إلى نتائج غير متوقعة.</li>
+<li>  <strong>التنسيق الشرطي مقابل التنسيق اليدوي:</strong> يفضل دائمًا استخدام التنسيق الشرطي على التنسيق اليدوي عندما يكون هناك شرط منطقي لتطبيق التنسيق. هذا يضمن أن التنسيق يتكيف تلقائيًا مع تغير البيانات.</li>
+<li>  <strong>استخدام مجموعات الأيقونات وأشرطة البيانات (Icon Sets and Data Bars):</strong> بالإضافة إلى مقياس الألوان، يوفر Google Sheets أيضًا مجموعات أيقونات وأشرطة بيانات كخيارات تنسيق شرطي. هذه الأدوات مفيدة جدًا للتصور السريع للبيانات.</li>
+</ul>
+<h2 class="section-title" id="section-42"><span class="section-number">3.13</span>6. ملخص المحور الثالث</h2>
+<p>في هذا المحور، تعمقنا في أداة التنسيق الشرطي القوية في Google Sheets. تعلمنا كيفية تحديد النطاقات، وإنشاء قواعد تنسيق متنوعة بناءً على قيم الخلايا، النصوص، التواريخ، وحتى الصيغ المخصصة. استكشفنا أيضًا كيفية استخدام مقياس الألوان لإظهار التدرجات في البيانات. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية تطبيق التنسيق الشرطي لإبراز البيانات الهامة، تسهيل التحليل، وتحويل جداول البيانات العادية إلى أدوات تحليلية ديناميكية ومرئية. إتقان التنسيق الشرطي هو خطوة أساسية نحو أن تصبح خبيرًا في Google Sheets.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-3"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-3').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-3" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-2.html" class="btn btn-secondary" style="text-decoration: none;">← التنسيق في Google Sheets</a>
+        <a href="lesson-4.html" class="btn btn-primary" style="text-decoration: none;">التحقق من صحة البيانات →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. أساسيات التنسيق الشرطي</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. إدارة قواعد التنسيق الشرطي</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. أمثلة عملية</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. أسئلة وإجابات</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. ملخص المحور الثالث</a></li>
+        <li class="toc-item"><a href="#simulator-3" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-3" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=C2</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-3', { rows: 6, cols: 5 });
+    app.currentLesson = 3;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

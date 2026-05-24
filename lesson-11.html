@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوال التصفية والترتيب - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="11">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">دوال التصفية والترتيب</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          40 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          advanced
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور العاشر: دوال التصفية والترتيب في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">11.1</span>مقدمة</h2>
+<p>تُعد التصفية والترتيب من العمليات الأساسية في تحليل البيانات، حيث تسمح لك بتنظيم بياناتك والتركيز على المعلومات الأكثر أهمية. في Google Sheets، لا يقتصر الأمر على التصفية والترتيب اليدوي فحسب، بل توفر الدوال المتقدمة مثل <code class="inline-code">FILTER</code> و <code class="inline-code">SORT</code> و <code class="inline-code">SORTN</code> و <code class="inline-code">UNIQUE</code> القدرة على إجراء هذه العمليات ديناميكيًا باستخدام الصيغ. هذا يعني أن نتائج التصفية والترتيب يمكن أن تتغير تلقائيًا مع تغير البيانات الأصلية، مما يمنحك مرونة وقوة تحليلية لا مثيل لها. في هذا المحور، سنتعلم كيفية استخدام كل من الأدوات اليدوية والدوال المتقدمة لإدارة بياناتك بفعالية.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">11.2</span>1. الترتيب اليدوي للبيانات (Manual Sorting)</h2>
+<p>الترتيب هو عملية إعادة ترتيب البيانات في نطاق أو جدول بناءً على قيمة عمود واحد أو أكثر، إما تصاعديًا (من الأصغر إلى الأكبر) أو تنازليًا (من الأكبر إلى الأصغر).</p>
+<h3 class="subsection-title">1.1 ترتيب نطاق كامل</h3>
+<ol class="content-list">
+<li> حدد أي خلية داخل النطاق الذي تريد ترتيبه.</li>
+<li> اذهب إلى <code class="inline-code">بيانات (Data) > ترتيب النطاق (Sort range)</code>.</li>
+<li> اختر <code class="inline-code">ترتيب النطاق حسب العمود... (Sort range by column...)</code>.</li>
+<li>4.  في النافذة المنبثقة، حدد العمود الذي تريد الترتيب بناءً عليه، واختر ترتيبًا تصاعديًا (A -> Z) أو تنازليًا (Z -> A).</li>
+<li>5.  تأكد من تحديد <code class="inline-code">البيانات تحتوي على صف رأس (Data has header row)</code> إذا كان الصف الأول يحتوي على عناوين الأعمدة.</li>
+<li>6.  انقر على <code class="inline-code">ترتيب (Sort)</code>.</li>
+</ol>
+<h3 class="subsection-title">1.2 ترتيب حسب أعمدة متعددة</h3>
+<ol class="content-list">
+<li> حدد أي خلية داخل النطاق الذي تريد ترتيبه.</li>
+<li> اذهب إلى <code class="inline-code">بيانات (Data) > ترتيب النطاق (Sort range)</code>.</li>
+<li> اختر <code class="inline-code">خيارات ترتيب النطاق المتقدمة... (Advanced range sorting options...)</code>.</li>
+<li>4.  في النافذة المنبثقة، يمكنك إضافة مستويات ترتيب متعددة. على سبيل المثال، يمكنك الترتيب حسب "المنطقة" ثم حسب "المبيعات" داخل كل منطقة.</li>
+<li>5.  حدد العمود الأول للترتيب واتجاهه، ثم انقر على <code class="inline-code">إضافة عمود ترتيب آخر (Add another sort column)</code> لإضافة عمود ثانٍ، وهكذا.</li>
+<li>6.  انقر على <code class="inline-code">ترتيب (Sort)</code>.</li>
+</ol>
+<h2 class="section-title" id="section-9"><span class="section-number">11.5</span>2. التصفية اليدوية للبيانات (Manual Filtering)</h2>
+<p>التصفية هي عملية إخفاء الصفوف التي لا تستوفي معايير معينة، مما يسمح لك بالتركيز على مجموعة فرعية من البيانات.</p>
+<h3 class="subsection-title">2.1 إنشاء عرض تصفية (Create a filter view)</h3>
+<p>تُعد عروض التصفية مفيدة جدًا للعمل التعاوني، حيث تسمح لكل مستخدم بتطبيق تصفية خاصة به دون التأثير على عرض الآخرين للبيانات الأصلية.</p>
+<ol class="content-list">
+<li> حدد أي خلية داخل النطاق الذي تريد تصفيته.</li>
+<li> اذهب إلى <code class="inline-code">بيانات (Data) > عروض التصفية (Filter views) > إنشاء عرض تصفية جديد (Create new filter view)</code>.</li>
+<li> سيظهر شريط أدوات تصفية جديد في الجزء العلوي من جدول البيانات.</li>
+<li>4.  انقر على أيقونة القمع (Filter) في رأس العمود الذي تريد تصفيته.</li>
+</ol>
+<h3 class="subsection-title">2.2 خيارات التصفية</h3>
+<ul class="content-list">
+<li>  <strong>التصفية حسب القيمة (Filter by value):</strong> يمكنك تحديد أو إلغاء تحديد قيم معينة لعرضها أو إخفائها.</li>
+<li>  <strong>التصفية حسب الشرط (Filter by condition):</strong> يمكنك تطبيق شروط مثل "أكبر من"، "يحتوي على نص"، "تاريخ قبل"، إلخ.</li>
+<li>  <strong>التصفية حسب اللون (Filter by color):</strong> إذا كنت تستخدم التنسيق الشرطي، يمكنك التصفية بناءً على لون التعبئة أو لون النص.</li>
+</ul>
+<h3 class="subsection-title">2.3 إزالة التصفية</h3>
+<p>لإزالة التصفية من عمود معين، انقر على أيقونة القمع في رأس العمود واختر <code class="inline-code">إزالة التصفية (Clear filter)</code>. لإغلاق عرض التصفية، انقر على علامة <code class="inline-code">X</code> في شريط أدوات عرض التصفية.</p>
+<h2 class="section-title" id="section-18"><span class="section-number">11.9</span>3. دالة FILTER (التصفية الديناميكية)</h2>
+<p>تُعد دالة <code class="inline-code">FILTER</code> من أقوى الدوال في Google Sheets، حيث تسمح لك باستخراج صفوف من نطاق بناءً على شروط محددة، وتُرجع النتائج في نطاق جديد ديناميكيًا.</p>
+<h3 class="subsection-title">3.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">FILTER(range, condition1, [condition2, ...])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">range</code>: النطاق الذي تريد تصفيته.</li>
+<li>  <code class="inline-code">condition1</code>: تعبير منطقي (TRUE/FALSE) يحدد الصفوف التي سيتم تضمينها. يجب أن يكون له نفس عدد الصفوف مثل <code class="inline-code">range</code>.</li>
+<li>  <code class="inline-code">condition2, ...</code>: (اختياري) تعبيرات منطقية إضافية. يجب أن يكون لها نفس عدد الصفوف مثل <code class="inline-code">range</code>.</li>
+</ul>
+<h3 class="subsection-title">3.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <strong>تصفية المنتجات التي تزيد مبيعاتها عن 100:</strong></li>
+<li><code class="inline-code">=FILTER(A2:C100, B2:B100>100)</code></li>
+<li>  هنا، <code class="inline-code">A2:C100</code> هو النطاق الأصلي، و <code class="inline-code">B2:B100>100</code> هو الشرط (يجب أن تكون قيم العمود B أكبر من 100).</li>
+<li>  <strong>تصفية المنتجات في منطقة "الشمال" والتي تم تسليمها:</strong></li>
+<li><code class="inline-code">=FILTER(A2:D100, C2:C100="الشمال", D2:D100="تم التسليم")</code></li>
+<li>  هنا، لدينا شرطان: العمود C يساوي "الشمال"، والعمود D يساوي "تم التسليم".</li>
+<li>  <strong>تصفية المنتجات التي تبدأ بحرف "A" أو "B":</strong></li>
+<li><code class="inline-code">=FILTER(A2:C100, (LEFT(A2:A100, 1)="A") + (LEFT(A2:A100, 1)="B"))</code></li>
+<li>  <strong>ملاحظة:</strong> في Google Sheets، يمكن استخدام <code class="inline-code">+</code> كعامل <code class="inline-code">OR</code> في السياقات المنطقية، و <code class="inline-code">*</code> كعامل <code class="inline-code">AND</code>.</li>
+</ul>
+<h2 class="section-title" id="section-25"><span class="section-number">11.12</span>4. دالة SORT (الترتيب الديناميكي)</h2>
+<p>تُستخدم دالة <code class="inline-code">SORT</code> لترتيب صفوف نطاق معين بناءً على قيم عمود واحد أو أكثر، وتُرجع النتائج في نطاق جديد ديناميكيًا.</p>
+<h3 class="subsection-title">4.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">SORT(range, sort_column, is_ascending, [sort_column2, is_ascending2, ...])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">range</code>: النطاق الذي تريد ترتيبه.</li>
+<li>  <code class="inline-code">sort_column</code>: رقم العمود أو مرجع العمود الذي تريد الترتيب بناءً عليه داخل <code class="inline-code">range</code>.</li>
+<li>  <code class="inline-code">is_ascending</code>: قيمة منطقية (<code class="inline-code">TRUE</code> للترتيب التصاعدي، <code class="inline-code">FALSE</code> للترتيب التنازلي).</li>
+<li>  <code class="inline-code">sort_column2, is_ascending2, ...</code>: (اختياري) أعمدة ترتيب إضافية واتجاهاتها.</li>
+</ul>
+<h3 class="subsection-title">4.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <strong>ترتيب البيانات حسب العمود الثاني تصاعديًا:</strong></li>
+<li><code class="inline-code">=SORT(A2:C100, 2, TRUE)</code></li>
+<li>  <strong>ترتيب البيانات حسب العمود الثالث تنازليًا، ثم حسب العمود الأول تصاعديًا:</strong></li>
+<li><code class="inline-code">=SORT(A2:C100, 3, FALSE, 1, TRUE)</code></li>
+</ul>
+<h2 class="section-title" id="section-32"><span class="section-number">11.15</span>5. دالة SORTN (الترتيب مع تحديد عدد النتائج)</h2>
+<p>تُعد دالة <code class="inline-code">SORTN</code> امتدادًا لدالة <code class="inline-code">SORT</code>، حيث تسمح لك بترتيب نطاق ثم إرجاع عدد محدد من الصفوف (مثل أعلى N قيمة أو أدنى N قيمة).</p>
+<h3 class="subsection-title">5.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">SORTN(range, [n], [display_ties_mode], [sort_column1, is_ascending1, ...])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">range</code>: النطاق الذي تريد ترتيبه.</li>
+<li>  <code class="inline-code">n</code>: (اختياري) عدد الصفوف التي تريد إرجاعها. الافتراضي هو 1.</li>
+<li>  <code class="inline-code">display_ties_mode</code>: (اختياري) يحدد كيفية التعامل مع القيم المتساوية:</li>
+<li>  <code class="inline-code">0</code>: إرجاع الصفوف <code class="inline-code">n</code> الأولى فقط (افتراضي).</li>
+<li>  <code class="inline-code">1</code>: إرجاع الصفوف <code class="inline-code">n</code> الأولى بالإضافة إلى أي صفوف أخرى متساوية مع الصف <code class="inline-code">n</code>.</li>
+<li>  <code class="inline-code">2</code>: إرجاع الصفوف <code class="inline-code">n</code> الأولى بعد إزالة الصفوف المتساوية.</li>
+<li>  <code class="inline-code">3</code>: إرجاع الصفوف <code class="inline-code">n</code> الأولى بعد إزالة الصفوف المتساوية تمامًا.</li>
+<li>  <code class="inline-code">sort_column1, is_ascending1, ...</code>: (اختياري) أعمدة ترتيب إضافية واتجاهاتها (نفس <code class="inline-code">SORT</code>).</li>
+</ul>
+<h3 class="subsection-title">5.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <strong>أعلى 5 منتجات مبيعًا (حسب العمود الثاني تنازليًا):</strong></li>
+<li><code class="inline-code">=SORTN(A2:C100, 5, 0, 2, FALSE)</code></li>
+<li>  <strong>أدنى 3 منتجات مبيعًا (حسب العمود الثاني تصاعديًا):</strong></li>
+<li><code class="inline-code">=SORTN(A2:C100, 3, 0, 2, TRUE)</code></li>
+</ul>
+<h2 class="section-title" id="section-39"><span class="section-number">11.18</span>6. دالة UNIQUE (استخراج القيم الفريدة)</h2>
+<p>تُستخدم دالة <code class="inline-code">UNIQUE</code> لاستخراج قائمة بالقيم الفريدة من نطاق معين، مع إزالة أي تكرارات.</p>
+<h3 class="subsection-title">6.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">UNIQUE(range)</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">range</code>: النطاق الذي تريد استخراج القيم الفريدة منه.</li>
+</ul>
+<h3 class="subsection-title">6.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <strong>قائمة فريدة من أسماء المنتجات:</strong></li>
+<li><code class="inline-code">=UNIQUE(A2:A100)</code></li>
+<li>  <strong>قائمة فريدة من المناطق:</strong></li>
+<li><code class="inline-code">=UNIQUE(C2:C100)</code></li>
+</ul>
+<h2 class="section-title" id="section-46"><span class="section-number">11.21</span>7. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: إنشاء قائمة ديناميكية بالمنتجات عالية الأداء</strong></p>
+<p>لنفترض أن لديك جدول مبيعات (A:C) حيث العمود A هو المنتج، B هو الكمية المباعة، C هو السعر. تريد إنشاء قائمة بالمنتجات التي تجاوزت مبيعاتها 500 وحدة، مرتبة تنازليًا حسب الكمية المباعة.</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=SORT(FILTER(A2:C100, B2:B100>500), 2, FALSE)</code></li>
+<li>  أولاً، <code class="inline-code">FILTER</code> تستخرج الصفوف التي تستوفي الشرط.</li>
+<li>  ثم، <code class="inline-code">SORT</code> ترتب هذه النتائج بناءً على العمود الثاني (الكمية المباعة) تنازليًا.</li>
+</ul>
+<p class="highlight-text"><strong>مثال 2: استخراج أسماء العملاء الفريدة من منطقة معينة</strong></p>
+<p>لديك جدول بيانات للعملاء (A:B) حيث العمود A هو اسم العميل، B هو المنطقة. تريد قائمة فريدة بأسماء العملاء من منطقة "الجنوب".</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=UNIQUE(FILTER(A2:A100, B2:B100="الجنوب"))</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 3: عرض أعلى 10 درجات للطلاب</strong></p>
+<p>لديك قائمة بدرجات الطلاب في العمود B (B2:B100). تريد عرض أعلى 10 درجات.</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=SORTN(B2:B100, 10, 0, 1, FALSE)</code></li>
+<li>  <code class="inline-code">10</code>: لإرجاع 10 صفوف.</li>
+<li>  <code class="inline-code">0</code>: للتعامل مع القيم المتساوية (إرجاع 10 صفوف فقط).</li>
+<li>  <code class="inline-code">1</code>: للترتيب بناءً على العمود الأول (الدرجات نفسها).</li>
+<li>  <code class="inline-code">FALSE</code>: للترتيب تنازليًا (من الأعلى إلى الأدنى).</li>
+</ul>
+<p><strong>سؤال 1:</strong> ما هو الفرق الرئيسي بين الترتيب اليدوي ودالة <code class="inline-code">SORT</code>؟</p>
+<p><strong>الإجابة:</strong> الترتيب اليدوي يغير ترتيب البيانات الأصلية في مكانها، بينما دالة <code class="inline-code">SORT</code> تُرجع نطاقًا جديدًا مرتبًا دون تغيير البيانات الأصلية، وتتحدث نتائجها ديناميكيًا مع تغير البيانات المصدر.</p>
+<p><strong>سؤال 2:</strong> إذا أردت عرض جميع المنتجات التي سعرها بين 50 و 100 دولار، فما هي دالة التصفية التي ستستخدمها؟</p>
+<p><strong>الإجابة:</strong> دالة <code class="inline-code">FILTER</code> مع شرطين: <code class="inline-code">=FILTER(A2:C100, C2:C100>=50, C2:C100<=100)</code>.</p>
+<p><strong>سؤال 3:</strong> كيف يمكنك الحصول على قائمة بجميع الأقسام الفريدة الموجودة في عمود <code class="inline-code">D</code> من جدول بياناتك؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">=UNIQUE(D:D)</code> (إذا كان العمود D يحتوي على الأقسام من الصف الأول).</p>
+<p><strong>سؤال 4:</strong> ما هي فائدة <code class="inline-code">SORTN</code> مقارنة بـ <code class="inline-code">SORT</code>؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">SORTN</code> تسمح لك بتحديد عدد معين من الصفوف المراد إرجاعها بعد الترتيب (مثل أعلى N أو أدنى N)، بالإضافة إلى خيارات متقدمة للتعامل مع القيم المتساوية، بينما <code class="inline-code">SORT</code> تُرجع جميع الصفوف المرتبة.</p>
+<h2 class="section-title" id="section-64"><span class="section-number">11.22</span>8. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>عدم تغيير البيانات الأصلية:</strong> الميزة الكبرى لدوال <code class="inline-code">FILTER</code> و <code class="inline-code">SORT</code> و <code class="inline-code">SORTN</code> و <code class="inline-code">UNIQUE</code> هي أنها لا تغير البيانات الأصلية. بدلاً من ذلك، تُرجع نتائجها في نطاق جديد، مما يحافظ على سلامة بياناتك الأصلية.</li>
+<li>  <strong>المرونة والديناميكية:</strong> نظرًا لأن هذه الدوال تستخدم الصيغ، فإن نتائجها تتحدث تلقائيًا عندما تتغير البيانات المصدر. هذا يجعلها مثالية لإنشاء لوحات معلومات وتقارير ديناميكية.</li>
+<li>  <strong>الدمج بين الدوال:</strong> تكمن القوة الحقيقية في دمج هذه الدوال معًا. على سبيل المثال، يمكنك استخدام <code class="inline-code">FILTER</code> لتصفية البيانات، ثم <code class="inline-code">SORT</code> لترتيب النتائج المصفاة، ثم <code class="inline-code">UNIQUE</code> لاستخراج القيم الفريدة من تلك النتائج.</li>
+<li>  <strong>التعامل مع الأخطاء:</strong> إذا لم يتم العثور على أي صفوف تستوفي شروط <code class="inline-code">FILTER</code>، فستُرجع الدالة خطأ <code class="inline-code">#N/A</code>. يمكنك استخدام <code class="inline-code">IFERROR</code> للتعامل مع هذا الخطأ وعرض رسالة مخصصة.</li>
+<li>  <strong>أداء الدوال:</strong> في جداول البيانات الكبيرة جدًا، قد تؤثر هذه الدوال على الأداء. حاول تحديد نطاقات صغيرة قدر الإمكان أو استخدمها على نطاقات محددة بدلاً من أعمدة كاملة إذا كان الأداء يمثل مشكلة.</li>
+<li>  <strong>عروض التصفية مقابل الدوال:</strong> استخدم عروض التصفية اليدوية للتحليل السريع والمؤقت للبيانات. استخدم دوال التصفية والترتيب الديناميكية عندما تحتاج إلى نتائج دائمة، قابلة للتحديث تلقائيًا، أو عندما تريد دمجها في صيغ أكبر.</li>
+</ul>
+<h2 class="section-title" id="section-66"><span class="section-number">11.23</span>9. ملخص المحور العاشر</h2>
+<p>في هذا المحور، استكشفنا أدوات ودوال التصفية والترتيب في Google Sheets. بدأنا بفهم كيفية إجراء الترتيب والتصفية اليدوية للبيانات، ثم انتقلنا إلى الدوال الديناميكية القوية. تعلمنا كيفية استخدام دالة <code class="inline-code">FILTER</code> لاستخراج الصفوف بناءً على شروط متعددة، ودالة <code class="inline-code">SORT</code> لترتيب البيانات ديناميكيًا. كما تعمقنا في دالة <code class="inline-code">SORTN</code> لإرجاع عدد محدد من الصفوف المرتبة، ودالة <code class="inline-code">UNIQUE</code> لاستخراج القيم الفريدة. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية تنظيم بياناتك، التركيز على المعلومات الهامة، وإنشاء تقارير ولوحات معلومات ديناميكية. إتقان هذه الدوال سيساهم بشكل كبير في قدرتك على تحليل البيانات بفعالية وكفاءة في Google Sheets.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-11"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-11').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-11" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-10.html" class="btn btn-secondary" style="text-decoration: none;">← دوال البحث والمرجع</a>
+        <a href="lesson-12.html" class="btn btn-primary" style="text-decoration: none;">دوال التاريخ والوقت →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. الترتيب اليدوي للبيانات (Manual Sorting)</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. التصفية اليدوية للبيانات (Manual Filtering)</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. دالة FILTER (التصفية الديناميكية)</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. دالة SORT (الترتيب الديناميكي)</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. دالة SORTN (الترتيب مع تحديد عدد النتائج)</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. دالة UNIQUE (استخراج القيم الفريدة)</a></li><li class="toc-item"><a href="#section-7" class="toc-link">7. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-8" class="toc-link">8. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-9" class="toc-link">9. ملخص المحور العاشر</a></li>
+        <li class="toc-item"><a href="#simulator-11" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-11" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=SORTN</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=UNIQUE</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=FILTER</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=SORT</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-11', { rows: 6, cols: 5 });
+    app.currentLesson = 11;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

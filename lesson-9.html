@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوال المنطق - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="9">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">دوال المنطق</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          35 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          intermediate
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور الثامن: دوال المنطق في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">9.1</span>مقدمة</h2>
+<p>تُعد دوال المنطق في Google Sheets أدوات أساسية لاتخاذ القرارات بناءً على شروط معينة. تسمح لك هذه الدوال بتقييم تعبيرات منطقية (True/False) وتنفيذ إجراءات مختلفة بناءً على نتيجة هذا التقييم. سواء كنت بحاجة إلى تصنيف البيانات، التحقق من شروط متعددة، أو التعامل مع حالات مختلفة، فإن دوال المنطق تمنحك القدرة على بناء جداول بيانات ديناميكية وذكية. في هذا المحور، سنتعمق في أهم الدوال المنطقية، وكيفية استخدامها بفعالية، مع أمثلة عملية وملاحظات احترافية.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">9.2</span>1. دالة IF (إذا)</h2>
+<p>تُعد دالة <code class="inline-code">IF</code> من أكثر الدوال المنطقية استخدامًا، وتسمح لك بتحديد شرط، ثم تنفيذ إجراء معين إذا كان الشرط صحيحًا، وإجراء آخر إذا كان الشرط خاطئًا.</p>
+<h3 class="subsection-title">1.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">IF(logical_expression, value_if_true, value_if_false)</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">logical_expression</code>: أي قيمة أو تعبير يمكن تقييمه إلى <code class="inline-code">TRUE</code> أو <code class="inline-code">FALSE</code>.</li>
+<li>  <code class="inline-code">value_if_true</code>: القيمة التي يتم إرجاعها إذا كان <code class="inline-code">logical_expression</code> صحيحًا.</li>
+<li>  <code class="inline-code">value_if_false</code>: القيمة التي يتم إرجاعها إذا كان <code class="inline-code">logical_expression</code> خاطئًا.</li>
+</ul>
+<h3 class="subsection-title">1.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=IF(A1>10, "كبير", "صغير")</code>: إذا كانت قيمة A1 أكبر من 10، تُرجع "كبير"، وإلا تُرجع "صغير".</li>
+<li>  <code class="inline-code">=IF(B2="مكتمل", "تم", "قيد الانتظار")</code>: إذا كانت B2 تساوي "مكتمل"، تُرجع "تم"، وإلا تُرجع "قيد الانتظار".</li>
+</ul>
+<h2 class="section-title" id="section-10"><span class="section-number">9.5</span>2. دالة IFS (إذا متعددة الشروط)</h2>
+<p>تُعد دالة <code class="inline-code">IFS</code> امتدادًا لدالة <code class="inline-code">IF</code>، وتسمح لك باختبار شروط متعددة دون الحاجة إلى تداخل دوال <code class="inline-code">IF</code> المتعددة.</p>
+<h3 class="subsection-title">2.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">IFS(condition1, value1, [condition2, value2, ...])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">condition1</code>: الشرط الأول الذي سيتم تقييمه.</li>
+<li>  <code class="inline-code">value1</code>: القيمة التي يتم إرجاعها إذا كان <code class="inline-code">condition1</code> صحيحًا.</li>
+<li>  <code class="inline-code">condition2, value2, ...</code>: (اختياري) أزواج إضافية من الشروط والقيم.</li>
+</ul>
+<h3 class="subsection-title">2.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=IFS(A1>90, "ممتاز", A1>80, "جيد جداً", A1>70, "جيد", TRUE, "مقبول")</code>:</li>
+<li>  إذا كانت A1 أكبر من 90، تُرجع "ممتاز".</li>
+<li>  وإلا، إذا كانت A1 أكبر من 80، تُرجع "جيد جداً".</li>
+<li>  وإلا، إذا كانت A1 أكبر من 70، تُرجع "جيد".</li>
+<li>  وإلا (أي شرط آخر)، تُرجع "مقبول".</li>
+<li><strong>ملاحظة:</strong> استخدام <code class="inline-code">TRUE</code> كشرط أخير يضمن وجود قيمة افتراضية إذا لم يتم استيفاء أي من الشروط السابقة.</li>
+</ul>
+<h2 class="section-title" id="section-17"><span class="section-number">9.8</span>3. دالة AND (و)</h2>
+<p>تُرجع دالة <code class="inline-code">AND</code> القيمة <code class="inline-code">TRUE</code> إذا كانت جميع التعبيرات المنطقية المحددة صحيحة، وإلا تُرجع <code class="inline-code">FALSE</code>.</p>
+<h3 class="subsection-title">3.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">AND(logical_expression1, [logical_expression2, ...])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">logical_expression1</code>: التعبير المنطقي الأول الذي سيتم تقييمه.</li>
+<li>  <code class="inline-code">logical_expression2, ...</code>: (اختياري) تعبيرات منطقية إضافية.</li>
+</ul>
+<h3 class="subsection-title">3.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=AND(A1>10, B1<20)</code>: تُرجع <code class="inline-code">TRUE</code> إذا كانت A1 أكبر من 10 <strong>و</strong> B1 أقل من 20.</li>
+<li>  <code class="inline-code">=IF(AND(C1="نعم", D1>5), "مؤهل", "غير مؤهل")</code>: تُرجع "مؤهل" إذا كانت C1 تساوي "نعم" <strong>و</strong> D1 أكبر من 5.</li>
+</ul>
+<h2 class="section-title" id="section-24"><span class="section-number">9.11</span>4. دالة OR (أو)</h2>
+<p>تُرجع دالة <code class="inline-code">OR</code> القيمة <code class="inline-code">TRUE</code> إذا كان أي من التعبيرات المنطقية المحددة صحيحًا، وإلا تُرجع <code class="inline-code">FALSE</code>.</p>
+<h3 class="subsection-title">4.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">OR(logical_expression1, [logical_expression2, ...])</code></p>
+<h3 class="subsection-title">4.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=OR(A1>10, B1<20)</code>: تُرجع <code class="inline-code">TRUE</code> إذا كانت A1 أكبر من 10 <strong>أو</strong> B1 أقل من 20 (أو كلاهما).</li>
+<li>  <code class="inline-code">=IF(OR(E1="عاجل", F1="هام"), "مراجعة فورية", "مراجعة عادية")</code>: تُرجع "مراجعة فورية" إذا كانت E1 تساوي "عاجل" <strong>أو</strong> F1 تساوي "هام".</li>
+</ul>
+<h2 class="section-title" id="section-30"><span class="section-number">9.14</span>5. دالة NOT (ليس)</h2>
+<p>تُرجع دالة <code class="inline-code">NOT</code> عكس القيمة المنطقية للتعبير المحدد. إذا كان التعبير صحيحًا، تُرجع <code class="inline-code">FALSE</code>، وإذا كان خاطئًا، تُرجع <code class="inline-code">TRUE</code>.</p>
+<h3 class="subsection-title">5.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">NOT(logical_expression)</code></p>
+<h3 class="subsection-title">5.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=NOT(A1=10)</code>: تُرجع <code class="inline-code">TRUE</code> إذا كانت A1 لا تساوي 10، و <code class="inline-code">FALSE</code> إذا كانت A1 تساوي 10.</li>
+<li>  <code class="inline-code">=IF(NOT(ISBLANK(B1)), "الخلية ليست فارغة", "الخلية فارغة")</code>: تُرجع "الخلية ليست فارغة" إذا كانت B1 ليست فارغة.</li>
+</ul>
+<h2 class="section-title" id="section-36"><span class="section-number">9.17</span>6. دالة XOR (حصري أو)</h2>
+<p>تُرجع دالة <code class="inline-code">XOR</code> القيمة <code class="inline-code">TRUE</code> إذا كان عدد فردي من التعبيرات المنطقية المحددة صحيحًا، وإلا تُرجع <code class="inline-code">FALSE</code>.</p>
+<h3 class="subsection-title">6.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">XOR(logical_expression1, [logical_expression2, ...])</code></p>
+<h3 class="subsection-title">6.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=XOR(TRUE, FALSE)</code>: تُرجع <code class="inline-code">TRUE</code>.</li>
+<li>  <code class="inline-code">=XOR(TRUE, TRUE)</code>: تُرجع <code class="inline-code">FALSE</code> (لأن كلا التعبيرين صحيحان، وهو عدد زوجي).</li>
+<li>  <code class="inline-code">=XOR(A1>10, B1<5)</code>: تُرجع <code class="inline-code">TRUE</code> إذا كان أحد الشرطين صحيحًا والآخر خاطئ.</li>
+</ul>
+<h2 class="section-title" id="section-42"><span class="section-number">9.20</span>7. دالة IFERROR (إذا كان هناك خطأ)</h2>
+<p>تُستخدم دالة <code class="inline-code">IFERROR</code> للتعامل مع الأخطاء في الصيغ. إذا كانت الصيغة تُرجع خطأ، يمكنك تحديد قيمة بديلة ليتم عرضها بدلاً من رسالة الخطأ.</p>
+<h3 class="subsection-title">7.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">IFERROR(value, [value_if_error])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">value</code>: التعبير الذي سيتم التحقق منه بحثًا عن خطأ.</li>
+<li>  <code class="inline-code">value_if_error</code>: (اختياري) القيمة التي يتم إرجاعها إذا كان <code class="inline-code">value</code> يُرجع خطأ. إذا تم حذفه، يتم إرجاع خلية فارغة.</li>
+</ul>
+<h3 class="subsection-title">7.2 أمثلة</h3>
+<ul class="content-list">
+<li>  <code class="inline-code">=IFERROR(A1/B1, "خطأ في القسمة")</code>: إذا كانت A1/B1 تُرجع خطأ (مثل القسمة على صفر)، تُرجع "خطأ في القسمة"، وإلا تُرجع نتيجة القسمة.</li>
+<li>  <code class="inline-code">=IFERROR(VLOOKUP(C1, D:E, 2, FALSE), "غير موجود")</code>: إذا لم يتم العثور على القيمة في <code class="inline-code">VLOOKUP</code>، تُرجع "غير موجود".</li>
+</ul>
+<h2 class="section-title" id="section-49"><span class="section-number">9.23</span>8. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: تصنيف الطلاب بناءً على الدرجات</strong></p>
+<p>لنفترض أن لديك درجات الطلاب في العمود A (A2:A100).</p>
+<ul class="content-list">
+<li>  <strong>لتصنيفهم إلى "ناجح" (إذا كانت الدرجة >= 50) أو "راسب":</strong></li>
+<li><code class="inline-code">=IF(A2>=50, "ناجح", "راسب")</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 2: تحديد حالة الطلب بناءً على شروط متعددة</strong></p>
+<p>لنفترض أن لديك عمودًا للكمية (B) وعمودًا للسعر (C). تريد تحديد ما إذا كان الطلب "كبير" (إذا كانت الكمية > 100 والسعر > 500) أو "عادي".</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=IF(AND(B2>100, C2>500), "طلب كبير", "طلب عادي")</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 3: التحقق من توفر المنتج أو الخدمة</strong></p>
+<p>لنفترض أن لديك عمودًا للمنتجات (D) وعمودًا للخدمات (E). تريد معرفة ما إذا كان العميل قد طلب "منتج" أو "خدمة" (أو كلاهما).</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=IF(OR(D2="نعم", E2="نعم"), "طلب منتج أو خدمة", "لا يوجد طلب")</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 4: التعامل مع الخلايا الفارغة في العمليات الحسابية</strong></p>
+<p>لنفترض أنك تقوم بحساب متوسط قيم في العمود F، ولكن بعض الخلايا قد تكون فارغة مما يسبب خطأ <code class="inline-code">#DIV/0!</code>.</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=IFERROR(AVERAGE(F2:F10), "لا توجد بيانات لحساب المتوسط")</code></li>
+</ul>
+<p><strong>سؤال 1:</strong> ما هي الدالة التي تستخدمها لتقييم شرط واحد فقط؟</p>
+<p><strong>الإجابة:</strong> دالة <code class="inline-code">IF</code>.</p>
+<p><strong>سؤال 2:</strong> إذا أردت أن تكون النتيجة <code class="inline-code">TRUE</code> فقط إذا كانت الخلية A1 أكبر من 10 <strong>و</strong> الخلية B1 تساوي "موافق"، فما هي الدالة التي ستستخدمها؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">AND(A1>10, B1="موافق")</code>.</p>
+<p><strong>سؤال 3:</strong> كيف يمكنك عرض "لا يوجد بيانات" بدلاً من خطأ <code class="inline-code">#N/A</code> إذا لم يتم العثور على قيمة باستخدام دالة <code class="inline-code">VLOOKUP</code>؟</p>
+<p><strong>الإجابة:</strong> باستخدام دالة <code class="inline-code">IFERROR</code>، مثل: <code class="inline-code">=IFERROR(VLOOKUP(lookup_value, range, index, FALSE), "لا يوجد بيانات")</code>.</p>
+<p><strong>سؤال 4:</strong> ما الفرق بين <code class="inline-code">IF</code> و <code class="inline-code">IFS</code>؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">IF</code> تستخدم لتقييم شرط واحد فقط مع نتيجتين محتملتين. <code class="inline-code">IFS</code> تستخدم لتقييم شروط متعددة بالتسلسل، وتُرجع القيمة المرتبطة بأول شرط صحيح يتم استيفاؤه، مما يقلل من الحاجة إلى تداخل دوال <code class="inline-code">IF</code>.</p>
+<h2 class="section-title" id="section-70"><span class="section-number">9.24</span>9. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>تداخل الدوال:</strong> تكمن القوة الحقيقية لدوال المنطق في قدرتها على التداخل مع دوال أخرى. يمكنك استخدام <code class="inline-code">IF</code> داخل <code class="inline-code">AND</code> أو <code class="inline-code">OR</code>، أو استخدام نتائج دوال أخرى كـ <code class="inline-code">logical_expression</code> في <code class="inline-code">IF</code>.</li>
+<li>  <strong>الوضوح والبساطة:</strong> حاول أن تبقي صيغك المنطقية واضحة وبسيطة قدر الإمكان. إذا أصبحت الصيغة معقدة جدًا، فقد يكون من الأفضل تقسيمها إلى خطوات أصغر أو استخدام أعمدة مساعدة.</li>
+<li>  <strong>التعامل مع النصوص والأرقام:</strong> عند مقارنة النصوص، تأكد من استخدام علامات الاقتباس. عند مقارنة الأرقام، لا تستخدمها. كن حذرًا من الفروق بين النصوص الرقمية (مثل "10") والأرقام (مثل 10).</li>
+<li>  <strong>اختبار الشروط:</strong> اختبر شروطك المنطقية بشكل منفصل قبل دمجها في صيغة أكبر للتأكد من أنها تُرجع النتائج المتوقعة.</li>
+<li>  <strong>استخدام <code class="inline-code">TRUE</code> كشرط أخير في <code class="inline-code">IFS</code>:</strong> لضمان أن دالة <code class="inline-code">IFS</code> تُرجع دائمًا قيمة، استخدم <code class="inline-code">TRUE</code> كآخر شرط مع قيمة افتراضية. هذا يمنع الخطأ <code class="inline-code">#N/A</code> إذا لم يتم استيفاء أي من الشروط السابقة.</li>
+<li>  <strong><code class="inline-code">IFERROR</code> للتعامل مع الأخطاء:</strong> استخدم <code class="inline-code">IFERROR</code> لجعل جداول البيانات أكثر احترافية وسهولة في القراءة عن طريق استبدال رسائل الخطأ بقيم أو رسائل مخصصة.</li>
+</ul>
+<h2 class="section-title" id="section-72"><span class="section-number">9.25</span>10. ملخص المحور الثامن</h2>
+<p>في هذا المحور، استكشفنا دوال المنطق الأساسية في Google Sheets، بما في ذلك <code class="inline-code">IF</code>, <code class="inline-code">IFS</code>, <code class="inline-code">AND</code>, <code class="inline-code">OR</code>, <code class="inline-code">NOT</code>, <code class="inline-code">XOR</code>, و <code class="inline-code">IFERROR</code>. تعلمنا كيفية استخدام هذه الدوال لتقييم الشروط، اتخاذ القرارات، والتعامل مع الأخطاء في جداول البيانات. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية بناء صيغ ديناميكية وذكية تسمح لك بتصنيف البيانات، التحقق من شروط متعددة، وتحسين موثوقية جداول البيانات الخاصة بك. إتقان دوال المنطق هو خطوة حاسمة نحو أن تصبح مستخدمًا متقدمًا لـ Google Sheets وقادرًا على إنشاء حلول قوية للبيانات.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-9"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-9').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-9" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-8.html" class="btn btn-secondary" style="text-decoration: none;">← دوال النصوص</a>
+        <a href="lesson-10.html" class="btn btn-primary" style="text-decoration: none;">دوال البحث والمرجع →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. دالة IF (إذا)</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. دالة IFS (إذا متعددة الشروط)</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. دالة AND (و)</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. دالة OR (أو)</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. دالة NOT (ليس)</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. دالة XOR (حصري أو)</a></li><li class="toc-item"><a href="#section-7" class="toc-link">7. دالة IFERROR (إذا كان هناك خطأ)</a></li><li class="toc-item"><a href="#section-8" class="toc-link">8. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-9" class="toc-link">9. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-10" class="toc-link">10. ملخص المحور الثامن</a></li>
+        <li class="toc-item"><a href="#simulator-9" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-9" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=NOT</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=XOR</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IF</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IFS</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=AND</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=OR</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IFERROR</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-9', { rows: 6, cols: 5 });
+    app.currentLesson = 9;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

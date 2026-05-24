@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التحقق من صحة البيانات - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="4">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">التحقق من صحة البيانات</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          30 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          intermediate
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور الرابع: Data Validation (التحقق من صحة البيانات) في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">4.1</span>مقدمة</h2>
+<p>يُعد التحقق من صحة البيانات (Data Validation) ميزة حيوية في Google Sheets تضمن دقة وسلامة البيانات المدخلة. بدلاً من السماح للمستخدمين بإدخال أي شيء في أي خلية، يمكنك تحديد قواعد وشروط معينة يجب أن تلتزم بها البيانات. هذه الأداة تقلل من الأخطاء، تحسن جودة البيانات، وتجعل جداول البيانات أكثر موثوقية وسهولة في الاستخدام، خاصة عند العمل مع فرق أو عند جمع البيانات من مصادر متعددة.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">4.2</span>1. أساسيات التحقق من صحة البيانات</h2>
+<p>للوصول إلى ميزة التحقق من صحة البيانات، حدد الخلية أو النطاق الذي تريد تطبيق القاعدة عليه، ثم اذهب إلى <code class="inline-code">بيانات (Data) > التحقق من صحة البيانات (Data validation)</code>.</p>
+<h3 class="subsection-title">1.1 نطاق تطبيق القاعدة (Cell range)</h3>
+<p>أول خطوة هي تحديد الخلايا أو النطاق الذي ستطبق عليه قاعدة التحقق من صحة البيانات. يمكنك تحديد نطاق واحد أو عدة نطاقات غير متجاورة.</p>
+<h3 class="subsection-title">1.2 معايير التحقق (Criteria)</h3>
+<p>هنا تحدد نوع البيانات المسموح بها في النطاق المحدد. Google Sheets يوفر عدة خيارات لمعايير التحقق:</p>
+<h4 class="subsubsection-title">1.2.1 قائمة من نطاق (List from a range)</h4>
+<p>تسمح لك بإنشاء قائمة منسدلة (Dropdown list) في الخلايا المحددة، حيث يمكن للمستخدمين اختيار قيمة من قائمة محددة مسبقًا. هذا يضمن إدخال قيم متسقة ويمنع الأخطاء الإملائية.</p>
+<ul class="content-list">
+<li>  <strong>كيفية الاستخدام:</strong> حدد نطاقًا يحتوي على القيم التي تريدها في القائمة المنسدلة (مثلاً <code class="inline-code">Sheet2!A1:A5</code>).</li>
+</ul>
+<h4 class="subsubsection-title">1.2.2 قائمة من العناصر (List of items)</h4>
+<p>تسمح لك بإنشاء قائمة منسدلة عن طريق إدخال العناصر يدويًا، مفصولة بفواصل (Commas).</p>
+<ul class="content-list">
+<li>  <strong>كيفية الاستخدام:</strong> اكتب العناصر مباشرة (مثلاً <code class="inline-code">نعم, لا, غير متأكد</code>).</li>
+</ul>
+<h4 class="subsubsection-title">1.2.3 رقم (Number)</h4>
+<p>تسمح لك بتقييد إدخال الأرقام بناءً على شروط معينة:</p>
+<ul class="content-list">
+<li>  <strong>أكبر من (Greater than)</strong></li>
+<li>  <strong>أكبر من أو يساوي (Greater than or equal to)</strong></li>
+<li>  <strong>أقل من (Less than)</strong></li>
+<li>  <strong>أقل من أو يساوي (Less than or equal to)</strong></li>
+<li>  <strong>يساوي (Is equal to)</strong></li>
+<li>  <strong>لا يساوي (Is not equal to)</strong></li>
+<li>  <strong>بين (Is between)</strong></li>
+<li>  <strong>ليس بين (Is not between)</strong></li>
+<li>  <strong>صالح (Is valid number):</strong> يسمح فقط بإدخال أرقام.</li>
+</ul>
+<h4 class="subsubsection-title">1.2.4 نص (Text)</h4>
+<p>تسمح لك بتقييد إدخال النصوص بناءً على شروط معينة:</p>
+<ul class="content-list">
+<li>  <strong>يحتوي على (Contains)</strong></li>
+<li>  <strong>لا يحتوي على (Does not contain)</strong></li>
+<li>  <strong>عنوان بريد إلكتروني صالح (Is valid email):</strong> يتطلب إدخال عنوان بريد إلكتروني بتنسيق صحيح.</li>
+<li>  <strong>عنوان URL صالح (Is valid URL):</strong> يتطلب إدخال عنوان URL بتنسيق صحيح.</li>
+</ul>
+<h4 class="subsubsection-title">1.2.5 تاريخ (Date)</h4>
+<p>تسمح لك بتقييد إدخال التواريخ بناءً على شروط معينة:</p>
+<ul class="content-list">
+<li>  <strong>تاريخ صالح (Is valid date):</strong> يسمح فقط بإدخال تواريخ.</li>
+<li>  <strong>قبل (Before)</strong></li>
+<li>  <strong>بعد (After)</strong></li>
+<li>  <strong>يساوي (Is equal to)</strong></li>
+<li>  <strong>بين (Is between)</strong></li>
+<li>  <strong>ليس بين (Is not between)</strong></li>
+</ul>
+<h4 class="subsubsection-title">1.2.6 مربع اختيار (Checkbox)</h4>
+<p>تحول الخلية إلى مربع اختيار (True/False). مفيد للاستبيانات أو قوائم المهام.</p>
+<h4 class="subsubsection-title">1.2.7 صيغة مخصصة (Custom formula is)</h4>
+<p>تتيح لك هذه الميزة استخدام صيغة منطقية (True/False) لتحديد ما إذا كانت البيانات المدخلة صالحة أم لا. هذه هي الطريقة الأكثر مرونة لتطبيق قواعد تحقق معقدة.</p>
+<ul class="content-list">
+<li>  <strong>كيفية الاستخدام:</strong> يجب أن تشير الصيغة إلى الخلية الأولى في النطاق المحدد (عادةً الخلية العلوية اليسرى) دون استخدام علامات الدولار ($) لتثبيت الصف أو العمود، ما لم تكن تريد تطبيق القاعدة على صف أو عمود بأكمله بشكل مطلق.</li>
+</ul>
+<h3 class="subsection-title">1.3 عند إدخال بيانات غير صالحة (On invalid data)</h3>
+<p>يمكنك تحديد ما يحدث عندما يحاول المستخدم إدخال بيانات لا تتوافق مع القاعدة:</p>
+<ul class="content-list">
+<li>  <strong>إظهار تحذير (Show warning):</strong> تظهر رسالة تحذير، ولكن تسمح للمستخدم بإدخال البيانات غير الصالحة. يتم تمييز الخلية بعلامة حمراء صغيرة.</li>
+<li>  <strong>رفض الإدخال (Reject input):</strong> تمنع المستخدم من إدخال البيانات غير الصالحة وتظهر رسالة خطأ.</li>
+</ul>
+<h3 class="subsection-title">1.4 إظهار نص المساعدة للتحقق من صحة البيانات (Show data validation help text)</h3>
+<p>يمكنك كتابة رسالة مساعدة تظهر للمستخدم عند تحديد الخلية، لتوجيهه حول نوع البيانات المتوقع إدخالها. هذا يحسن تجربة المستخدم ويقلل من الأخطاء.</p>
+<h2 class="section-title" id="section-34"><span class="section-number">4.14</span>2. إدارة قواعد التحقق من صحة البيانات</h2>
+<p>من نافذة <code class="inline-code">التحقق من صحة البيانات</code>، يمكنك عرض جميع القواعد المطبقة على جدول البيانات، تعديلها، أو حذفها. هذا يسمح لك بالحفاظ على تنظيم قواعدك وتحديثها حسب الحاجة.</p>
+<h2 class="section-title" id="section-36"><span class="section-number">4.15</span>3. أمثلة عملية</h2>
+<p class="highlight-text"><strong>مثال 1: قائمة منسدلة للحالة (مكتمل/قيد التنفيذ/معلق)</strong></p>
+<p>لنفترض أن لديك عمودًا للحالة (العمود C) في جدول بيانات للمهام (C2:C100) وتريد أن يختار المستخدمون من بين ثلاث حالات محددة.</p>
+<ol class="content-list">
+<li> حدد النطاق <code class="inline-code">C2:C100</code>.</li>
+<li> اذهب إلى <code class="inline-code">بيانات > التحقق من صحة البيانات</code>.</li>
+<li> في قسم <code class="inline-code">المعايير</code>، اختر <code class="inline-code">قائمة من العناصر (List of items)</code>.</li>
+<li>4.  في حقل <code class="inline-code">إدخال العناصر</code>، اكتب <code class="inline-code">مكتمل, قيد التنفيذ, معلق</code>.</li>
+<li>5.  تأكد من تحديد <code class="inline-code">رفض الإدخال (Reject input)</code> لمنع إدخال قيم أخرى.</li>
+<li>6.  في حقل <code class="inline-code">نص المساعدة</code>، اكتب <code class="inline-code">الرجاء اختيار حالة من القائمة: مكتمل، قيد التنفيذ، أو معلق.</code></li>
+<li>7.  انقر على <code class="inline-code">حفظ (Save)</code>.</li>
+</ol>
+<p class="highlight-text"><strong>مثال 2: تقييد إدخال الأرقام الموجبة فقط</strong></p>
+<p>لنفترض أن لديك عمودًا للكمية (العمود D) في جدول بيانات للمخزون (D2:D100) وتريد التأكد من أن جميع الكميات المدخلة هي أرقام موجبة.</p>
+<ol class="content-list">
+<li> حدد النطاق <code class="inline-code">D2:D100</code>.</li>
+<li> اذهب إلى <code class="inline-code">بيانات > التحقق من صحة البيانات</code>.</li>
+<li> في قسم <code class="inline-code">المعايير</code>، اختر <code class="inline-code">رقم (Number)</code> ثم <code class="inline-code">أكبر من (Greater than)</code>.</li>
+<li>4.  في حقل <code class="inline-code">القيمة</code>، اكتب <code class="inline-code">0</code>.</li>
+<li>5.  تأكد من تحديد <code class="inline-code">رفض الإدخال (Reject input)</code>.</li>
+<li>6.  في حقل <code class="inline-code">نص المساعدة</code>، اكتب <code class="inline-code">الرجاء إدخال رقم موجب للكمية.</code></li>
+<li>7.  انقر على <code class="inline-code">حفظ (Save)</code>.</li>
+</ol>
+<p class="highlight-text"><strong>مثال 3: التحقق من أن تاريخ الانتهاء بعد تاريخ البدء</strong></p>
+<p>لنفترض أن لديك عمودًا لتاريخ البدء (العمود E) وعمودًا لتاريخ الانتهاء (العمود F) في جدول بيانات للمشاريع (E2:F100). تريد التأكد من أن تاريخ الانتهاء دائمًا بعد تاريخ البدء.</p>
+<ol class="content-list">
+<li> حدد النطاق <code class="inline-code">F2:F100</code> (عمود تاريخ الانتهاء).</li>
+<li> اذهب إلى <code class="inline-code">بيانات > التحقق من صحة البيانات</code>.</li>
+<li> في قسم <code class="inline-code">المعايير</code>، اختر <code class="inline-code">صيغة مخصصة هي (Custom formula is)</code>.</li>
+<li>4.  في حقل <code class="inline-code">الصيغة</code>، اكتب <code class="inline-code">=F2>E2</code>.</li>
+<li>5.  تأكد من تحديد <code class="inline-code">رفض الإدخال (Reject input)</code>.</li>
+<li>6.  في حقل <code class="inline-code">نص المساعدة</code>، اكتب <code class="inline-code">يجب أن يكون تاريخ الانتهاء بعد تاريخ البدء.</code></li>
+<li>7.  انقر على <code class="inline-code">حفظ (Save)</code>.</li>
+</ol>
+<p class="highlight-text"><strong>مثال 4: التحقق من طول النص</strong></p>
+<p>لنفترض أن لديك عمودًا لرمز المنتج (العمود G) في جدول بيانات (G2:G100) وتريد أن يكون الرمز مكونًا من 5 أحرف بالضبط.</p>
+<ol class="content-list">
+<li> حدد النطاق <code class="inline-code">G2:G100</code>.</li>
+<li> اذهب إلى <code class="inline-code">بيانات > التحقق من صحة البيانات</code>.</li>
+<li> في قسم <code class="inline-code">المعايير</code>، اختر <code class="inline-code">صيغة مخصصة هي (Custom formula is)</code>.</li>
+<li>4.  في حقل <code class="inline-code">الصيغة</code>، اكتب <code class="inline-code">=LEN(G2)=5</code>.</li>
+<li>5.  تأكد من تحديد <code class="inline-code">رفض الإدخال (Reject input)</code>.</li>
+<li>6.  في حقل <code class="inline-code">نص المساعدة</code>، اكتب <code class="inline-code">يجب أن يتكون رمز المنتج من 5 أحرف.</code></li>
+<li>7.  انقر على <code class="inline-code">حفظ (Save)</code>.</li>
+</ol>
+<h2 class="section-title" id="section-49"><span class="section-number">4.16</span>4. أسئلة وإجابات</h2>
+<p><strong>سؤال 1:</strong> ما هو الفرق بين "قائمة من نطاق" و "قائمة من العناصر" في التحقق من صحة البيانات؟</p>
+<p><strong>الإجابة:</strong> "قائمة من نطاق" تستخدم قيمًا موجودة في نطاق خلايا آخر لإنشاء القائمة المنسدلة، مما يجعلها ديناميكية وتتغير تلقائيًا إذا تغيرت القيم في النطاق الأصلي. بينما "قائمة من العناصر" تتطلب إدخال العناصر يدويًا، وهي ثابتة ولا تتغير إلا بتعديل القاعدة يدويًا.</p>
+<p><strong>سؤال 2:</strong> إذا أردت أن أسمح للمستخدم بإدخال بيانات غير صالحة ولكن مع تنبيهه، فماذا يجب أن أختار في خيار "عند إدخال بيانات غير صالحة"؟</p>
+<p><strong>الإجابة:</strong> يجب اختيار <code class="inline-code">إظهار تحذير (Show warning)</code>.</p>
+<p><strong>سؤال 3:</strong> كيف يمكنك التأكد من أن المستخدم يدخل عنوان بريد إلكتروني صالحًا في خلية معينة؟</p>
+<p><strong>الإجابة:</strong> استخدم معيار <code class="inline-code">نص (Text)</code> ثم اختر <code class="inline-code">عنوان بريد إلكتروني صالح (Is valid email)</code>.</p>
+<p><strong>سؤال 4:</strong> ما هي فائدة استخدام "نص المساعدة للتحقق من صحة البيانات"؟</p>
+<p><strong>الإجابة:</strong> يساعد نص المساعدة في توجيه المستخدمين حول نوع البيانات المتوقع إدخالها في الخلية، مما يقلل من الأخطاء ويحسن من سهولة استخدام جدول البيانات.</p>
+<h2 class="section-title" id="section-58"><span class="section-number">4.17</span>5. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>التخطيط المسبق:</strong> قبل تطبيق قواعد التحقق من صحة البيانات، خطط جيدًا لأنواع البيانات التي تتوقعها في كل عمود. هذا سيجعل عملية الإعداد أسهل وأكثر فعالية.</li>
+<li>  <strong>رسائل مساعدة واضحة:</strong> اكتب رسائل مساعدة واضحة وموجزة. كلما كانت الرسالة أكثر تحديدًا، كلما كان المستخدمون أقل عرضة لارتكاب الأخطاء.</li>
+<li>  <strong>استخدام القوائم المنسدلة:</strong> استخدم القوائم المنسدلة (سواء من نطاق أو من عناصر) كلما أمكن لتوحيد إدخال البيانات وتقليل الأخطاء الإملائية.</li>
+<li>  <strong>التحقق من الصيغ المخصصة:</strong> عند استخدام الصيغ المخصصة، تأكد من اختبارها جيدًا لضمان أنها تعمل كما هو متوقع. تذكر أن الصيغة يجب أن تعود بقيمة منطقية (TRUE/FALSE).</li>
+<li>  <strong>تطبيق على الأعمدة بأكملها:</strong> لتطبيق قاعدة على عمود بأكمله (باستثناء الصف الأول إذا كان يحتوي على رؤوس)، يمكنك تحديد النطاق مثل <code class="inline-code">A2:A</code> (بدون رقم الصف الأخير) ليتم تطبيق القاعدة على جميع الخلايا في العمود A بدءًا من الصف 2 إلى ما لا نهاية.</li>
+<li>  <strong>تجنب الإفراط في التعقيد:</strong> بينما يمكن أن تكون قواعد التحقق من صحة البيانات معقدة، حاول أن تبقيها بسيطة قدر الإمكان لتجنب إرباك المستخدمين أو جعل جدول البيانات صعب الصيانة.</li>
+<li>  <strong>التحقق من صحة البيانات مقابل التنسيق الشرطي:</strong> تذكر أن التحقق من صحة البيانات يركز على <strong>تقييد</strong> الإدخال، بينما التنسيق الشرطي يركز على <strong>تمييز</strong> الخلايا بناءً على قيمها. كلاهما أدوات قوية لتحسين جودة البيانات، ولكن لهما أغراض مختلفة.</li>
+</ul>
+<h2 class="section-title" id="section-60"><span class="section-number">4.18</span>6. ملخص المحور الرابع</h2>
+<p>في هذا المحور، استكشفنا أداة التحقق من صحة البيانات في Google Sheets، وهي أداة أساسية لضمان دقة وسلامة البيانات. تعلمنا كيفية تحديد نطاقات تطبيق القواعد، واختيار معايير التحقق المختلفة مثل القوائم المنسدلة، تقييد الأرقام، النصوص، والتواريخ، بالإضافة إلى استخدام الصيغ المخصصة لقواعد أكثر تعقيدًا. ناقشنا أيضًا كيفية التعامل مع البيانات غير الصالحة وتوفير رسائل مساعدة للمستخدمين. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية تطبيق التحقق من صحة البيانات لتقليل الأخطاء، تحسين جودة البيانات، وجعل جداول البيانات أكثر موثوقية وسهولة في الاستخدام. إتقان هذه الميزة سيساهم بشكل كبير في إنشاء جداول بيانات احترافية ودقيقة.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-4"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-4').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-4" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-3.html" class="btn btn-secondary" style="text-decoration: none;">← التنسيق الشرطي</a>
+        <a href="lesson-5.html" class="btn btn-primary" style="text-decoration: none;">الدوال الحسابية الأساسية →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. أساسيات التحقق من صحة البيانات</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. إدارة قواعد التحقق من صحة البيانات</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. أمثلة عملية</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. أسئلة وإجابات</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. ملخص المحور الرابع</a></li>
+        <li class="toc-item"><a href="#simulator-4" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-4" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=LEN</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=F2</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-4', { rows: 6, cols: 5 });
+    app.currentLesson = 4;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

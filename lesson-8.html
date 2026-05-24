@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوال النصوص - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="8">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">دوال النصوص</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          30 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          intermediate
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور السابع: دوال النصوص في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">8.1</span>مقدمة</h2>
+<p>تُعد دوال النصوص في Google Sheets أدوات قوية لمعالجة البيانات النصية، والتي غالبًا ما تكون جزءًا كبيرًا من أي مجموعة بيانات. سواء كنت بحاجة إلى استخراج أجزاء معينة من النصوص، دمج سلاسل نصية، تغيير حالة الأحرف، أو تنظيف البيانات النصية، فإن هذه الدوال توفر لك المرونة والتحكم اللازمين. في هذا المحور، سنتناول مجموعة من دوال النصوص الشائعة، وكيفية استخدامها لتحويل وتنظيم بياناتك النصية بفعالية.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">8.2</span>1. دوال استخراج النصوص (Extracting Text)</h2>
+<h3 class="subsection-title">1.1 دالة LEFT (استخراج من اليسار)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تستخرج عددًا محددًا من الأحرف من بداية سلسلة نصية (من اليسار).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">LEFT(string, [number_of_chars])</code></li>
+<li>  <code class="inline-code">string</code>: السلسلة النصية التي تريد استخراج الأحرف منها.</li>
+<li>  <code class="inline-code">number_of_chars</code>: (اختياري) عدد الأحرف التي تريد استخراجها. إذا تم حذفه، فسيتم استخراج حرف واحد.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=LEFT("Google Sheets", 6)</code> تُرجع "Google".</li>
+</ul>
+<h3 class="subsection-title">1.2 دالة RIGHT (استخراج من اليمين)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تستخرج عددًا محددًا من الأحرف من نهاية سلسلة نصية (من اليمين).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">RIGHT(string, [number_of_chars])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=RIGHT("Google Sheets", 6)</code> تُرجع "Sheets".</li>
+</ul>
+<h3 class="subsection-title">1.3 دالة MID (استخراج من المنتصف)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تستخرج عددًا محددًا من الأحرف من سلسلة نصية، بدءًا من موضع معين.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">MID(string, starting_at, extract_length)</code></li>
+<li>  <code class="inline-code">string</code>: السلسلة النصية التي تريد استخراج الأحرف منها.</li>
+<li>  <code class="inline-code">starting_at</code>: الموضع الذي ستبدأ منه عملية الاستخراج (أول حرف هو 1).</li>
+<li>  <code class="inline-code">extract_length</code>: عدد الأحرف التي تريد استخراجها.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=MID("Google Sheets", 8, 6)</code> تُرجع "Sheets".</li>
+</ul>
+<h2 class="section-title" id="section-10"><span class="section-number">8.6</span>2. دوال البحث عن النصوص (Finding Text)</h2>
+<h3 class="subsection-title">2.1 دالة FIND (البحث عن نص حساس لحالة الأحرف)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع الموضع الذي يوجد فيه نص معين داخل سلسلة نصية أخرى. حساسة لحالة الأحرف.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">FIND(search_for, text_to_search, [starting_at])</code></li>
+<li>  <code class="inline-code">search_for</code>: النص الذي تريد البحث عنه.</li>
+<li>  <code class="inline-code">text_to_search</code>: النص الذي ستبحث فيه.</li>
+<li>  <code class="inline-code">starting_at</code>: (اختياري) الموضع الذي ستبدأ منه البحث. إذا تم حذفه، يبدأ البحث من البداية.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=FIND("Sheets", "Google Sheets")</code> تُرجع 8.</li>
+</ul>
+<h3 class="subsection-title">2.2 دالة SEARCH (البحث عن نص غير حساس لحالة الأحرف)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع الموضع الذي يوجد فيه نص معين داخل سلسلة نصية أخرى. غير حساسة لحالة الأحرف، وتدعم أحرف البدل (<code class="inline-code">*</code> و <code class="inline-code">?</code>).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">SEARCH(search_for, text_to_search, [starting_at])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=SEARCH("sheets", "Google Sheets")</code> تُرجع 8.</li>
+</ul>
+<h2 class="section-title" id="section-15"><span class="section-number">8.9</span>3. دوال دمج النصوص (Concatenating Text)</h2>
+<h3 class="subsection-title">3.1 دالة CONCATENATE (دمج سلاسل نصية)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تدمج سلسلتين نصيتين أو أكثر في سلسلة واحدة.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">CONCATENATE(string1, [string2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=CONCATENATE("Hello", " ", "World")</code> تُرجع "Hello World".</li>
+</ul>
+<h3 class="subsection-title">3.2 عامل الدمج `&amp;` (Ampersand Operator)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> طريقة بديلة وأكثر شيوعًا لدمج السلاسل النصية.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">="Hello" & " " & "World"</code> تُرجع "Hello World".</li>
+</ul>
+<h2 class="section-title" id="section-20"><span class="section-number">8.12</span>4. دوال تغيير حالة الأحرف (Changing Case)</h2>
+<h3 class="subsection-title">4.1 دالة UPPER (أحرف كبيرة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحول جميع الأحرف في سلسلة نصية إلى أحرف كبيرة (Capital letters).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">UPPER(text)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=UPPER("google sheets")</code> تُرجع "GOOGLE SHEETS".</li>
+</ul>
+<h3 class="subsection-title">4.2 دالة LOWER (أحرف صغيرة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحول جميع الأحرف في سلسلة نصية إلى أحرف صغيرة (Small letters).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">LOWER(text)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=LOWER("GOOGLE SHEETS")</code> تُرجع "google sheets".</li>
+</ul>
+<h3 class="subsection-title">4.3 دالة PROPER (حرف كبير لكل كلمة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحول الحرف الأول من كل كلمة في سلسلة نصية إلى حرف كبير، وبقية الأحرف إلى أحرف صغيرة.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">PROPER(text)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=PROPER("google sheets is great")</code> تُرجع "Google Sheets Is Great".</li>
+</ul>
+<h2 class="section-title" id="section-27"><span class="section-number">8.16</span>5. دوال تنظيف النصوص (Cleaning Text)</h2>
+<h3 class="subsection-title">5.1 دالة TRIM (إزالة المسافات الزائدة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تزيل جميع المسافات الزائدة من سلسلة نصية، باستثناء المسافات الفردية بين الكلمات.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">TRIM(text)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=TRIM("  Hello   World  ")</code> تُرجع "Hello World".</li>
+</ul>
+<h3 class="subsection-title">5.2 دالة CLEAN (إزالة الأحرف غير القابلة للطباعة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تزيل جميع الأحرف غير القابلة للطباعة من سلسلة نصية.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">CLEAN(text)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=CLEAN(A1)</code> حيث A1 تحتوي على نص مع أحرف تحكم غير مرئية.</li>
+</ul>
+<h2 class="section-title" id="section-32"><span class="section-number">8.19</span>6. دوال استبدال النصوص (Replacing Text)</h2>
+<h3 class="subsection-title">6.1 دالة SUBSTITUTE (استبدال نص معين)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تستبدل جميع تكرارات نص معين بنص آخر داخل سلسلة نصية.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">SUBSTITUTE(text_to_search, search_for, replace_with, [occurrence_number])</code></li>
+<li>  <code class="inline-code">text_to_search</code>: النص الذي ستبحث فيه.</li>
+<li>  <code class="inline-code">search_for</code>: النص الذي تريد استبداله.</li>
+<li>  <code class="inline-code">replace_with</code>: النص الذي سيحل محل <code class="inline-code">search_for</code>.</li>
+<li>  <code class="inline-code">occurrence_number</code>: (اختياري) يحدد أي تكرار لـ <code class="inline-code">search_for</code> تريد استبداله. إذا تم حذفه، يتم استبدال جميع التكرارات.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=SUBSTITUTE("Hello World", "World", "Google")</code> تُرجع "Hello Google".</li>
+</ul>
+<h3 class="subsection-title">6.2 دالة REPLACE (استبدال جزء من النص بموضع معين)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تستبدل جزءًا من سلسلة نصية، بدءًا من موضع معين ولعدد محدد من الأحرف، بنص جديد.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">REPLACE(text, position, length, new_text)</code></li>
+<li>  <code class="inline-code">text</code>: النص الأصلي.</li>
+<li>  <code class="inline-code">position</code>: الموضع الذي ستبدأ منه الاستبدال.</li>
+<li>  <code class="inline-code">length</code>: عدد الأحرف التي سيتم استبدالها.</li>
+<li>  <code class="inline-code">new_text</code>: النص الجديد الذي سيحل محل الجزء المستبدل.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=REPLACE("Google Sheets", 8, 6, "Docs")</code> تُرجع "Google Docs".</li>
+</ul>
+<h2 class="section-title" id="section-37"><span class="section-number">8.22</span>7. دوال أخرى مفيدة</h2>
+<h3 class="subsection-title">7.1 دالة LEN (طول النص)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع عدد الأحرف في سلسلة نصية.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">LEN(text)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=LEN("Google Sheets")</code> تُرجع 13.</li>
+</ul>
+<h3 class="subsection-title">7.2 دالة REPT (تكرار النص)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تكرر سلسلة نصية عددًا محددًا من المرات.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">REPT(text_to_repeat, number_of_repetitions)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=REPT("-", 5)</code> تُرجع "-----".</li>
+</ul>
+<h2 class="section-title" id="section-42"><span class="section-number">8.25</span>8. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: استخراج اسم النطاق من عنوان بريد إلكتروني</strong></p>
+<p>لنفترض أن لديك عنوان بريد إلكتروني في الخلية A1: <code class="inline-code">john.doe@example.com</code>.</p>
+<ul class="content-list">
+<li>  <strong>لاستخراج اسم النطاق (<code class="inline-code">example.com</code>):</strong></li>
+<li><code class="inline-code">=RIGHT(A1, LEN(A1) - FIND("@", A1))</code></li>
+<li>  <code class="inline-code">FIND("@", A1)</code>: يجد موضع علامة <code class="inline-code">@</code>.</li>
+<li>  <code class="inline-code">LEN(A1) - FIND("@", A1)</code>: يحسب عدد الأحرف بعد علامة <code class="inline-code">@</code>.</li>
+<li>  <code class="inline-code">RIGHT()</code>: يستخرج هذا العدد من الأحرف من اليمين.</li>
+</ul>
+<p class="highlight-text"><strong>مثال 2: دمج الاسم الأول والأخير</strong></p>
+<p>لنفترض أن الاسم الأول في A1 (<code class="inline-code">John</code>) والاسم الأخير في B1 (<code class="inline-code">Doe</code>).</p>
+<ul class="content-list">
+<li>  <strong>لدمجهما في خلية واحدة (<code class="inline-code">John Doe</code>):</strong></li>
+<li><code class="inline-code">=A1 & " " & B1</code> أو <code class="inline-code">=CONCATENATE(A1, " ", B1)</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 3: تنظيف قائمة أسماء</strong></p>
+<p>لنفترض أن لديك قائمة أسماء في العمود A تحتوي على مسافات زائدة في البداية والنهاية وبين الكلمات.</p>
+<ul class="content-list">
+<li>  <strong>لتنظيفها:</strong></li>
+<li><code class="inline-code">=TRIM(A1)</code> (ثم اسحب لأسفل لتطبيقها على بقية العمود).</li>
+</ul>
+<p><strong>سؤال 1:</strong> ما هي الدالة التي تستخدمها لتحويل النص "hello world" إلى "Hello World"؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">PROPER("hello world")</code>.</p>
+<p><strong>سؤال 2:</strong> إذا كان لديك النص "Data Analysis" في الخلية B1، وتريد استخراج كلمة "Analysis"، فما هي الدالة التي ستستخدمها؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">=RIGHT(B1, 8)</code> أو <code class="inline-code">=MID(B1, 6, 8)</code>.</p>
+<p><strong>سؤال 3:</strong> ما الفرق بين دالة <code class="inline-code">FIND</code> ودالة <code class="inline-code">SEARCH</code>؟</p>
+<p><strong>الإجابة:</strong> دالة <code class="inline-code">FIND</code> حساسة لحالة الأحرف ولا تدعم أحرف البدل، بينما دالة <code class="inline-code">SEARCH</code> غير حساسة لحالة الأحرف وتدعم أحرف البدل (<code class="inline-code">*</code> و <code class="inline-code">?</code>).</p>
+<p><strong>سؤال 4:</strong> كيف يمكنك استبدال كلمة "old" بكلمة "new" في النص "This is an old text"؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">=SUBSTITUTE("This is an old text", "old", "new")</code>.</p>
+<h2 class="section-title" id="section-60"><span class="section-number">8.26</span>9. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>التعامل مع الأخطاء:</strong> إذا لم يتم العثور على النص الذي تبحث عنه باستخدام <code class="inline-code">FIND</code> أو <code class="inline-code">SEARCH</code>، فستُرجع الدالة خطأ <code class="inline-code">#VALUE!</code>. يمكنك استخدام دالة <code class="inline-code">IFERROR</code> للتعامل مع هذه الأخطاء بأناقة.</li>
+<li>  <strong>الدمج مع دوال أخرى:</strong> تكمن القوة الحقيقية لدوال النصوص في قدرتها على الدمج مع دوال أخرى (مثل دوال البحث والمرجع، أو الدوال المنطقية) لأداء مهام معقدة مثل تقسيم النصوص، استخراج بيانات محددة، أو إنشاء معرفات فريدة.</li>
+<li>  <strong>فهم الفواصل:</strong> عند استخدام دوال مثل <code class="inline-code">LEFT</code>, <code class="inline-code">RIGHT</code>, <code class="inline-code">MID</code>، من المهم فهم كيفية تحديد الفواصل (مثل المسافات، الشرطات، علامات <code class="inline-code">@</code>) لاستخراج الأجزاء الصحيحة من النص. يمكن استخدام <code class="inline-code">FIND</code> أو <code class="inline-code">SEARCH</code> لتحديد مواضع هذه الفواصل ديناميكيًا.</li>
+<li>  <strong>تنظيف البيانات أولاً:</strong> قبل إجراء أي تحليل نصي، من الممارسات الجيدة تنظيف البيانات باستخدام <code class="inline-code">TRIM</code> و <code class="inline-code">CLEAN</code> لضمان الدقة وتجنب الأخطاء غير المتوقعة.</li>
+<li>  <strong>استخدام <code class="inline-code">&</code> للدمج:</strong> على الرغم من وجود دالة <code class="inline-code">CONCATENATE</code>، فإن استخدام عامل الدمج <code class="inline-code">&</code> غالبًا ما يكون أكثر إيجازًا وسهولة في القراءة، خاصة عند دمج عدد قليل من السلاسل النصية.</li>
+<li>  <strong>أحرف البدل:</strong> تذكر أن <code class="inline-code">SEARCH</code> تدعم أحرف البدل، مما يجعلها مفيدة للبحث عن أنماط نصية بدلاً من سلاسل نصية دقيقة.</li>
+</ul>
+<h2 class="section-title" id="section-62"><span class="section-number">8.27</span>10. ملخص المحور السابع</h2>
+<p>في هذا المحور، استعرضنا مجموعة شاملة من دوال النصوص في Google Sheets. تعلمنا كيفية استخراج أجزاء من النصوص باستخدام <code class="inline-code">LEFT</code>, <code class="inline-code">RIGHT</code>, و <code class="inline-code">MID</code>، والبحث عن نصوص معينة باستخدام <code class="inline-code">FIND</code> و <code class="inline-code">SEARCH</code>. كما تناولنا دمج النصوص باستخدام <code class="inline-code">CONCATENATE</code> وعامل <code class="inline-code">&</code>، وتغيير حالة الأحرف باستخدام <code class="inline-code">UPPER</code>, <code class="inline-code">LOWER</code>, و <code class="inline-code">PROPER</code>. بالإضافة إلى ذلك، اكتشفنا دوال تنظيف النصوص مثل <code class="inline-code">TRIM</code> و <code class="inline-code">CLEAN</code>، ودوال استبدال النصوص مثل <code class="inline-code">SUBSTITUTE</code> و <code class="inline-code">REPLACE</code>. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية معالجة وتنظيم البيانات النصية بفعالية، مما يعزز قدرتك على التعامل مع أنواع مختلفة من البيانات في Google Sheets.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-8"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-8').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-8" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-7.html" class="btn btn-secondary" style="text-decoration: none;">← دوال العداد والإحصاء</a>
+        <a href="lesson-9.html" class="btn btn-primary" style="text-decoration: none;">دوال المنطق →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. دوال استخراج النصوص (Extracting Text)</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. دوال البحث عن النصوص (Finding Text)</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. دوال دمج النصوص (Concatenating Text)</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. دوال تغيير حالة الأحرف (Changing Case)</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. دوال تنظيف النصوص (Cleaning Text)</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. دوال استبدال النصوص (Replacing Text)</a></li><li class="toc-item"><a href="#section-7" class="toc-link">7. دوال أخرى مفيدة</a></li><li class="toc-item"><a href="#section-8" class="toc-link">8. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-9" class="toc-link">9. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-10" class="toc-link">10. ملخص المحور السابع</a></li>
+        <li class="toc-item"><a href="#simulator-8" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-8" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=MID</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=LEN</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=LEFT</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=FIND</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=RIGHT</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=A1</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=SEARCH</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=PROPER</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-8', { rows: 6, cols: 5 });
+    app.currentLesson = 8;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

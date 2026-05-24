@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مشاريع عملية - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="6">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">مشاريع عملية</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          60 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          advanced
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          1 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">مشاريع عملية على Google Sheets</h1>
+<p>في هذا القسم، سنقدم خمسة مشاريع عملية متكاملة على Google Sheets، مصممة لتطبيق المفاهيم والدوال التي تعلمتها في المحاور السابقة. كل مشروع سيشمل وصفًا تفصيليًا، خطوات التنفيذ، وتوضيحًا للدوال والأدوات المستخدمة، بالإضافة إلى ملاحظات احترافية.</p>
+<h2 class="section-title" id="section-2"><span class="section-number">6.1</span>المشروع الأول: نظام تتبع الميزانية الشخصية</h2>
+<h3 class="subsection-title">الوصف</h3>
+<p>يهدف هذا المشروع إلى بناء نظام بسيط وفعال لتتبع الميزانية الشخصية، مما يساعد المستخدم على مراقبة دخله ومصروفاته وتحديد أين تذهب أمواله. سيتضمن جدول بيانات لإدخال المعاملات، لوحة تحكم ملخصة، وتصنيفًا للمصروفات.</p>
+<h3 class="subsection-title">الأهداف</h3>
+<ul class="content-list">
+<li>  تسجيل الدخل والمصروفات اليومية.</li>
+<li>  تصنيف المصروفات لتحديد أنماط الإنفاق.</li>
+<li>  عرض ملخص شهري للدخل والمصروفات والرصيد المتبقي.</li>
+<li>  تحديد أكبر فئات المصروفات.</li>
+</ul>
+<h3 class="subsection-title">خطوات التنفيذ</h3>
+<h4 class="subsubsection-title">1. إعداد هيكل جدول البيانات</h4>
+<ul class="content-list">
+<li>  <strong>الورقة 1: <code class="inline-code">المعاملات</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">التاريخ</code></strong> (تنسيق تاريخ)</li>
+<li>  <strong>العمود B: <code class="inline-code">الوصف</code></strong> (نص)</li>
+<li>  <strong>العمود C: <code class="inline-code">الفئة</code></strong> (قائمة منسدلة من فئات محددة مسبقًا)</li>
+<li>  <strong>العمود D: <code class="inline-code">النوع</code></strong> (قائمة منسدلة: <code class="inline-code">دخل</code>، <code class="inline-code">مصروف</code>)</li>
+<li>  <strong>العمود E: <code class="inline-code">المبلغ</code></strong> (تنسيق عملة)</li>
+<li>  <strong>الورقة 2: <code class="inline-code">الفئات</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">فئات المصروفات</code></strong> (قائمة بجميع فئات المصروفات المحتملة مثل: <code class="inline-code">طعام</code>, <code class="inline-code">مواصلات</code>, <code class="inline-code">إيجار</code>, <code class="inline-code">ترفيه</code>, <code class="inline-code">فواتير</code>, <code class="inline-code">تعليم</code>, <code class="inline-code">صحة</code>, <code class="inline-code">مدخرات</code>, <code class="inline-code">أخرى</code>)</li>
+<li>  <strong>العمود B: <code class="inline-code">فئات الدخل</code></strong> (قائمة بجميع فئات الدخل المحتملة مثل: <code class="inline-code">راتب</code>, <code class="inline-code">عمل حر</code>, <code class="inline-code">استثمار</code>, <code class="inline-code">هدية</code>, <code class="inline-code">أخرى</code>)</li>
+<li>  <strong>الورقة 3: <code class="inline-code">لوحة التحكم</code></strong></li>
+<li>  ستحتوي على ملخصات ورسوم بيانية.</li>
+</ul>
+<h4 class="subsubsection-title">2. إعداد التحقق من صحة البيانات (Data Validation)</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">المعاملات</code>، للعمود C (<code class="inline-code">الفئة</code>):</li>
+<li>  حدد النطاق C2:C (أو نطاق أكبر حسب الحاجة).</li>
+<li>  اذهب إلى <code class="inline-code">بيانات (Data) > التحقق من صحة البيانات (Data validation)</code>.</li>
+<li>  في <code class="inline-code">المعايير (Criteria)</code>، اختر <code class="inline-code">قائمة من نطاق (List from a range)</code>.</li>
+<li>  حدد النطاق <code class="inline-code">الفئات!A:A</code> (لفئات المصروفات) أو <code class="inline-code">الفئات!B:B</code> (لفئات الدخل). يمكن استخدام دالة <code class="inline-code">INDIRECT</code> هنا لربط الفئة بالنوع.</li>
+<li>  لتبسيط المشروع، يمكن إنشاء قائمتين منسدلتين منفصلتين للنوع والفئة، أو استخدام صيغة <code class="inline-code">IF</code> داخل التحقق من صحة البيانات لتبديل القائمة بناءً على عمود <code class="inline-code">النوع</code>.</li>
+<li>  في ورقة <code class="inline-code">المعاملات</code>، للعمود D (<code class="inline-code">النوع</code>):</li>
+<li>  حدد النطاق D2:D.</li>
+<li>  اختر <code class="inline-code">قائمة من العناصر (List of items)</code> وأدخل <code class="inline-code">دخل, مصروف</code>.</li>
+</ul>
+<h4 class="subsubsection-title">3. بناء لوحة التحكم (Dashboard)</h4>
+<ul class="content-list">
+<li>  <strong>ملخص شهري:</strong></li>
+<li>  <strong>الخلية A1:</strong> <code class="inline-code">الشهر:</code></li>
+<li>  <strong>الخلية B1:</strong> قائمة منسدلة للأشهر (مثلاً <code class="inline-code">يناير</code>, <code class="inline-code">فبراير</code>, ...).</li>
+<li>  <strong>الخلية A3: <code class="inline-code">إجمالي الدخل:</code></strong></li>
+<li>  <strong>الخلية B3:</strong> <code class="inline-code">=SUMIFS(المعاملات!E:E, المعاملات!D:D, "دخل", المعاملات!A:A, ">="&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{"يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"},0),1),-1)+1, المعاملات!A:A, "<="&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{"يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"},0),1),0))</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">SUMIFS</code>, <code class="inline-code">EOMONTH</code>, <code class="inline-code">DATE</code>, <code class="inline-code">YEAR</code>, <code class="inline-code">TODAY</code>, <code class="inline-code">MATCH</code>.</li>
+<li>  <strong>الشرح:</strong> تحسب إجمالي الدخل للشهر المحدد في B1. <code class="inline-code">MATCH</code> تحول اسم الشهر إلى رقم، <code class="inline-code">DATE</code> و <code class="inline-code">EOMONTH</code> تحددان بداية ونهاية الشهر.</li>
+<li>  <strong>الخلية A4: <code class="inline-code">إجمالي المصروفات:</code></strong></li>
+<li>  <strong>الخلية B4:</strong> <code class="inline-code">=SUMIFS(المعاملات!E:E, المعاملات!D:D, "مصروف", المعاملات!A:A, ">="&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{"يناير","فبراير","مارس","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"},0),1),-1)+1, المعاملات!A:A, "<="&EOMONTH(DATE(YEAR(TODAY()),MATCH(B1,{"يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"},0),1),0))</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> نفس الدوال السابقة.</li>
+<li>  <strong>الشرح:</strong> تحسب إجمالي المصروفات للشهر المحدد.</li>
+<li>  <strong>الخلية A5: <code class="inline-code">الرصيد المتبقي:</code></strong></li>
+<li>  <strong>الخلية B5:</strong> <code class="inline-code">=B3-B4</code></li>
+<li>  <strong>أكبر فئات المصروفات (جدول Pivot Table أو QUERY):</strong></li>
+<li>  <strong>باستخدام QUERY:</strong></li>
+<li><code class="inline-code">=QUERY(المعاملات!A:E, "SELECT C, SUM(E) WHERE D = 'مصروف' AND MONTH(A)+1 = "&MATCH(B1,{"يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"},0)&" GROUP BY C ORDER BY SUM(E) DESC LABEL SUM(E) 'إجمالي المصروفات'", 1)</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">QUERY</code>, <code class="inline-code">MONTH</code>, <code class="inline-code">MATCH</code>.</li>
+<li>  <strong>الشرح:</strong> تستخرج فئات المصروفات وإجماليها للشهر المحدد، ثم ترتبها تنازليًا.</li>
+<li>  <strong>باستخدام Pivot Table:</strong></li>
+<li>  حدد نطاق البيانات في ورقة <code class="inline-code">المعاملات</code>.</li>
+<li>  اذهب إلى <code class="inline-code">إدراج (Insert) > جدول محوري (Pivot table)</code>.</li>
+<li>  ضع <code class="inline-code">الفئة</code> في <code class="inline-code">الصفوف (Rows)</code>، و <code class="inline-code">المبلغ</code> في <code class="inline-code">القيم (Values)</code> (ملخص بواسطة <code class="inline-code">SUM</code>).</li>
+<li>  أضف <code class="inline-code">النوع</code> إلى <code class="inline-code">الفلاتر (Filters)</code> واضبطه على <code class="inline-code">مصروف</code>.</li>
+<li>  أضف <code class="inline-code">التاريخ</code> إلى <code class="inline-code">الفلاتر (Filters)</code> واضبطه على الشهر المطلوب.</li>
+</ul>
+<h3 class="subsection-title">ملاحظات احترافية</h3>
+<ul class="content-list">
+<li>  <strong>التنسيق الشرطي:</strong> استخدم التنسيق الشرطي في ورقة <code class="inline-code">المعاملات</code> لتمييز الدخل بلون أخضر والمصروفات بلون أحمر.</li>
+<li>  <strong>حماية الأوراق:</strong> قم بحماية ورقة <code class="inline-code">الفئات</code> و <code class="inline-code">لوحة التحكم</code> لمنع التغييرات غير المقصودة.</li>
+<li>  <strong>الرسوم البيانية:</strong> أضف رسومًا بيانية (مثل رسم بياني دائري لفئات المصروفات، ورسم بياني شريطي للدخل والمصروفات الشهرية) إلى لوحة التحكم لجعلها أكثر جاذبية وفائدة.</li>
+<li>  <strong>المرونة:</strong> اجعل قائمة الفئات قابلة للتوسع بسهولة في ورقة <code class="inline-code">الفئات</code>.</li>
+</ul>
+<h2 class="section-title" id="section-16"><span class="section-number">6.9</span>المشروع الثاني: نظام إدارة المخزون البسيط</h2>
+<h3 class="subsection-title">الوصف</h3>
+<p>يهدف هذا المشروع إلى إنشاء نظام بسيط لتتبع المخزون لشركة صغيرة أو متجر. سيتضمن تتبع المنتجات، الكميات المتوفرة، نقاط إعادة الطلب، وتنبيهات المخزون المنخفض.</p>
+<h3 class="subsection-title">الأهداف</h3>
+<ul class="content-list">
+<li>  تسجيل تفاصيل المنتجات (الاسم، الوصف، سعر الوحدة).</li>
+<li>  تتبع الكميات الواردة والصادرة.</li>
+<li>  حساب المخزون الحالي تلقائيًا.</li>
+<li>  تحديد المنتجات التي تحتاج إلى إعادة طلب.</li>
+</ul>
+<h3 class="subsection-title">خطوات التنفيذ</h3>
+<h4 class="subsubsection-title">1. إعداد هيكل جدول البيانات</h4>
+<ul class="content-list">
+<li>  <strong>الورقة 1: <code class="inline-code">المنتجات</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">معرف المنتج</code></strong> (نص/رقم فريد)</li>
+<li>  <strong>العمود B: <code class="inline-code">اسم المنتج</code></strong> (نص)</li>
+<li>  <strong>العمود C: <code class="inline-code">الوصف</code></strong> (نص)</li>
+<li>  <strong>العمود D: <code class="inline-code">سعر الوحدة</code></strong> (تنسيق عملة)</li>
+<li>  <strong>العمود E: <code class="inline-code">نقطة إعادة الطلب</code></strong> (رقم)</li>
+<li>  <strong>العمود F: <code class="inline-code">المخزون الحالي</code></strong> (سيتم حسابه تلقائيًا)</li>
+<li>  <strong>العمود G: <code class="inline-code">حالة المخزون</code></strong> (سيتم حسابه تلقائيًا: <code class="inline-code">كافٍ</code>, <code class="inline-code">منخفض</code>, <code class="inline-code">نفد</code>)</li>
+<li>  <strong>الورقة 2: <code class="inline-code">الواردات</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">التاريخ</code></strong></li>
+<li>  <strong>العمود B: <code class="inline-code">معرف المنتج</code></strong> (قائمة منسدلة من <code class="inline-code">المنتجات!A:A</code>)</li>
+<li>  <strong>العمود C: <code class="inline-code">الكمية الواردة</code></strong></li>
+<li>  <strong>الورقة 3: <code class="inline-code">الصادرات</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">التاريخ</code></strong></li>
+<li>  <strong>العمود B: <code class="inline-code">معرف المنتج</code></strong> (قائمة منسدلة من <code class="inline-code">المنتجات!A:A</code>)</li>
+<li>  <strong>العمود C: <code class="inline-code">الكمية الصادرة</code></strong></li>
+</ul>
+<h4 class="subsubsection-title">2. حساب المخزون الحالي</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">المنتجات</code>، الخلية F2 (ثم اسحب لأسفل):</li>
+<li><code class="inline-code">=SUMIF(الواردات!B:B, A2, الواردات!C:C) - SUMIF(الصادرات!B:B, A2, الصادرات!C:C)</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">SUMIF</code>.</li>
+<li>  <strong>الشرح:</strong> تحسب إجمالي الكميات الواردة للمنتج الحالي وتطرح منها إجمالي الكميات الصادرة.</li>
+</ul>
+<h4 class="subsubsection-title">3. تحديد حالة المخزون</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">المنتجات</code>، الخلية G2 (ثم اسحب لأسفل):</li>
+<li><code class="inline-code">=IF(F2<=0, "نفد", IF(F2<=E2, "منخفض", "كافٍ"))</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">IF</code>.</li>
+<li>  <strong>الشرح:</strong> تحدد حالة المخزون بناءً على المخزون الحالي ونقطة إعادة الطلب.</li>
+</ul>
+<h4 class="subsubsection-title">4. إعداد التحقق من صحة البيانات</h4>
+<ul class="content-list">
+<li>  في ورقتي <code class="inline-code">الواردات</code> و <code class="inline-code">الصادرات</code>، للعمود B (<code class="inline-code">معرف المنتج</code>):</li>
+<li>  حدد النطاق B2:B.</li>
+<li>  اذهب إلى <code class="inline-code">بيانات (Data) > التحقق من صحة البيانات (Data validation)</code>.</li>
+<li>  اختر <code class="inline-code">قائمة من نطاق (List from a range)</code> وحدد النطاق <code class="inline-code">المنتجات!A:A</code>.</li>
+</ul>
+<h3 class="subsection-title">ملاحظات احترافية</h3>
+<ul class="content-list">
+<li>  <strong>التنسيق الشرطي:</strong> استخدم التنسيق الشرطي في ورقة <code class="inline-code">المنتجات</code> لتمييز المنتجات ذات المخزون <code class="inline-code">منخفض</code> أو <code class="inline-code">نفد</code> بألوان تحذيرية.</li>
+<li>  <strong>لوحة تحكم المخزون:</strong> أنشئ ورقة <code class="inline-code">لوحة تحكم</code> إضافية تعرض ملخصًا للمخزون، مثل عدد المنتجات المنخفضة، إجمالي قيمة المخزون، ورسوم بيانية لأكثر المنتجات مبيعًا (باستخدام <code class="inline-code">QUERY</code> أو <code class="inline-code">Pivot Table</code> على بيانات <code class="inline-code">الصادرات</code>).</li>
+<li>  <strong>تاريخ ووقت الإدخال:</strong> يمكنك إضافة عمود <code class="inline-code">وقت الإدخال</code> في ورقتي <code class="inline-code">الواردات</code> و <code class="inline-code">الصادرات</code> باستخدام <code class="inline-code">NOW()</code> لتوثيق دقيق.</li>
+<li>  <strong>حماية الأوراق:</strong> حماية ورقة <code class="inline-code">المنتجات</code> لمنع التغييرات غير المصرح بها على تفاصيل المنتج.</li>
+</ul>
+<h2 class="section-title" id="section-32"><span class="section-number">6.18</span>المشروع الثالث: نظام تتبع المهام والمشاريع</h2>
+<h3 class="subsection-title">الوصف</h3>
+<p>يهدف هذا المشروع إلى إنشاء نظام بسيط لتتبع المهام والمشاريع، مما يساعد الأفراد أو الفرق الصغيرة على تنظيم عملهم، مراقبة التقدم، وتحديد أولويات المهام.</p>
+<h3 class="subsection-title">الأهداف</h3>
+<ul class="content-list">
+<li>  تسجيل المهام وتفاصيلها (اسم المهمة، الوصف، تاريخ البدء، تاريخ الانتهاء، المسؤول، الحالة، الأولوية).</li>
+<li>  تتبع تقدم المهام.</li>
+<li>  تحديد المهام المتأخرة أو القريبة من الموعد النهائي.</li>
+<li>  عرض ملخص لعدد المهام حسب الحالة أو المسؤول.</li>
+</ul>
+<h3 class="subsection-title">خطوات التنفيذ</h3>
+<h4 class="subsubsection-title">1. إعداد هيكل جدول البيانات</h4>
+<ul class="content-list">
+<li>  <strong>الورقة 1: <code class="inline-code">المهام</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">اسم المهمة</code></strong></li>
+<li>  <strong>العمود B: <code class="inline-code">الوصف</code></strong></li>
+<li>  <strong>العمود C: <code class="inline-code">تاريخ البدء</code></strong> (تنسيق تاريخ)</li>
+<li>  <strong>العمود D: <code class="inline-code">تاريخ الانتهاء</code></strong> (تنسيق تاريخ)</li>
+<li>  <strong>العمود E: <code class="inline-code">المسؤول</code></strong> (قائمة منسدلة من أسماء الفريق)</li>
+<li>  <strong>العمود F: <code class="inline-code">الحالة</code></strong> (قائمة منسدلة: <code class="inline-code">لم تبدأ</code>, <code class="inline-code">قيد التنفيذ</code>, <code class="inline-code">مكتملة</code>, <code class="inline-code">متوقفة</code>)</li>
+<li>  <strong>العمود G: <code class="inline-code">الأولوية</code></strong> (قائمة منسدلة: <code class="inline-code">عالية</code>, <code class="inline-code">متوسطة</code>, <code class="inline-code">منخفضة</code>)</li>
+<li>  <strong>العمود H: <code class="inline-code">أيام متبقية/متأخرة</code></strong> (سيتم حسابه تلقائيًا)</li>
+<li>  <strong>العمود I: <code class="inline-code">حالة الموعد النهائي</code></strong> (سيتم حسابه تلقائيًا: <code class="inline-code">في الموعد</code>, <code class="inline-code">قريب</code>, <code class="inline-code">متأخر</code>)</li>
+<li>  <strong>الورقة 2: <code class="inline-code">الفريق</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">أسماء الفريق</code></strong> (قائمة بأسماء أعضاء الفريق)</li>
+</ul>
+<h4 class="subsubsection-title">2. حساب الأيام المتبقية/المتأخرة</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">المهام</code>، الخلية H2 (ثم اسحب لأسفل):</li>
+<li><code class="inline-code">=IF(F2="مكتملة", 0, IF(D2="", "", D2-TODAY()))</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">IF</code>, <code class="inline-code">TODAY</code>.</li>
+<li>  <strong>الشرح:</strong> إذا كانت المهمة مكتملة، فالأيام المتبقية 0. إذا لم يكن هناك تاريخ انتهاء، تترك فارغة. وإلا، تحسب الفرق بين تاريخ الانتهاء وتاريخ اليوم.</li>
+</ul>
+<h4 class="subsubsection-title">3. تحديد حالة الموعد النهائي</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">المهام</code>، الخلية I2 (ثم اسحب لأسفل):</li>
+<li><code class="inline-code">=IF(F2="مكتملة", "مكتملة", IF(H2<0, "متأخر", IF(H2<=7, "قريب", "في الموعد")))</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">IF</code>.</li>
+<li>  <strong>الشرح:</strong> تحدد حالة الموعد النهائي بناءً على الأيام المتبقية وحالة المهمة.</li>
+</ul>
+<h4 class="subsubsection-title">4. إعداد التحقق من صحة البيانات</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">المهام</code>، للعمود E (<code class="inline-code">المسؤول</code>):</li>
+<li>  حدد النطاق E2:E.</li>
+<li>  اختر <code class="inline-code">قائمة من نطاق (List from a range)</code> وحدد النطاق <code class="inline-code">الفريق!A:A</code>.</li>
+<li>  للعمود F (<code class="inline-code">الحالة</code>): <code class="inline-code">قائمة من العناصر: لم تبدأ, قيد التنفيذ, مكتملة, متوقفة</code>.</li>
+<li>  للعمود G (<code class="inline-code">الأولوية</code>): <code class="inline-code">قائمة من العناصر: عالية, متوسطة, منخفضة</code>.</li>
+</ul>
+<h3 class="subsection-title">ملاحظات احترافية</h3>
+<ul class="content-list">
+<li>  <strong>التنسيق الشرطي:</strong></li>
+<li>  تمييز المهام <code class="inline-code">متأخرة</code> باللون الأحمر.</li>
+<li>  تمييز المهام <code class="inline-code">قريبة</code> باللون الأصفر.</li>
+<li>  تمييز المهام <code class="inline-code">مكتملة</code> باللون الأخضر.</li>
+<li>  <strong>لوحة تحكم المشروع:</strong> أنشئ ورقة <code class="inline-code">لوحة تحكم</code> إضافية تعرض ملخصًا لعدد المهام حسب الحالة، وعدد المهام لكل مسؤول، والمهام ذات الأولوية العالية (باستخدام <code class="inline-code">COUNTIF</code>, <code class="inline-code">COUNTIFS</code>, <code class="inline-code">QUERY</code>, أو <code class="inline-code">Pivot Table</code>).</li>
+<li>  <strong>الرسوم البيانية:</strong> أضف رسومًا بيانية شريطية أو دائرية لتصور توزيع المهام.</li>
+<li>  <strong>تصفية متقدمة:</strong> استخدم <code class="inline-code">FILTER</code> أو <code class="inline-code">QUERY</code> لإنشاء عروض مخصصة للمهام (مثلاً: مهام "عالية الأولوية" للمسؤول "س").</li>
+</ul>
+<h2 class="section-title" id="section-48"><span class="section-number">6.27</span>المشروع الرابع: نظام إدارة علاقات العملاء (CRM) بسيط</h2>
+<h3 class="subsection-title">الوصف</h3>
+<p>يهدف هذا المشروع إلى بناء نظام CRM بسيط لتتبع معلومات العملاء، التفاعلات، وحالة المبيعات المحتملة. هذا النظام مناسب للشركات الصغيرة التي تحتاج إلى حل أساسي لإدارة علاقاتها مع العملاء.</p>
+<h3 class="subsection-title">الأهداف</h3>
+<ul class="content-list">
+<li>  تسجيل معلومات العملاء الأساسية (الاسم، الشركة، البريد الإلكتروني، الهاتف).</li>
+<li>  تتبع التفاعلات مع العملاء (التاريخ، النوع، الملاحظات).</li>
+<li>  مراقبة حالة المبيعات المحتملة (الفرص).</li>
+<li>  تحديد العملاء الأكثر نشاطًا أو الفرص ذات الأولوية العالية.</li>
+</ul>
+<h3 class="subsection-title">خطوات التنفيذ</h3>
+<h4 class="subsubsection-title">1. إعداد هيكل جدول البيانات</h4>
+<ul class="content-list">
+<li>  <strong>الورقة 1: <code class="inline-code">العملاء</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">معرف العميل</code></strong> (فريد)</li>
+<li>  <strong>العمود B: <code class="inline-code">اسم العميل</code></strong></li>
+<li>  <strong>العمود C: <code class="inline-code">الشركة</code></strong></li>
+<li>  <strong>العمود D: <code class="inline-code">البريد الإلكتروني</code></strong></li>
+<li>  <strong>العمود E: <code class="inline-code">الهاتف</code></strong></li>
+<li>  <strong>العمود F: <code class="inline-code">تاريخ الإضافة</code></strong></li>
+<li>  <strong>العمود G: <code class="inline-code">آخر تفاعل</code></strong> (سيتم تحديثه تلقائيًا)</li>
+<li>  <strong>الورقة 2: <code class="inline-code">التفاعلات</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">التاريخ</code></strong></li>
+<li>  <strong>العمود B: <code class="inline-code">معرف العميل</code></strong> (قائمة منسدلة من <code class="inline-code">العملاء!A:A</code>)</li>
+<li>  <strong>العمود C: <code class="inline-code">نوع التفاعل</code></strong> (قائمة منسدلة: <code class="inline-code">مكالمة</code>, <code class="inline-code">بريد إلكتروني</code>, <code class="inline-code">اجتماع</code>, <code class="inline-code">ملاحظة</code>)</li>
+<li>  <strong>العمود D: <code class="inline-code">الملاحظات</code></strong></li>
+<li>  <strong>الورقة 3: <code class="inline-code">الفرص</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">معرف العميل</code></strong> (قائمة منسدلة من <code class="inline-code">العملاء!A:A</code>)</li>
+<li>  <strong>العمود B: <code class="inline-code">وصف الفرصة</code></strong></li>
+<li>  <strong>العمود C: <code class="inline-code">المبلغ المحتمل</code></strong> (تنسيق عملة)</li>
+<li>  <strong>العمود D: <code class="inline-code">تاريخ الإغلاق المتوقع</code></strong></li>
+<li>  <strong>العمود E: <code class="inline-code">الحالة</code></strong> (قائمة منسدلة: <code class="inline-code">مؤهلة</code>, <code class="inline-code">مقترح</code>, <code class="inline-code">تفاوض</code>, <code class="inline-code">مغلقة - فازت</code>, <code class="inline-code">مغلقة - خسرت</code>)</li>
+<li>  <strong>العمود F: <code class="inline-code">الأولوية</code></strong> (قائمة منسدلة: <code class="inline-code">عالية</code>, <code class="inline-code">متوسطة</code>, <code class="inline-code">منخفضة</code>)</li>
+</ul>
+<h4 class="subsubsection-title">2. تحديث `آخر تفاعل` تلقائيًا</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">العملاء</code>، الخلية G2 (ثم اسحب لأسفل):</li>
+<li><code class="inline-code">=MAX(FILTER(التفاعلات!A:A, التفاعلات!B:B=A2))</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">MAX</code>, <code class="inline-code">FILTER</code>.</li>
+<li>  <strong>الشرح:</strong> تجلب أحدث تاريخ تفاعل لكل عميل من ورقة <code class="inline-code">التفاعلات</code>.</li>
+<li>  <strong>ملاحظة:</strong> قد تُرجع <code class="inline-code">#N/A</code> إذا لم يكن هناك تفاعلات. استخدم <code class="inline-code">IFNA</code> لمعالجتها: <code class="inline-code">=IFNA(MAX(FILTER(التفاعلات!A:A, التفاعلات!B:B=A2)), "لا يوجد تفاعل")</code>.</li>
+</ul>
+<h4 class="subsubsection-title">3. إعداد التحقق من صحة البيانات</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">التفاعلات</code> و <code class="inline-code">الفرص</code>، للعمود B (<code class="inline-code">معرف العميل</code>):</li>
+<li>  حدد النطاق B2:B.</li>
+<li>  اختر <code class="inline-code">قائمة من نطاق (List from a range)</code> وحدد النطاق <code class="inline-code">العملاء!A:A</code>.</li>
+<li>  في ورقة <code class="inline-code">التفاعلات</code>، للعمود C (<code class="inline-code">نوع التفاعل</code>): <code class="inline-code">قائمة من العناصر: مكالمة, بريد إلكتروني, اجتماع, ملاحظة</code>.</li>
+<li>  في ورقة <code class="inline-code">الفرص</code>، للعمود E (<code class="inline-code">الحالة</code>): <code class="inline-code">قائمة من العناصر: مؤهلة, مقترح, تفاوض, مغلقة - فازت, مغلقة - خسرت</code>.</li>
+<li>  في ورقة <code class="inline-code">الفرص</code>، للعمود F (<code class="inline-code">الأولوية</code>): <code class="inline-code">قائمة من العناصر: عالية, متوسطة, منخفضة</code>.</li>
+</ul>
+<h3 class="subsection-title">ملاحظات احترافية</h3>
+<ul class="content-list">
+<li>  <strong>التنسيق الشرطي:</strong></li>
+<li>  في ورقة <code class="inline-code">العملاء</code>، قم بتمييز العملاء الذين لم يتفاعلوا لفترة طويلة.</li>
+<li>  في ورقة <code class="inline-code">الفرص</code>، قم بتمييز الفرص ذات الأولوية العالية أو تلك التي اقترب تاريخ إغلاقها المتوقع.</li>
+<li>  <strong>لوحة تحكم CRM:</strong> أنشئ ورقة <code class="inline-code">لوحة تحكم</code> إضافية تعرض:</li>
+<li>  عدد العملاء الإجمالي.</li>
+<li>  عدد الفرص المفتوحة والمغلقة.</li>
+<li>  إجمالي المبلغ المحتمل للفرص المفتوحة.</li>
+<li>  رسوم بيانية لتوزيع الفرص حسب الحالة أو الأولوية (باستخدام <code class="inline-code">QUERY</code> أو <code class="inline-code">Pivot Table</code>).</li>
+<li>  <strong>بحث ديناميكي:</strong> استخدم <code class="inline-code">VLOOKUP</code> أو <code class="inline-code">XLOOKUP</code> في لوحة التحكم للبحث عن تفاصيل عميل معين بناءً على معرف العميل.</li>
+<li>  <strong>تنبيهات:</strong> يمكن استخدام <code class="inline-code">IF</code> مع <code class="inline-code">TODAY()</code> في عمود مساعد في ورقة <code class="inline-code">الفرص</code> لإنشاء تنبيهات عندما يقترب تاريخ الإغلاق المتوقع.</li>
+</ul>
+<h2 class="section-title" id="section-62"><span class="section-number">6.35</span>المشروع الخامس: نظام تتبع الحضور والانصراف للموظفين</h2>
+<h3 class="subsection-title">الوصف</h3>
+<p>يهدف هذا المشروع إلى بناء نظام بسيط لتتبع حضور وانصراف الموظفين، وحساب ساعات العمل لكل موظف. هذا النظام مناسب للشركات الصغيرة أو الإدارات التي تحتاج إلى طريقة سهلة لمراقبة دوام الموظفين.</p>
+<h3 class="subsection-title">الأهداف</h3>
+<ul class="content-list">
+<li>  تسجيل أوقات الدخول والخروج للموظفين.</li>
+<li>  حساب إجمالي ساعات العمل لكل يوم.</li>
+<li>  حساب إجمالي ساعات العمل لكل موظف خلال فترة معينة.</li>
+<li>  تحديد حالات التأخير أو المغادرة المبكرة.</li>
+</ul>
+<h3 class="subsection-title">خطوات التنفيذ</h3>
+<h4 class="subsubsection-title">1. إعداد هيكل جدول البيانات</h4>
+<ul class="content-list">
+<li>  <strong>الورقة 1: <code class="inline-code">الموظفون</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">معرف الموظف</code></strong> (فريد)</li>
+<li>  <strong>العمود B: <code class="inline-code">اسم الموظف</code></strong></li>
+<li>  <strong>العمود C: <code class="inline-code">القسم</code></strong></li>
+<li>  <strong>العمود D: <code class="inline-code">ساعات العمل اليومية المستهدفة</code></strong> (رقم، مثلاً 8)</li>
+<li>  <strong>الورقة 2: <code class="inline-code">سجل الدوام</code></strong></li>
+<li>  <strong>العمود A: <code class="inline-code">التاريخ</code></strong> (تنسيق تاريخ)</li>
+<li>  <strong>العمود B: <code class="inline-code">معرف الموظف</code></strong> (قائمة منسدلة من <code class="inline-code">الموظفون!A:A</code>)</li>
+<li>  <strong>العمود C: <code class="inline-code">وقت الدخول</code></strong> (تنسيق وقت)</li>
+<li>  <strong>العمود D: <code class="inline-code">وقت الخروج</code></strong> (تنسيق وقت)</li>
+<li>  <strong>العمود E: <code class="inline-code">إجمالي ساعات العمل</code></strong> (سيتم حسابه تلقائيًا)</li>
+<li>  <strong>العمود F: <code class="inline-code">حالة الدوام</code></strong> (سيتم حسابه تلقائيًا: <code class="inline-code">كامل</code>, <code class="inline-code">ناقص</code>, <code class="inline-code">إضافي</code>)</li>
+<li>  <strong>الورقة 3: <code class="inline-code">ملخص الدوام</code></strong></li>
+<li>  ستعرض ملخصًا لساعات عمل الموظفين.</li>
+</ul>
+<h4 class="subsubsection-title">2. حساب إجمالي ساعات العمل</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">سجل الدوام</code>، الخلية E2 (ثم اسحب لأسفل):</li>
+<li><code class="inline-code">=IF(AND(C2<>"", D2<>""), (D2-C2)*24, "")</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">IF</code>, <code class="inline-code">AND</code>.</li>
+<li>  <strong>الشرح:</strong> تحسب الفرق بين وقت الخروج ووقت الدخول وتضربه في 24 لتحويله إلى ساعات. تُترك الخلية فارغة إذا لم يتم إدخال وقتي الدخول والخروج.</li>
+<li>  <strong>ملاحظة:</strong> تأكد من تنسيق العمود E كـ <code class="inline-code">رقم</code> أو <code class="inline-code">مدة</code> إذا كنت تريد عرضه كـ <code class="inline-code">ساعات:دقائق</code>.</li>
+</ul>
+<h4 class="subsubsection-title">3. تحديد حالة الدوام</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">سجل الدوام</code>، الخلية F2 (ثم اسحب لأسفل):</li>
+<li><code class="inline-code">=IF(E2="", "", IF(E2=VLOOKUP(B2, الموظفون!A:D, 4, FALSE), "كامل", IF(E2<VLOOKUP(B2, الموظفون!A:D, 4, FALSE), "ناقص", "إضافي")))</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">IF</code>, <code class="inline-code">VLOOKUP</code>.</li>
+<li>  <strong>الشرح:</strong> تقارن ساعات العمل المحسوبة بساعات العمل المستهدفة للموظف (المجلوبة بواسطة <code class="inline-code">VLOOKUP</code>) لتحديد حالة الدوام.</li>
+</ul>
+<h4 class="subsubsection-title">4. إعداد التحقق من صحة البيانات</h4>
+<ul class="content-list">
+<li>  في ورقة <code class="inline-code">سجل الدوام</code>، للعمود B (<code class="inline-code">معرف الموظف</code>):</li>
+<li>  حدد النطاق B2:B.</li>
+<li>  اختر <code class="inline-code">قائمة من نطاق (List from a range)</code> وحدد النطاق <code class="inline-code">الموظفون!A:A</code>.</li>
+</ul>
+<h4 class="subsubsection-title">5. بناء ملخص الدوام</h4>
+<ul class="content-list">
+<li>  <strong>في ورقة <code class="inline-code">ملخص الدوام</code>:</strong></li>
+<li>  <strong>الخلية A1:</strong> <code class="inline-code">تاريخ البدء:</code></li>
+<li>  <strong>الخلية B1:</strong> (تنسيق تاريخ)</li>
+<li>  <strong>الخلية A2:</strong> <code class="inline-code">تاريخ الانتهاء:</code></li>
+<li>  <strong>الخلية B2:</strong> (تنسيق تاريخ)</li>
+<li>  <strong>العمود A (بدءًا من A4): <code class="inline-code">معرف الموظف</code></strong> (يمكن جلبه من <code class="inline-code">الموظفون!A:A</code> باستخدام <code class="inline-code">UNIQUE</code>)</li>
+<li>  <strong>العمود B (بدءًا من B4): <code class="inline-code">اسم الموظف</code></strong> (باستخدام <code class="inline-code">VLOOKUP</code> أو <code class="inline-code">XLOOKUP</code> لجلب الاسم من ورقة <code class="inline-code">الموظفون</code>)</li>
+<li>  <strong>العمود C (بدءًا من C4): <code class="inline-code">إجمالي ساعات العمل للفترة</code></strong></li>
+<li><code class="inline-code">=SUMIFS(سجل الدوام!E:E, سجل الدوام!B:B, A4, سجل الدوام!A:A, ">="&$B$1, سجل الدوام!A:A, "<="&$B$2)</code></li>
+<li>  <strong>الدوال المستخدمة:</strong> <code class="inline-code">SUMIFS</code>.</li>
+<li>  <strong>الشرح:</strong> تحسب إجمالي ساعات العمل لكل موظف خلال الفترة المحددة.</li>
+</ul>
+<h3 class="subsection-title">ملاحظات احترافية</h3>
+<ul class="content-list">
+<li>  <strong>التنسيق الشرطي:</strong></li>
+<li>  في ورقة <code class="inline-code">سجل الدوام</code>، قم بتمييز حالات الدوام <code class="inline-code">ناقص</code> أو <code class="inline-code">إضافي</code> بألوان مختلفة.</li>
+<li>  في ورقة <code class="inline-code">ملخص الدوام</code>، قم بتمييز الموظفين الذين لم يحققوا ساعات العمل المستهدفة.</li>
+<li>  <strong>الرسوم البيانية:</strong> أضف رسومًا بيانية (مثل رسم بياني شريطي لساعات العمل لكل موظف) إلى ورقة <code class="inline-code">ملخص الدوام</code>.</li>
+<li>  <strong>تتبع التأخير/المغادرة المبكرة:</strong> يمكن إضافة أعمدة إضافية في <code class="inline-code">سجل الدوام</code> لحساب التأخير (إذا كان وقت الدخول بعد وقت محدد) أو المغادرة المبكرة (إذا كان وقت الخروج قبل وقت محدد) باستخدام دوال الوقت و <code class="inline-code">IF</code>.</li>
+<li>  <strong>حماية الأوراق:</strong> حماية ورقة <code class="inline-code">الموظفون</code> لمنع التغييرات غير المصرح بها على بيانات الموظفين.</li>
+<li>  <strong>المرونة:</strong> يمكن توسيع هذا النظام ليشمل حساب الأجور، الإجازات، وغيرها من جوانب إدارة الموارد البشرية.))</li>
+</ul>
+<h2 class="section-title" id="section-80"><span class="section-number">6.45</span>الخلاصة</h2>
+<p>هذه المشاريع الخمسة توفر لك فرصة لتطبيق مجموعة واسعة من دوال Google Sheets وأدواتها في سياقات عملية مختلفة. من خلال بناء هذه الأنظمة، ستعزز فهمك لكيفية عمل Google Sheets كأداة قوية لإدارة البيانات وتحليلها، وستكتسب الثقة في قدرتك على إنشاء حلول مخصصة لاحتياجاتك. تذكر أن الممارسة هي مفتاح الإتقان، ولا تتردد في تعديل هذه المشاريع وتوسيعها لتناسب متطلباتك الخاصة. بالتحديد.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-6"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-6').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-6" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-5.html" class="btn btn-secondary" style="text-decoration: none;">← الدوال الحسابية الأساسية</a>
+        <a href="lesson-7.html" class="btn btn-primary" style="text-decoration: none;">دوال العداد والإحصاء →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">المشروع الأول: نظام تتبع الميزانية الشخصية</a></li><li class="toc-item"><a href="#section-1" class="toc-link">المشروع الثاني: نظام إدارة المخزون البسيط</a></li><li class="toc-item"><a href="#section-2" class="toc-link">المشروع الثالث: نظام تتبع المهام والمشاريع</a></li><li class="toc-item"><a href="#section-3" class="toc-link">المشروع الرابع: نظام إدارة علاقات العملاء (CRM) بسيط</a></li><li class="toc-item"><a href="#section-4" class="toc-link">المشروع الخامس: نظام تتبع الحضور والانصراف للموظفين</a></li><li class="toc-item"><a href="#section-5" class="toc-link">الخلاصة</a></li>
+        <li class="toc-item"><a href="#simulator-6" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-6" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IF</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=E2</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=MAX</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=VLOOKUP</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=SUMIF</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=A2</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=B3</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=SUMIFS</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-6', { rows: 6, cols: 5 });
+    app.currentLesson = 6;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

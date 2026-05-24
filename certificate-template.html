@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شهادة إتمام - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    @media print {
+      .top-nav, .sidebar-left, .sidebar-right, .no-print { display: none !important; }
+      .main-content { margin: 0 !important; padding: 0 !important; }
+      .certificate-container { box-shadow: none !important; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav no-print">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">شهادة إتمام الدورة</div>
+      </div>
+    </a>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left no-print" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content" style="margin-left: 0;">
+      <div class="no-print" style="margin-bottom: 32px;">
+        <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 16px;">🎓 شهادة إتمام الدورة</h1>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;">أدخل اسمك لإنشاء شهادتك الشخصية</p>
+        <div style="display: flex; gap: 12px; max-width: 500px;">
+          <input type="text" id="learnerName" placeholder="اسمك الكامل" style="flex: 1; padding: 12px 16px; border-radius: 10px; border: 1px solid var(--border-color); background: var(--bg-primary); color: var(--text-primary); font-family: var(--font-arabic); font-size: 1rem;">
+          <button class="btn btn-primary" onclick="generateCertificate()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            إنشاء الشهادة
+          </button>
+        </div>
+      </div>
+
+      <div id="certificate-container"></div>
+    </main>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/certificates.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    function generateCertificate() {
+      const name = document.getElementById('learnerName').value || 'المتعلم';
+      const progress = tracker.getProgress();
+      certificateGen.render('certificate-container', name, {
+        completedLessons: progress.completed,
+        totalHours: '25+',
+        percentage: progress.percentage
+      });
+    }
+
+    // Auto-generate if coming from completed course
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('auto') === 'true') {
+      const progress = tracker.getProgress();
+      if (progress.percentage >= 70) {
+        certificateGen.render('certificate-container', 'المتعلم', {
+          completedLessons: progress.completed,
+          totalHours: '25+',
+          percentage: progress.percentage
+        });
+        document.querySelector('.no-print').style.display = 'none';
+      }
+    }
+  </script>
+</body>
+</html>

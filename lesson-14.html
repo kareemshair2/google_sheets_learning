@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الأخطاء في Google Sheets - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="14">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">الأخطاء في Google Sheets</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          25 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          intermediate
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور الثالث عشر: Errors in Google Sheets (الأخطاء في Google Sheets)</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">14.1</span>مقدمة</h2>
+<p>عند العمل مع Google Sheets، خاصة مع الصيغ المعقدة والبيانات الكبيرة، من الشائع جدًا مواجهة الأخطاء. هذه الأخطاء ليست بالضرورة علامة على الفشل، بل هي مؤشرات تساعدك على تحديد المشكلات في صيغك أو بياناتك وتصحيحها. فهم أنواع الأخطاء المختلفة، أسبابها، وكيفية معالجتها هو مهارة أساسية لأي مستخدم لـ Google Sheets. في هذا المحور، سنتعرف على الأخطاء الأكثر شيوعًا في Google Sheets، وكيفية تشخيصها، وتصحيحها، وحتى منعها باستخدام دوال معالجة الأخطاء.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">14.2</span>1. أنواع الأخطاء الشائعة وأسبابها</h2>
+<h3 class="subsection-title">1.1 `#NAME?` (خطأ في اسم الدالة أو النطاق)</h3>
+<ul class="content-list">
+<li>  <strong>السبب:</strong> يحدث هذا الخطأ عندما لا يتعرف Google Sheets على اسم دالة أو نطاق معين. غالبًا ما يكون بسبب:</li>
+<li>  خطأ إملائي في اسم الدالة (مثلاً <code class="inline-code">SUMM</code> بدلاً من <code class="inline-code">SUM</code>).</li>
+<li>  استخدام اسم نطاق غير معرف (Named Range).</li>
+<li>  نسيان علامات الاقتباس حول النص في الصيغة.</li>
+<li>  <strong>كيفية التصحيح:</strong></li>
+<li>  تحقق من الإملاء الصحيح لاسم الدالة.</li>
+<li>  تأكد من أن اسم النطاق المعرف موجود وصحيح (يمكنك التحقق من <code class="inline-code">البيانات (Data) > نطاقات مسماة (Named ranges)</code>).</li>
+<li>  أحط النصوص بعلامات اقتباس مزدوجة (مثلاً <code class="inline-code">"Hello"</code>).</li>
+</ul>
+<h3 class="subsection-title">1.2 `#DIV/0!` (القسمة على صفر)</h3>
+<ul class="content-list">
+<li>  <strong>السبب:</strong> يحدث هذا الخطأ عندما تحاول القسمة على صفر أو على خلية فارغة (التي تُعامل كصفر في عمليات القسمة).</li>
+<li>  <strong>كيفية التصحيح:</strong></li>
+<li>  تأكد من أن القاسم ليس صفرًا أو خلية فارغة.</li>
+<li>  استخدم دالة <code class="inline-code">IF</code> أو <code class="inline-code">IFERROR</code> لمنع هذا الخطأ (انظر قسم معالجة الأخطاء).</li>
+</ul>
+<h3 class="subsection-title">1.3 `#VALUE!` (قيمة غير صحيحة)</h3>
+<ul class="content-list">
+<li>  <strong>السبب:</strong> يحدث هذا الخطأ عندما تكون الوسيطة (Argument) المستخدمة في الدالة من النوع الخاطئ. على سبيل المثال:</li>
+<li>  محاولة إجراء عملية حسابية على نص (مثلاً <code class="inline-code">10 + "نص"</code>).</li>
+<li>  توفير نطاق لدالة تتوقع قيمة واحدة.</li>
+<li>  استخدام دالة تاريخ/وقت مع نص لا يمكن تحويله إلى تاريخ/وقت.</li>
+<li>  <strong>كيفية التصحيح:</strong></li>
+<li>  تأكد من أن أنواع البيانات في الصيغة متوافقة مع الدالة.</li>
+<li>  استخدم دالة <code class="inline-code">VALUE()</code> لتحويل النصوص الرقمية إلى أرقام إذا لزم الأمر.</li>
+<li>  تحقق من أن الوسيطات المقدمة للدالة صحيحة.</li>
+</ul>
+<h3 class="subsection-title">1.4 `#REF!` (مرجع غير صالح)</h3>
+<ul class="content-list">
+<li>  <strong>السبب:</strong> يحدث هذا الخطأ عندما تشير الصيغة إلى خلية أو نطاق غير صالح. غالبًا ما يكون بسبب:</li>
+<li>  حذف صفوف أو أعمدة كانت الصيغة تشير إليها.</li>
+<li>  قص ولصق خلايا بطريقة تؤدي إلى كسر المراجع.</li>
+<li>  استخدام <code class="inline-code">IMPORTRANGE</code> بشكل غير صحيح أو عدم منح الإذن.</li>
+<li>  <strong>كيفية التصحيح:</strong></li>
+<li>  تراجع عن الإجراء الذي أدى إلى حذف الصفوف/الأعمدة.</li>
+<li>  تأكد من أن المراجع في الصيغة صحيحة وتشير إلى خلايا موجودة.</li>
+<li>  أعد إدخال الصيغة أو المراجع يدويًا.</li>
+<li>  تأكد من منح الإذن لدالة <code class="inline-code">IMPORTRANGE</code>.</li>
+</ul>
+<h3 class="subsection-title">1.5 `#N/A` (القيمة غير متوفرة)</h3>
+<ul class="content-list">
+<li>  <strong>السبب:</strong> يحدث هذا الخطأ عندما لا تتمكن دالة بحث (مثل <code class="inline-code">VLOOKUP</code>, <code class="inline-code">MATCH</code>, <code class="inline-code">XLOOKUP</code>) من العثور على القيمة المطلوبة.</li>
+<li>  <strong>كيفية التصحيح:</strong></li>
+<li>  تحقق من أن <code class="inline-code">search_key</code> (قيمة البحث) موجودة في <code class="inline-code">lookup_range</code> (نطاق البحث).</li>
+<li>  تأكد من أن <code class="inline-code">search_key</code> مكتوبة بشكل صحيح (لا توجد أخطاء إملائية أو مسافات زائدة).</li>
+<li>  تأكد من أن <code class="inline-code">lookup_range</code> صحيح ويغطي جميع البيانات المحتملة.</li>
+<li>  استخدم دالة <code class="inline-code">IFNA</code> أو <code class="inline-code">IFERROR</code> لمعالجة هذا الخطأ.</li>
+</ul>
+<h3 class="subsection-title">1.6 `#NUM!` (مشكلة في الرقم)</h3>
+<ul class="content-list">
+<li>  <strong>السبب:</strong> يحدث هذا الخطأ عندما تواجه الصيغة مشكلة في حساب رقم. غالبًا ما يكون بسبب:</li>
+<li>  إدخال رقم خارج النطاق المسموح به لدالة معينة (مثلاً رقم سالب لدالة تتوقع رقمًا موجبًا).</li>
+<li>  تكرار مفرط في العمليات الحسابية (مثل دالة تكرارية لا تصل إلى نقطة توقف).</li>
+<li>  <strong>كيفية التصحيح:</strong></li>
+<li>  تحقق من الوسيطات الرقمية المقدمة للدالة.</li>
+<li>  تأكد من أن الأرقام ضمن النطاق الصالح للدالة.</li>
+</ul>
+<h3 class="subsection-title">1.7 `#ERROR!` (خطأ عام)</h3>
+<ul class="content-list">
+<li>  <strong>السبب:</strong> هذا خطأ عام يشير إلى أن هناك مشكلة في الصيغة لا تندرج تحت أي من الفئات الأخرى. غالبًا ما يكون بسبب:</li>
+<li>  صيغة غير مكتملة أو غير صحيحة نحويًا.</li>
+<li>  أقواس غير متطابقة.</li>
+<li>  استخدام عامل تشغيل غير صحيح.</li>
+<li>  <strong>كيفية التصحيح:</strong></li>
+<li>  راجع الصيغة بعناية بحثًا عن أخطاء نحوية أو أقواس غير متطابقة.</li>
+<li>  استخدم مساعد الدالة (Function Helper) للتحقق من بناء الجملة الصحيح.</li>
+</ul>
+<h2 class="section-title" id="section-18"><span class="section-number">14.10</span>2. معالجة الأخطاء (Error Handling)</h2>
+<p>بدلاً من ترك الأخطاء تظهر في جداول البيانات، يمكنك استخدام دوال معينة لمعالجتها وعرض رسائل أكثر وضوحًا أو قيم بديلة.</p>
+<h3 class="subsection-title">2.1 دالة IFERROR (إذا كان هناك خطأ)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع قيمة معينة إذا كانت الصيغة تُرجع خطأ، وإلا تُرجع نتيجة الصيغة.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">IFERROR(value, [value_if_error])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=IFERROR(A1/B1, "لا يمكن القسمة على صفر")</code></li>
+<li>  إذا كانت <code class="inline-code">A1/B1</code> تُرجع <code class="inline-code">#DIV/0!</code>، فستعرض "لا يمكن القسمة على صفر".</li>
+</ul>
+<h3 class="subsection-title">2.2 دالة IFNA (إذا كانت القيمة غير متوفرة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع قيمة معينة إذا كانت الصيغة تُرجع خطأ <code class="inline-code">#N/A</code>، وإلا تُرجع نتيجة الصيغة. هذه الدالة مخصصة فقط لخطأ <code class="inline-code">#N/A</code>.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">IFNA(value, [value_if_na])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=IFNA(VLOOKUP(C1, D:E, 2, FALSE), "المنتج غير موجود")</code></li>
+<li>  إذا كانت <code class="inline-code">VLOOKUP</code> تُرجع <code class="inline-code">#N/A</code>، فستعرض "المنتج غير موجود".</li>
+</ul>
+<h3 class="subsection-title">2.3 دالة ISERROR, ISNA, ISBLANK (التحقق من الأخطاء)</h3>
+<p>تُرجع هذه الدوال <code class="inline-code">TRUE</code> أو <code class="inline-code">FALSE</code> بناءً على ما إذا كانت الخلية تحتوي على خطأ أو فارغة. يمكن استخدامها مع دالة <code class="inline-code">IF</code>.</p>
+<ul class="content-list">
+<li>  <strong><code class="inline-code">ISERROR(value)</code>:</strong> تُرجع <code class="inline-code">TRUE</code> إذا كانت <code class="inline-code">value</code> أي نوع من الأخطاء.</li>
+<li>  <strong><code class="inline-code">ISNA(value)</code>:</strong> تُرجع <code class="inline-code">TRUE</code> إذا كانت <code class="inline-code">value</code> هي خطأ <code class="inline-code">#N/A</code>.</li>
+<li>  <strong><code class="inline-code">ISBLANK(value)</code>:</strong> تُرجع <code class="inline-code">TRUE</code> إذا كانت <code class="inline-code">value</code> فارغة.</li>
+</ul>
+<ul class="content-list">
+<li>  <strong>مثال:</strong> <code class="inline-code">=IF(ISERROR(A1/B1), "خطأ", A1/B1)</code></li>
+</ul>
+<h2 class="section-title" id="section-28"><span class="section-number">14.14</span>3. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: منع خطأ القسمة على صفر</strong></p>
+<p>لنفترض أنك تحسب نسبة مئوية في الخلية C1 باستخدام الصيغة <code class="inline-code">=B1/A1</code>. إذا كانت A1 فارغة أو صفر، فستحصل على <code class="inline-code">#DIV/0!</code>.</p>
+<ul class="content-list">
+<li>  <strong>لمنع الخطأ وعرض "---" بدلاً من ذلك:</strong></li>
+<li><code class="inline-code">=IFERROR(B1/A1, "---")</code></li>
+<li>  <strong>بديل باستخدام IF:</strong></li>
+<li><code class="inline-code">=IF(A1=0, "---", B1/A1)</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 2: التعامل مع القيم غير الموجودة في VLOOKUP</strong></p>
+<p>لنفترض أنك تستخدم <code class="inline-code">=VLOOKUP(A2, Products!B:C, 2, FALSE)</code> لجلب سعر منتج. إذا لم يتم العثور على المنتج، فستحصل على <code class="inline-code">#N/A</code>.</p>
+<ul class="content-list">
+<li>  <strong>لعرض "غير متوفر" بدلاً من <code class="inline-code">#N/A</code>:</strong></li>
+<li><code class="inline-code">=IFNA(VLOOKUP(A2, Products!B:C, 2, FALSE), "غير متوفر")</code></li>
+<li>  <strong>بديل باستخدام IFERROR (يعالج جميع الأخطاء، وليس فقط #N/A):</strong></li>
+<li><code class="inline-code">=IFERROR(VLOOKUP(A2, Products!B:C, 2, FALSE), "غير متوفر")</code></li>
+</ul>
+<p class="highlight-text"><strong>مثال 3: التحقق من صحة الإدخال قبل الحساب</strong></p>
+<p>لنفترض أنك تريد جمع قيمتين في A1 و B1، ولكنك تريد التأكد من أنهما أرقام قبل الجمع.</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=IF(AND(ISNUMBER(A1), ISNUMBER(B1)), A1+B1, "أدخل أرقامًا صحيحة")</code></li>
+</ul>
+<p><strong>سؤال 1:</strong> ما هو الخطأ الذي يشير إلى أن اسم الدالة أو النطاق غير معروف؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">#NAME?</code>.</p>
+<p><strong>سؤال 2:</strong> كيف يمكنك منع ظهور خطأ <code class="inline-code">#DIV/0!</code> عند القسمة على خلية فارغة؟</p>
+<p><strong>الإجابة:</strong> باستخدام دالة <code class="inline-code">IFERROR</code> أو دالة <code class="inline-code">IF</code> للتحقق مما إذا كان القاسم صفرًا أو فارغًا قبل إجراء القسمة.</p>
+<p><strong>سؤال 3:</strong> ما هي الدالة التي تستخدمها خصيصًا لمعالجة خطأ <code class="inline-code">#N/A</code>؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">IFNA()</code>.</p>
+<p><strong>سؤال 4:</strong> إذا قمت بحذف عمود كانت صيغة معينة تشير إليه، فما هو الخطأ الذي من المحتمل أن يظهر؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">#REF!</code>.</p>
+<h2 class="section-title" id="section-46"><span class="section-number">14.15</span>4. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>فهم رسائل الخطأ:</strong> لا تتجاهل رسائل الخطأ. اقرأها وحاول فهم ما تشير إليه. إنها دليلك لتصحيح المشكلات.</li>
+<li>  <strong>تتبع الأخطاء:</strong> عند مواجهة خطأ، ابدأ بتتبع الصيغة خطوة بخطوة. يمكنك استخدام ميزة "تقييم الصيغة" (إذا كانت متاحة في إصدارك من Google Sheets أو في Excel) أو تقسيم الصيغة إلى أجزاء أصغر في خلايا منفصلة لتحديد الجزء الذي يسبب الخطأ.</li>
+<li>  <strong>التحقق من أنواع البيانات:</strong> تأكد دائمًا من أن أنواع البيانات التي تستخدمها في الصيغ متوافقة. النص والأرقام والتواريخ لها قواعد مختلفة.</li>
+<li>  <strong>استخدام IFERROR/IFNA بحكمة:</strong> على الرغم من أنها مفيدة، إلا أن الإفراط في استخدام <code class="inline-code">IFERROR</code> يمكن أن يخفي أخطاء حقيقية قد تحتاج إلى معالجة. استخدمها عندما تتوقع خطأ معين وتريد التعامل معه بأناقة، وليس لإخفاء جميع الأخطاء بشكل عشوائي.</li>
+<li>  <strong>تنظيف البيانات:</strong> غالبًا ما تكون الأخطاء ناتجة عن بيانات غير نظيفة (مسافات زائدة، أحرف غير قابلة للطباعة، تنسيقات غير متناسقة). استخدم دوال مثل <code class="inline-code">TRIM</code> و <code class="inline-code">CLEAN</code> لتنظيف بياناتك قبل استخدامها في الصيغ.</li>
+<li>  <strong>التحقق من المراجع:</strong> تأكد من أن جميع المراجع في صيغك صحيحة، خاصة عند نسخ الصيغ أو نقل البيانات.</li>
+<li>  <strong>التعاون:</strong> عند العمل في جداول بيانات مشتركة، قد يقوم زملاء العمل بإجراء تغييرات تؤثر على صيغك. تواصل معهم وتأكد من أن الجميع يفهم تأثير التغييرات.</li>
+</ul>
+<h2 class="section-title" id="section-48"><span class="section-number">14.16</span>5. ملخص المحور الثالث عشر</h2>
+<p>في هذا المحور، استكشفنا عالم الأخطاء الشائعة في Google Sheets. تعلمنا كيفية التعرف على أخطاء مثل <code class="inline-code">#NAME?</code>, <code class="inline-code">#DIV/0!</code>, <code class="inline-code">#VALUE!</code>, <code class="inline-code">#REF!</code>, <code class="inline-code">#N/A</code>, <code class="inline-code">#NUM!</code>, و <code class="inline-code">#ERROR!</code>، وفهمنا الأسباب الكامنة وراء كل منها. الأهم من ذلك، تعلمنا كيفية تشخيص هذه الأخطاء وتصحيحها. كما تعمقنا في دوال معالجة الأخطاء مثل <code class="inline-code">IFERROR</code> و <code class="inline-code">IFNA</code>، والتي تمكننا من التعامل مع الأخطاء بأناقة وعرض رسائل مخصصة بدلاً من رسائل الخطأ الافتراضية. من خلال الأمثلة والأسئلة والملاحظات الاحترافية، اكتسبنا المهارات اللازمة للتعامل مع الأخطاء بثقة، مما يجعل جداول بياناتنا أكثر قوة وموثوقية وسهولة في الاستخدام. إتقان معالجة الأخطاء هو علامة على مستخدم Google Sheets محترف.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-14"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-14').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-14" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-13.html" class="btn btn-secondary" style="text-decoration: none;">← الصيغ المتقدمة</a>
+        <div></div>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. أنواع الأخطاء الشائعة وأسبابها</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. معالجة الأخطاء (Error Handling)</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. ملخص المحور الثالث عشر</a></li>
+        <li class="toc-item"><a href="#simulator-14" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-14" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IF</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=VLOOKUP</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IFNA</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IFERROR</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=B1</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-14', { rows: 6, cols: 5 });
+    app.currentLesson = 14;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

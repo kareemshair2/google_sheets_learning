@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>واجهة برنامج Google Sheets - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="1">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">واجهة برنامج Google Sheets</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          25 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          beginner
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          5 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور الأول: واجهة برنامج Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">1.1</span>مقدمة</h2>
+<p>تُعد جداول بيانات Google Sheets أداة قوية ومرنة لمعالجة البيانات، تحليلها، وتصورها. سواء كنت مستخدمًا جديدًا أو خبيرًا، فإن فهم واجهة البرنامج هو الخطوة الأولى لإتقان هذه الأداة. ستأخذك هذه الوحدة في جولة تفصيلية عبر المكونات الرئيسية لواجهة Google Sheets، مع التركيز على كيفية التفاعل معها لزيادة إنتاجيتك.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">1.2</span>1. نظرة عامة على الواجهة الرئيسية</h2>
+<p>عند فتح أي جدول بيانات جديد أو موجود في Google Sheets، ستلاحظ مجموعة من العناصر المنظمة بعناية. هذه العناصر مصممة لتوفير وصول سريع وفعال إلى جميع الوظائف المتاحة.</p>
+<h3 class="subsection-title">1.1 شريط العنوان (Title Bar)</h3>
+<p>يقع في الجزء العلوي من الشاشة، ويعرض اسم جدول البيانات الحالي. يمكنك النقر عليه لتغيير الاسم. بجانبه، توجد أيقونات الحفظ التلقائي (الذي يتم بشكل مستمر في Google Sheets) وحالة المستند (مثل</p>
+<p>حالة المستند (مثل</p>
+<p>إذا كان المستند متاحًا للعمل دون اتصال بالإنترنت).</p>
+<h3 class="subsection-title">1.2 شريط القوائم (Menu Bar)</h3>
+<p>يحتوي هذا الشريط على قوائم منسدلة تنظم جميع الأوامر والوظائف المتاحة في Google Sheets. وهو مكون أساسي للتفاعل مع البرنامج.</p>
+<div class="table-container"><table class="data-table">
+<thead><tr>
+<th>القائمة</th>
+<th>الوصف الوظيفي الرئيسي</th>
+</tr></thead>
+<tbody>
+<tr>
+<td></td>
+<td><strong>ملف (File)</strong></td>
+<td>يحتوي على أوامر لإنشاء جداول بيانات جديدة، فتح الموجودة، استيراد وتصدير البيانات، المشاركة، الطباعة، وإعدادات المستند.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>تعديل (Edit)</strong></td>
+<td>يوفر أوامر أساسية مثل التراجع، الإعادة، القص، النسخ، اللصق، والبحث والاستبدال.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>عرض (View)</strong></td>
+<td>يسمح لك بالتحكم في كيفية عرض جدول البيانات، مثل تجميد الأجزاء، إظهار أو إخفاء خطوط الشبكة وشريط الصيغة، والتكبير/التصغير.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>إدراج (Insert)</strong></td>
+<td>لإضافة عناصر جديدة إلى جدول البيانات، مثل الخلايا، الصفوف، الأعمدة، المخططات، الصور، الرسومات، النماذج، الدوال، والروابط.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>تنسيق (Format)</strong></td>
+<td>يحتوي على جميع أدوات تنسيق الخلايا، بما في ذلك الأرقام، النصوص (غامق، مائل)، المحاذاة، دمج الخلايا، والتنسيق الشرطي.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>بيانات (Data)</strong></td>
+<td>يوفر أدوات قوية للعمل مع البيانات، مثل الفرز، التصفية، إنشاء جداول محورية، التحقق من صحة البيانات، وتقسيم النص إلى أعمدة.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>أدوات (Tools)</strong></td>
+<td>يحتوي على ميزات متقدمة مثل إنشاء النماذج، مدقق الإملاء، حماية الأوراق والنطاقات، وأدوات البرمجة النصية (Apps Script).</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>الإضافات (Extensions)</strong></td>
+<td>لإدارة الإضافات (Add-ons) التي توسع وظائف Google Sheets.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>مساعدة (Help)</strong></td>
+<td>للوصول إلى موارد المساعدة، التدريب، تحديثات المنتج، والإبلاغ عن المشاكل.</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h3 class="subsection-title">1.3 شريط الأدوات (Toolbar)</h3>
+<p>يقع أسفل شريط القوائم مباشرةً، ويوفر وصولاً سريعًا للأوامر الأكثر استخدامًا. يمكنك تخصيص هذا الشريط لإضافة أو إزالة الأدوات التي تحتاجها. تشمل الأدوات الشائعة:</p>
+<ul class="content-list">
+<li>  <strong>التراجع (Undo) والإعادة (Redo)</strong></li>
+<li>  <strong>الطباعة (Print)</strong></li>
+<li>  <strong>نسخ التنسيق (Paint format)</strong></li>
+<li>  <strong>التكبير/التصغير (Zoom)</strong></li>
+<li>  <strong>تنسيق الأرقام (Format as currency, percent, etc.)</strong></li>
+<li>  <strong>الخط وحجمه ونمطه (Font, size, bold, italic, etc.)</strong></li>
+<li>  <strong>لون التعبئة ولون النص (Fill color, text color)</strong></li>
+<li>  <strong>الحدود (Borders)</strong></li>
+<li>  <strong>المحاذاة (Alignment)</strong></li>
+<li>  <strong>دمج الخلايا (Merge cells)</strong></li>
+</ul>
+<h3 class="subsection-title">1.4 شريط الصيغة (Formula Bar)</h3>
+<p>هذا هو المكان الذي يمكنك فيه إدخال أو تعديل البيانات أو الصيغ في الخلية النشطة. يُرمز له بـ <strong>fx</strong>. عند كتابة صيغة، تبدأ دائمًا بعلامة يساوي (=). يوفر شريط الصيغة مساحة أكبر وأكثر وضوحًا للعمل على الصيغ المعقدة مقارنة بالخلية نفسها.</p>
+<h3 class="subsection-title">1.5 شبكة الخلايا (Cell Grid)</h3>
+<p>هي قلب جدول البيانات، وتتكون من أعمدة مرقمة بالحروف (A, B, C, ...) وصفوف مرقمة بالأرقام (1, 2, 3, ...). تقاطع كل عمود وصف يكوّن <strong>خلية (Cell)</strong> لها عنوان فريد (مثل A1, B2, C3). الخلية التي تحددها وتكون جاهزة لإدخال البيانات تسمى <strong>الخلية النشطة (Active Cell)</strong> وتكون محاطة بحد أزرق.</p>
+<h3 class="subsection-title">1.6 شريط الأوراق (Sheet Tabs)</h3>
+<p>يقع في الجزء السفلي من النافذة، ويعرض جميع الأوراق (Sheets) داخل جدول البيانات. يمكنك:</p>
+<ul class="content-list">
+<li>  <strong>إضافة ورقة جديدة</strong> بالنقر على علامة الجمع (+).</li>
+<li>  <strong>إعادة تسمية ورقة</strong> بالنقر المزدوج على اسمها.</li>
+<li>  <strong>تغيير لون علامة التبويب</strong>، <strong>حذف الورقة</strong>، أو <strong>إنشاء نسخة مكررة</strong> بالنقر بزر الماوس الأيمن على اسم الورقة.</li>
+<li>  <strong>التنقل بين الأوراق</strong> بالنقر على أسمائها.</li>
+</ul>
+<h2 class="section-title" id="section-22"><span class="section-number">1.9</span>2. التنقل والتحديد</h2>
+<p>إتقان التنقل والتحديد يوفر الكثير من الوقت والجهد.</p>
+<ul class="content-list">
+<li>  <strong>التنقل بالماوس:</strong> ببساطة انقر على أي خلية لجعلها نشطة.</li>
+<li>  <strong>التنقل بلوحة المفاتيح:</strong></li>
+<li>  <strong>مفاتيح الأسهم:</strong> للتنقل خلية واحدة في أي اتجاه.</li>
+<li>  <strong>Ctrl + مفاتيح الأسهم:</strong> للقفز إلى آخر خلية تحتوي على بيانات في ذلك الاتجاه.</li>
+<li>  <strong>Home:</strong> للانتقال إلى بداية الصف الحالي (العمود A).</li>
+<li>  <strong>Ctrl + Home:</strong> للقفز إلى الخلية A1.</li>
+<li>  <strong>Ctrl + End:</strong> للقفز إلى آخر خلية مستخدمة في جدول البيانات.</li>
+<li>  <strong>التحديد:</strong></li>
+<li>  <strong>لتحديد نطاق:</strong> انقر واسحب بالماوس، أو انقر على خلية البداية ثم اضغط باستمرار على <strong>Shift</strong> وانقر على خلية النهاية.</li>
+<li>  <strong>لتحديد صف كامل:</strong> انقر على رقم الصف.</li>
+<li>  <strong>لتحديد عمود كامل:</strong> انقر على حرف العمود.</li>
+<li>  <strong>لتحديد نطاقات أو خلايا متفرقة:</strong> اضغط باستمرار على <strong>Ctrl</strong> وانقر على الخلايا أو النطاقات التي تريدها.</li>
+</ul>
+<h2 class="section-title" id="section-25"><span class="section-number">1.10</span>3. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: إعادة تسمية جدول بيانات</strong></p>
+<ol class="content-list">
+<li> افتح جدول بيانات جديد.</li>
+<li> انقر على</li>
+<li> انقر على "جدول بيانات بلا عنوان" في شريط العنوان.</li>
+<li> اكتب "تقرير المبيعات الربع سنوي" واضغط Enter.</li>
+</ol>
+<p><strong>سؤال 1:</strong> ما هو الغرض الرئيسي من شريط الصيغة (Formula Bar)؟</p>
+<p><strong>الإجابة:</strong> الغرض الرئيسي من شريط الصيغة هو إدخال وتعديل البيانات أو الصيغ في الخلية النشطة، ويوفر مساحة أكبر وأكثر وضوحًا للعمل على الصيغ المعقدة.</p>
+<p><strong>سؤال 2:</strong> كيف يمكنك إضافة ورقة عمل جديدة إلى جدول البيانات؟</p>
+<p><strong>الإجابة:</strong> يمكن إضافة ورقة عمل جديدة بالنقر على علامة الجمع (+) الموجودة في شريط الأوراق (Sheet Tabs) في الجزء السفلي من النافذة.</p>
+<p><strong>سؤال 3:</strong> ما هي اختصارات لوحة المفاتيح التي تسمح لك بالانتقال إلى الخلية A1؟</p>
+<p><strong>الإجابة:</strong> اختصار لوحة المفاتيح للانتقال إلى الخلية A1 هو <code class="inline-code">Ctrl + Home</code>.</p>
+<h2 class="section-title" id="section-34"><span class="section-number">1.11</span>4. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>الحفظ التلقائي:</strong> تذكر دائمًا أن Google Sheets يحفظ عملك تلقائيًا وبشكل مستمر. لا داعي للقلق بشأن فقدان البيانات. يمكنك مراجعة سجل التعديلات (File > Version history) للعودة إلى إصدارات سابقة.</li>
+<li>  <strong>التعاون:</strong> إحدى أقوى ميزات Google Sheets هي القدرة على التعاون في الوقت الفعلي. استخدم زر "مشاركة" (Share) في الزاوية العلوية اليمنى لدعوة الآخرين للعمل معك على نفس المستند.</li>
+<li>  <strong>اختصارات لوحة المفاتيح:</strong> استثمر الوقت في تعلم اختصارات لوحة المفاتيح الشائعة. ستزيد من سرعتك وكفاءتك بشكل كبير. يمكنك العثور على قائمة كاملة بالاختصارات بالضغط على <code class="inline-code">Ctrl + /</code> (أو <code class="inline-code">Cmd + /</code> على Mac).</li>
+<li>  <strong>تخصيص شريط الأدوات:</strong> إذا كنت تستخدم أدوات معينة بشكل متكرر، فاستكشف خيارات تخصيص شريط الأدوات لتضعها في متناول يدك.</li>
+<li>  <strong>استخدام التعليقات:</strong> للتعاون الفعال، استخدم ميزة التعليقات (Insert > Comment) لتقديم ملاحظات أو طرح أسئلة حول خلايا أو نطاقات محددة.</li>
+</ul>
+<h2 class="section-title" id="section-36"><span class="section-number">1.12</span>5. ملخص المحور الأول</h2>
+<p>في هذا المحور، استكشفنا المكونات الأساسية لواجهة Google Sheets، بدءًا من شريط العنوان والقوائم والأدوات، وصولاً إلى شريط الصيغة وشبكة الخلايا وشريط الأوراق. تعلمنا كيفية التنقل بفعالية داخل جدول البيانات وتحديد الخلايا والنطاقات. فهم هذه الأساسيات سيضعك على الطريق الصحيح لاستخدام Google Sheets بكفاءة وفعالية في مهامك اليومية. الواجهة مصممة لتكون بديهية وسهلة الاستخدام، ولكن إتقان كل جزء منها يفتح الباب أمام إمكانيات أكبر في تحليل البيانات وإدارتها.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-1"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-1').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-1" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <div></div>
+        <a href="lesson-2.html" class="btn btn-primary" style="text-decoration: none;">التنسيق في Google Sheets →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. نظرة عامة على الواجهة الرئيسية</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. التنقل والتحديد</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. ملخص المحور الأول</a></li>
+        <li class="toc-item"><a href="#simulator-1" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-1" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <div style="font-size: 0.8rem; color: var(--text-secondary);">لا توجد دوال في هذا الدرس</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-1', { rows: 6, cols: 5 });
+    app.currentLesson = 1;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

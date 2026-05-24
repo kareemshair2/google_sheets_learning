@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصيغ المتقدمة - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="13">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">الصيغ المتقدمة</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          50 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          advanced
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          5 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور الثاني عشر: ADV Formulas (الصيغ المتقدمة) في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">13.1</span>مقدمة</h2>
+<p>بعد إتقان الدوال الأساسية والمتوسطة، حان الوقت للانتقال إلى عالم الصيغ المتقدمة في Google Sheets. هذه الصيغ تفتح آفاقًا جديدة لتحليل البيانات، أتمتة المهام، وإنشاء حلول قوية تتجاوز مجرد العمليات الحسابية البسيطة. ستتعلم في هذا المحور كيفية استخدام دوال المصفوفات، دوال الاستعلام، والدوال المدمجة لإنشاء صيغ ديناميكية وفعالة يمكنها التعامل مع مجموعات بيانات معقدة. إتقان هذه الصيغ سيحولك من مستخدم عادي إلى خبير في Google Sheets.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">13.2</span>1. دوال المصفوفات (Array Formulas)</h2>
+<p>تسمح لك دوال المصفوفات بإجراء عمليات حسابية على نطاقات كاملة من البيانات بدلاً من خلية واحدة في كل مرة، مما يؤدي إلى صيغ أكثر إيجازًا وقوة.</p>
+<h3 class="subsection-title">1.1 مفهوم دوال المصفوفات</h3>
+<p>عادةً، عندما تكتب صيغة في خلية وتسحبها لأسفل، فإنها تتكيف مع كل صف. دوال المصفوفات تسمح لك بكتابة صيغة واحدة في خلية واحدة، وتقوم هذه الصيغة بمعالجة نطاق كامل من البيانات وإرجاع النتائج في خلايا متعددة تلقائيًا.</p>
+<h3 class="subsection-title">1.2 استخدام ARRAYFORMULA</h3>
+<p>لتحويل أي صيغة عادية إلى صيغة مصفوفة، يمكنك إحاطتها بدالة <code class="inline-code">ARRAYFORMULA</code> أو الضغط على <code class="inline-code">Ctrl + Shift + Enter</code> (أو <code class="inline-code">Cmd + Shift + Enter</code> على Mac) بعد كتابة الصيغة.</p>
+<h3 class="subsection-title">1.3 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">ARRAYFORMULA(array_formula)</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">array_formula</code>: صيغة يمكن أن تُرجع نتائج متعددة أو تعمل على نطاق من الخلايا.</li>
+</ul>
+<h3 class="subsection-title">1.4 أمثلة</h3>
+<ul class="content-list">
+<li>  <strong>ضرب عمودين كاملين:</strong></li>
+<li>بدلاً من كتابة <code class="inline-code">=A2*B2</code> في C2 ثم سحبها لأسفل، يمكنك كتابة:</li>
+<li><code class="inline-code">=ARRAYFORMULA(A2:A10 * B2:B10)</code></li>
+<li>هذه الصيغة ستضرب كل خلية في العمود A بالخلية المقابلة في العمود B، وتضع النتائج في العمود C بدءًا من C2.</li>
+<li>  <strong>حساب المجموع الشرطي بدون SUMIF:</strong></li>
+<li><code class="inline-code">=ARRAYFORMULA(SUM(IF(C2:C10="المنتج أ", D2:D10, 0)))</code></li>
+<li>هذه الصيغة تجمع قيم العمود D فقط إذا كانت القيمة المقابلة في العمود C هي "المنتج أ".</li>
+<li>  <strong>دمج النصوص من عمودين:</strong></li>
+<li><code class="inline-code">=ARRAYFORMULA(A2:A10 & " " & B2:B10)</code></li>
+<li>تدمج الاسم الأول والأخير من العمودين A و B في عمود جديد.</li>
+</ul>
+<p class="highlight-text"><strong>ملاحظات حول ARRAYFORMULA:</strong></p>
+<ul class="content-list">
+<li>  تتطلب الخلايا المستهدفة أن تكون فارغة. إذا كانت هناك بيانات موجودة، فستُرجع خطأ <code class="inline-code">#REF!</code>.</li>
+<li>  يمكن استخدامها مع معظم الدوال التي تقبل نطاقات كمدخلات.</li>
+</ul>
+<h2 class="section-title" id="section-16"><span class="section-number">13.7</span>2. دالة QUERY (الاستعلام)</h2>
+<p>تُعد دالة <code class="inline-code">QUERY</code> واحدة من أقوى الدوال في Google Sheets، حيث تسمح لك بمعالجة البيانات باستخدام لغة استعلام تشبه SQL. يمكنك تصفية، ترتيب، تجميع، وتلخيص البيانات بمرونة لا مثيل لها.</p>
+<h3 class="subsection-title">2.1 بناء الجملة (Syntax)</h3>
+<p><code class="inline-code">QUERY(data, query, [headers])</code></p>
+<ul class="content-list">
+<li>  <code class="inline-code">data</code>: النطاق الذي يحتوي على البيانات التي تريد الاستعلام عنها.</li>
+<li>  <code class="inline-code">query</code>: سلسلة نصية تحتوي على الاستعلام بلغة Google Visualization API Query Language.</li>
+<li>  <code class="inline-code">headers</code>: (اختياري) عدد صفوف الرأس في <code class="inline-code">data</code>. إذا تم حذفه، سيحاول Google Sheets تخمينه.</li>
+</ul>
+<h3 class="subsection-title">2.2 أمثلة على عبارات الاستعلام (Query Clauses)</h3>
+<ul class="content-list">
+<li>  <strong>SELECT:</strong> لتحديد الأعمدة التي تريد عرضها.</li>
+<li>  <code class="inline-code">"SELECT A, B, C"</code></li>
+<li>  <strong>WHERE:</strong> لتصفية الصفوف بناءً على شروط معينة.</li>
+<li>  <code class="inline-code">"SELECT A, B WHERE C > 100"</code></li>
+<li>  <strong>GROUP BY:</strong> لتجميع الصفوف بناءً على عمود واحد أو أكثر.</li>
+<li>  <code class="inline-code">"SELECT C, SUM(D) GROUP BY C"</code></li>
+<li>  <strong>PIVOT:</strong> لإنشاء جدول محوري (Pivot table).</li>
+<li>  <code class="inline-code">"SELECT C, SUM(D) PIVOT B"</code></li>
+<li>  <strong>ORDER BY:</strong> لترتيب النتائج.</li>
+<li>  <code class="inline-code">"SELECT A, B ORDER BY B DESC"</code></li>
+<li>  <strong>LIMIT:</strong> لتحديد عدد الصفوف المراد إرجاعها.</li>
+<li>  <code class="inline-code">"SELECT A, B LIMIT 10"</code></li>
+<li>  <strong>OFFSET:</strong> لتخطي عدد معين من الصفوف.</li>
+<li>  <code class="inline-code">"SELECT A, B OFFSET 5"</code></li>
+<li>  <strong>LABEL:</strong> لتغيير تسميات الأعمدة في النتائج.</li>
+<li>  <code class="inline-code">"SELECT A, SUM(B) LABEL SUM(B) 'Total Sales'"</code></li>
+<li>  <strong>FORMAT:</strong> لتنسيق الأعمدة في النتائج.</li>
+<li>  <code class="inline-code">"SELECT A, B FORMAT B '###,##0.00'"</code></li>
+</ul>
+<h3 class="subsection-title">2.3 أمثلة عملية على QUERY</h3>
+<ul class="content-list">
+<li>  <strong>تصفية وعرض المنتجات التي تزيد مبيعاتها عن 500، مرتبة تنازليًا:</strong></li>
+<li><code class="inline-code">=QUERY(A1:D100, "SELECT A, B, C WHERE B > 500 ORDER BY B DESC", 1)</code></li>
+<li>  <code class="inline-code">A1:D100</code>: نطاق البيانات.</li>
+<li>  <code class="inline-code">"SELECT A, B, C WHERE B > 500 ORDER BY B DESC"</code>: الاستعلام.</li>
+<li>  <code class="inline-code">1</code>: يشير إلى أن الصف الأول هو صف الرأس.</li>
+<li>  <strong>حساب إجمالي المبيعات لكل منطقة:</strong></li>
+<li><code class="inline-code">=QUERY(A1:C100, "SELECT B, SUM(C) GROUP BY B LABEL SUM(C) 'Total Sales'", 1)</code></li>
+<li>  يفترض أن العمود B هو المنطقة والعمود C هو المبيعات.</li>
+</ul>
+<p class="highlight-text"><strong>ملاحظات حول QUERY:</strong></p>
+<ul class="content-list">
+<li>  تتطلب فهمًا أساسيًا للغة SQL.</li>
+<li>  تستخدم أحرف الأعمدة (A, B, C) في الاستعلام، وليس أرقام الأعمدة.</li>
+<li>  حساسة لحالة الأحرف في أسماء الأعمدة (إذا كانت رؤوسًا).</li>
+</ul>
+<h2 class="section-title" id="section-27"><span class="section-number">13.11</span>3. دوال التجميع المتقدمة (Advanced Aggregation Functions)</h2>
+<h3 class="subsection-title">3.1 دالة SUMPRODUCT (مجموع حاصل الضرب)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحسب مجموع حاصل ضرب العناصر المقابلة في المصفوفات أو النطاقات المحددة. مفيدة جدًا لإجراء عمليات جمع شرطية معقدة.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">SUMPRODUCT(array1, [array2, ...])</code></li>
+<li>  <strong>مثال:</strong> <strong>حساب إجمالي المبيعات لمنتج معين:</strong></li>
+<li>لنفترض أن العمود A يحتوي على المنتجات، العمود B يحتوي على الكميات، والعمود C يحتوي على الأسعار.</li>
+<li><code class="inline-code">=SUMPRODUCT((A2:A10="المنتج أ") <em> B2:B10 </em> C2:C10)</code></li>
+<li>  <code class="inline-code">(A2:A10="المنتج أ")</code>: تُرجع مصفوفة من <code class="inline-code">TRUE</code> و <code class="inline-code">FALSE</code>. <code class="inline-code">TRUE</code> تُعامل كـ 1، و <code class="inline-code">FALSE</code> كـ 0.</li>
+<li>  تضرب هذه المصفوفة في الكميات والأسعار، ثم تجمع النتائج.</li>
+</ul>
+<h3 class="subsection-title">3.2 دالة AGGREGATE (التجميع المرن)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع قيمة مجمعة (مثل SUM, AVERAGE, COUNT, MAX, MIN) من نطاق أو مصفوفة، مع خيارات لتجاهل الصفوف المخفية، قيم الخطأ، أو الدوال الفرعية الأخرى.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">AGGREGATE(function_code, option_code, range, [k])</code></li>
+<li>  <code class="inline-code">function_code</code>: رقم يمثل الدالة التي تريد استخدامها (مثلاً 1 لـ AVERAGE، 9 لـ SUM).</li>
+<li>  <code class="inline-code">option_code</code>: رقم يمثل الخيارات (مثلاً 0 لتجاهل لا شيء، 1 لتجاهل الصفوف المخفية، 7 لتجاهل الصفوف المخفية وقيم الخطأ).</li>
+<li>  <code class="inline-code">range</code>: النطاق الذي تريد تجميعه.</li>
+<li>  <code class="inline-code">k</code>: (اختياري) لبعض الدوال مثل LARGE و SMALL.</li>
+<li>  <strong>مثال:</strong> <strong>حساب مجموع المبيعات مع تجاهل الصفوف المخفية والأخطاء:</strong></li>
+<li><code class="inline-code">=AGGREGATE(9, 7, B2:B100)</code></li>
+<li>  <code class="inline-code">9</code>: يمثل دالة SUM.</li>
+<li>  <code class="inline-code">7</code>: يتجاهل الصفوف المخفية وقيم الخطأ.</li>
+</ul>
+<h2 class="section-title" id="section-32"><span class="section-number">13.14</span>4. دوال متقدمة أخرى</h2>
+<h3 class="subsection-title">4.1 دالة IMPORTRANGE (استيراد نطاق من جدول بيانات آخر)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تستورد نطاقًا من الخلايا من جدول بيانات Google Sheets آخر.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">IMPORTRANGE(spreadsheet_url, range_string)</code></li>
+<li>  <code class="inline-code">spreadsheet_url</code>: عنوان URL لجدول البيانات الذي تريد الاستيراد منه (يجب أن يكون في علامات اقتباس).</li>
+<li>  <code class="inline-code">range_string</code>: سلسلة نصية تحدد النطاق المراد استيراده (مثلاً "Sheet1!A1:C10" أو "'My Sheet'!A:B").</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=IMPORTRANGE("https://docs.google.com/spreadsheets/d/1abc...xyz/edit", "Sheet1!A1:C10")</code></li>
+</ul>
+<p><strong>ملاحظة:</strong> عند استخدام <code class="inline-code">IMPORTRANGE</code> لأول مرة، ستحتاج إلى منح الإذن للوصول إلى جدول البيانات الآخر.</p>
+<h3 class="subsection-title">4.2 دالة GOOGLEFINANCE (بيانات مالية)</h3>
+
+<p>*   <strong>مثال:</strong></p>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تجلب معلومات مالية حالية أو تاريخية من Google Finance.</li>
+<li>  <code class="inline-code">=GOOGLEFINANCE("NASDAQ:GOOG", "price")</code>: تُرجع سعر سهم Google الحالي.</li>
+<li>  <code class="inline-code">=GOOGLEFINANCE("GOOG", "price", TODAY()-30, TODAY())</code>: تُرجع أسعار إغلاق سهم Google لآخر 30 يومًا.</li>
+</ul>
+<h2 class="section-title" id="section-40"><span class="section-number">13.17</span>5. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: إنشاء لوحة تحكم ديناميكية للمبيعات</strong></p>
+<p>لنفترض أن لديك بيانات مبيعات في <code class="inline-code">Sheet1</code> (العمود A: المنتج، B: المنطقة، C: الكمية، D: السعر). تريد إنشاء لوحة تحكم في <code class="inline-code">Sheet2</code> تعرض إجمالي المبيعات لكل منطقة، مع القدرة على تصفية حسب المنتج.</p>
+<ul class="content-list">
+<li>  <strong>في <code class="inline-code">Sheet2</code>، الخلية A1:</strong> قائمة منسدلة للمنتجات الفريدة (باستخدام <code class="inline-code">UNIQUE(Sheet1!A:A)</code> مع التحقق من صحة البيانات).</li>
+<li>  <strong>في <code class="inline-code">Sheet2</code>، الخلية B3 (لإجمالي المبيعات حسب المنطقة):</strong></li>
+<li><code class="inline-code">=QUERY(Sheet1!A:D, "SELECT B, SUM(C<em>D) WHERE A = '"&A1&"' GROUP BY B LABEL SUM(C</em>D) 'Total Sales'", 1)</code></li>
+<li>  هذه الصيغة تستخدم <code class="inline-code">QUERY</code> لتجميع المبيعات حسب المنطقة، وتصفية البيانات بناءً على المنتج المحدد في الخلية A1.</li>
+</ul>
+<p class="highlight-text"><strong>مثال 2: حساب متوسط درجات الطلاب الذين اجتازوا اختبارين</strong></p>
+<p>لنفترض أن لديك درجات الطلاب في <code class="inline-code">Sheet1</code> (العمود A: اسم الطالب، B: درجة الاختبار 1، C: درجة الاختبار 2). تريد حساب متوسط الدرجات للطلاب الذين حصلوا على 70 أو أكثر في كلا الاختبارين.</p>
+<ul class="content-list">
+<li>  <strong>الصيغة:</strong></li>
+<li><code class="inline-code">=AVERAGE(FILTER(Sheet1!B:C, Sheet1!B:B>=70, Sheet1!C:C>=70))</code></li>
+<li>  <code class="inline-code">FILTER</code> تستخرج صفوف الطلاب الذين اجتازوا كلا الاختبارين.</li>
+<li>  <code class="inline-code">AVERAGE</code> تحسب متوسط الدرجات من الأعمدة B و C لتلك الصفوف.</li>
+</ul>
+<p><strong>سؤال 1:</strong> ما هو الاختصار الذي يمكنك استخدامه لتحويل صيغة عادية إلى صيغة مصفوفة؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">Ctrl + Shift + Enter</code> (أو <code class="inline-code">Cmd + Shift + Enter</code> على Mac).</p>
+<p><strong>سؤال 2:</strong> إذا أردت تجميع البيانات حسب عمود معين وحساب متوسط عمود آخر، فما هي دالة الاستعلام التي ستستخدمها؟</p>
+<p><strong>الإجابة:</strong> دالة <code class="inline-code">QUERY</code> مع عبارة <code class="inline-code">GROUP BY</code> و دالة <code class="inline-code">AVG</code>، مثل: <code class="inline-code">"SELECT A, AVG(B) GROUP BY A"</code>.</p>
+<p><strong>سؤال 3:</strong> ما هي الدالة التي تسمح لك باستيراد البيانات من جدول بيانات Google Sheets آخر؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">IMPORTRANGE()</code>.</p>
+<p><strong>سؤال 4:</strong> كيف يمكنك استخدام <code class="inline-code">SUMPRODUCT</code> لحساب إجمالي قيمة المخزون لمنتج معين، إذا كان لديك عمود للكمية وعمود لسعر الوحدة؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">=SUMPRODUCT((Product_Column="Specific Product") <em> Quantity_Column </em> Unit_Price_Column)</code>.</p>
+<h2 class="section-title" id="section-55"><span class="section-number">13.18</span>6. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>فهم تدفق البيانات:</strong> عند استخدام الصيغ المتقدمة، خاصة تلك التي تدمج دوال متعددة، من المهم فهم كيفية تدفق البيانات عبر كل دالة. ابدأ بالدالة الداخلية واعمل للخارج.</li>
+<li>  <strong>استخدام الأعمدة المساعدة:</strong> في بعض الأحيان، قد يكون من الأسهل والأكثر وضوحًا تقسيم الصيغ المعقدة إلى خطوات أصغر باستخدام أعمدة مساعدة، ثم دمج النتائج في صيغة نهائية.</li>
+<li>  <strong>التعامل مع الأخطاء:</strong> الصيغ المتقدمة أكثر عرضة للأخطاء. استخدم <code class="inline-code">IFERROR</code> أو <code class="inline-code">IFNA</code> (لأخطاء <code class="inline-code">#N/A</code> فقط) للتعامل مع الأخطاء بأناقة.</li>
+<li>  <strong>أداء الصيغ:</strong> يمكن أن تكون الصيغ المتقدمة، خاصة دوال المصفوفات و <code class="inline-code">QUERY</code>، مكثفة للموارد في جداول البيانات الكبيرة جدًا. اختبر الأداء وقم بتحسين الصيغ إذا لزم الأمر.</li>
+<li>  <strong>تعلم لغة QUERY:</strong> استثمر الوقت في تعلم أساسيات Google Visualization API Query Language. إنها أداة قوية بشكل لا يصدق لتحليل البيانات.</li>
+<li>  <strong>المرونة:</strong> تذكر أن هذه الدوال تمنحك مرونة هائلة. لا تتردد في التجربة ودمج الدوال بطرق مختلفة لحل مشكلات بيانات فريدة.</li>
+<li>  <strong>الوثائق الرسمية:</strong> عند مواجهة صعوبة، ارجع دائمًا إلى الوثائق الرسمية لدوال Google Sheets للحصول على أحدث المعلومات والأمثلة.</li>
+</ul>
+<h2 class="section-title" id="section-57"><span class="section-number">13.19</span>7. ملخص المحور الثاني عشر</h2>
+<p>في هذا المحور، ارتقينا بمستوى مهاراتنا في Google Sheets من خلال استكشاف عالم الصيغ المتقدمة. تعلمنا كيفية استخدام دوال المصفوفات (<code class="inline-code">ARRAYFORMULA</code>) لإجراء عمليات على نطاقات كاملة من البيانات بكفاءة. تعمقنا في دالة <code class="inline-code">QUERY</code> القوية، التي تتيح لنا معالجة البيانات باستخدام لغة استعلام تشبه SQL، مما يوفر مرونة غير مسبوقة في التصفية، الترتيب، والتجميع. كما استعرضنا دوال تجميع متقدمة مثل <code class="inline-code">SUMPRODUCT</code> و <code class="inline-code">AGGREGATE</code>، ودوال استيراد البيانات مثل <code class="inline-code">IMPORTRANGE</code>، بالإضافة إلى دالة <code class="inline-code">GOOGLEFINANCE</code> لجلب البيانات المالية. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية بناء صيغ ديناميكية وفعالة يمكنها التعامل مع مجموعات بيانات معقدة، مما يفتح الباب أمام تحليلات أعمق وأتمتة أكثر قوة في Google Sheets.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-13"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-13').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-13" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-12.html" class="btn btn-secondary" style="text-decoration: none;">← دوال التاريخ والوقت</a>
+        <a href="lesson-14.html" class="btn btn-primary" style="text-decoration: none;">الأخطاء في Google Sheets →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. دوال المصفوفات (Array Formulas)</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. دالة QUERY (الاستعلام)</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. دوال التجميع المتقدمة (Advanced Aggregation Functions)</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. دوال متقدمة أخرى</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-6" class="toc-link">6. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-7" class="toc-link">7. ملخص المحور الثاني عشر</a></li>
+        <li class="toc-item"><a href="#simulator-13" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-13" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=AGGREGATE</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=AVERAGE</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=IMPORTRANGE</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=ARRAYFORMULA</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=SUMPRODUCT</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=GOOGLEFINANCE</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=A2</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=QUERY</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-13', { rows: 6, cols: 5 });
+    app.currentLesson = 13;
+    app.renderNavigation();
+  </script>
+</body>
+</html>

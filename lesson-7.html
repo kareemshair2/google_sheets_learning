@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوال العداد والإحصاء - Google Sheets Masterclass</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lesson-id="7">
+  <nav class="top-nav">
+    <a href="../index.html" class="nav-brand">
+      <div class="nav-logo">GS</div>
+      <div>
+        <div class="nav-title">Google Sheets Masterclass</div>
+        <div class="nav-subtitle">دوال العداد والإحصاء</div>
+      </div>
+    </a>
+    <div class="nav-center">
+      <div class="search-box">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-input" placeholder="البحث... (Ctrl+K)" id="searchBtn" readonly>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="progress-indicator">
+        <span id="progressPercent">0%</span>
+        <div class="progress-bar-mini"><div class="progress-fill-mini" id="progressBar" style="width: 0%"></div></div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="app-container">
+    <aside class="sidebar-left" id="sidebarLeft">
+      <div class="sidebar-header">
+        <div class="sidebar-title">محتوى الدورة</div>
+        <div class="sidebar-course">14 درس متكامل</div>
+      </div>
+      <div class="module-list" id="moduleList"></div>
+    </aside>
+
+    <main class="main-content">
+      <div class="lesson-meta-bar">
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          35 min
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          intermediate
+        </div>
+        <div class="lesson-meta-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          4 أسئلة
+        </div>
+      </div>
+
+      <h1 class="lesson-title">المحور السادس: دوال العداد والإحصاء في Google Sheets</h1>
+<h2 class="section-title" id="section-1"><span class="section-number">7.1</span>مقدمة</h2>
+<p>تُعد دوال العداد والإحصاء أدوات لا غنى عنها في Google Sheets لتحليل مجموعات البيانات الكبيرة واستخلاص معلومات قيمة منها. سواء كنت بحاجة إلى عد الخلايا التي تستوفي شروطًا معينة، أو حساب التكرارات، أو فهم التوزيع الإحصائي لبياناتك، فإن هذه الدوال توفر لك المرونة والقوة اللازمة. في هذا المحور، سنتناول مجموعة من دوال العداد والإحصاء الشائعة، مع التركيز على كيفية استخدامها لتحليل البيانات بفعالية.</p>
+<h2 class="section-title" id="section-3"><span class="section-number">7.2</span>1. دوال العد (Counting Functions)</h2>
+<p>تستخدم دوال العد لحساب عدد الخلايا التي تستوفي معايير معينة.</p>
+<h3 class="subsection-title">1.1 دالة COUNT (العد الرقمي)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تعد عدد الخلايا التي تحتوي على قيم رقمية في نطاق معين.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">COUNT(value1, [value2, ...])</code></li>
+<li>  <strong>ملاحظة:</strong> تتجاهل الخلايا الفارغة أو التي تحتوي على نصوص أو قيم منطقية.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=COUNT(A1:A10)</code> تعد الخلايا التي تحتوي على أرقام في النطاق A1:A10.</li>
+</ul>
+<h3 class="subsection-title">1.2 دالة COUNTA (العد غير الفارغ)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تعد عدد الخلايا غير الفارغة في نطاق معين، بغض النظر عن نوع البيانات (أرقام، نصوص، قيم منطقية، أخطاء).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">COUNTA(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=COUNTA(B1:B10)</code> تعد جميع الخلايا غير الفارغة في النطاق B1:B10.</li>
+</ul>
+<h3 class="subsection-title">1.3 دالة COUNTBLANK (العد الفارغ)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تعد عدد الخلايا الفارغة في نطاق معين.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">COUNTBLANK(range)</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=COUNTBLANK(C1:C10)</code> تعد الخلايا الفارغة في النطاق C1:C10.</li>
+</ul>
+<h3 class="subsection-title">1.4 دالة COUNTIF (العد بشرط واحد)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تعد عدد الخلايا في نطاق تستوفي شرطًا واحدًا محددًا.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">COUNTIF(range, criterion)</code></li>
+<li>  <code class="inline-code">range</code>: النطاق الذي سيتم تقييمه.</li>
+<li>  <code class="inline-code">criterion</code>: الشرط الذي يجب أن تستوفيه الخلايا (يمكن أن يكون رقمًا، نصًا، تعبيرًا منطقيًا، أو مرجع خلية).</li>
+<li>  <strong>أمثلة:</strong></li>
+<li>  `=COUNTIF(D1:D10,</li>
+<li>"Apple")`: تعد الخلايا في النطاق D1:D10 التي تحتوي على النص "Apple".</li>
+<li>  <code class="inline-code">=COUNTIF(E1:E10, ">50")</code>: تعد الخلايا في النطاق E1:E10 التي تكون قيمتها أكبر من 50.</li>
+</ul>
+<h3 class="subsection-title">1.5 دالة COUNTIFS (العد بشروط متعددة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تعد عدد الخلايا في نطاق تستوفي شروطًا متعددة.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">COUNTIFS(criteria_range1, criterion1, [criteria_range2, criterion2, ...])</code></li>
+<li>  <code class="inline-code">criteria_range1</code>: النطاق الأول الذي سيتم تقييمه.</li>
+<li>  <code class="inline-code">criterion1</code>: الشرط الأول الذي يجب أن تستوفيه الخلايا.</li>
+<li>  <code class="inline-code">criteria_range2, criterion2, ...</code>: (اختياري) نطاقات وشروط إضافية.</li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=COUNTIFS(F1:F10, ">100", G1:G10, "Completed")</code>: تعد الخلايا حيث تكون القيمة في F1:F10 أكبر من 100، والنص في G1:G10 هو "Completed".</li>
+</ul>
+<h2 class="section-title" id="section-15"><span class="section-number">7.8</span>2. دوال الإحصاء (Statistical Functions)</h2>
+<p>تستخدم دوال الإحصاء لتحليل البيانات وتوفير مقاييس وصفية.</p>
+<h3 class="subsection-title">2.1 دالة AVERAGE (المتوسط)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحسب متوسط (المعدل الحسابي) مجموعة من الأرقام.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">AVERAGE(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=AVERAGE(A1:A10)</code>: يحسب متوسط الأرقام في النطاق A1:A10.</li>
+</ul>
+<h3 class="subsection-title">2.2 دالة MEDIAN (الوسيط)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع القيمة الوسيطة (التي تتوسط مجموعة الأرقام بعد ترتيبها) في مجموعة بيانات.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">MEDIAN(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=MEDIAN(B1:B10)</code>: تُرجع القيمة الوسيطة في النطاق B1:B10.</li>
+</ul>
+<h3 class="subsection-title">2.3 دالة MODE (المنوال)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تُرجع القيمة الأكثر تكرارًا (المنوال) في مجموعة بيانات.</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">MODE(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=MODE(C1:C10)</code>: تُرجع القيمة الأكثر تكرارًا في النطاق C1:C10.</li>
+</ul>
+<h3 class="subsection-title">2.4 دالة STDEV (الانحراف المعياري للعينة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحسب الانحراف المعياري بناءً على عينة من السكان (تتجاهل القيم المنطقية والنصوص).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">STDEV(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=STDEV(D1:D10)</code>: تحسب الانحراف المعياري للقيم في النطاق D1:D10.</li>
+</ul>
+<h3 class="subsection-title">2.5 دالة STDEVP (الانحراف المعياري للسكان)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحسب الانحراف المعياري بناءً على السكان بأكمله (تتجاهل القيم المنطقية والنصوص).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">STDEVP(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=STDEVP(E1:E10)</code>: تحسب الانحراف المعياري للسكان للقيم في النطاق E1:E10.</li>
+</ul>
+<h3 class="subsection-title">2.6 دالة VAR (التباين للعينة)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحسب التباين بناءً على عينة من السكان (تتجاهل القيم المنطقية والنصوص).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">VAR(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=VAR(F1:F10)</code>: تحسب التباين للقيم في النطاق F1:F10.</li>
+</ul>
+<h3 class="subsection-title">2.7 دالة VARP (التباين للسكان)</h3>
+<ul class="content-list">
+<li>  <strong>الوصف:</strong> تحسب التباين بناءً على السكان بأكمله (تتجاهل القيم المنطقية والنصوص).</li>
+<li>  <strong>بناء الجملة:</strong> <code class="inline-code">VARP(value1, [value2, ...])</code></li>
+<li>  <strong>مثال:</strong> <code class="inline-code">=VARP(G1:G10)</code>: تحسب التباين للسكان للقيم في النطاق G1:G10.</li>
+</ul>
+<h3 class="subsection-title">2.8 دالة LARGE (القيمة الكبرى N) ودالة SMALL (القيمة الصغرى N)</h3>
+<ul class="content-list">
+<li>  <strong><code class="inline-code">LARGE(data, n)</code>:</strong> تُرجع القيمة الكبرى رقم <code class="inline-code">n</code> من مجموعة بيانات. على سبيل المثال، <code class="inline-code">LARGE(A1:A10, 1)</code> تُرجع أكبر قيمة، و <code class="inline-code">LARGE(A1:A10, 2)</code> تُرجع ثاني أكبر قيمة.</li>
+<li>  <strong><code class="inline-code">SMALL(data, n)</code>:</strong> تُرجع القيمة الصغرى رقم <code class="inline-code">n</code> من مجموعة بيانات. على سبيل المثال، <code class="inline-code">SMALL(A1:A10, 1)</code> تُرجع أصغر قيمة، و <code class="inline-code">SMALL(A1:A10, 2)</code> تُرجع ثاني أصغر قيمة.</li>
+</ul>
+<h2 class="section-title" id="section-33"><span class="section-number">7.17</span>3. أمثلة وأسئلة</h2>
+<p class="highlight-text"><strong>مثال 1: تحليل بيانات المبيعات</strong></p>
+<p>لنفترض أن لديك جدول بيانات للمبيعات يحتوي على:</p>
+<ul class="content-list">
+<li>  العمود A: اسم المنتج</li>
+<li>  العمود B: الكمية المباعة</li>
+<li>  العمود C: المنطقة</li>
+<li>  العمود D: حالة الطلب (مثلاً "تم التسليم", "قيد المعالجة")</li>
+</ul>
+<ol class="content-list">
+<li> <strong>كم عدد المنتجات التي تم بيعها (الخلايا غير الفارغة في عمود الكمية)؟</strong></li>
+<li><code class="inline-code">=COUNTA(B2:B100)</code></li>
+<li> <strong>كم عدد الطلبات التي تم تسليمها؟</strong></li>
+<li><code class="inline-code">=COUNTIF(D2:D100, "تم التسليم")</code></li>
+<li> <strong>كم عدد المنتجات التي تم بيعها في منطقة "الشمال" وكانت حالتها "تم التسليم"؟</strong></li>
+<li><code class="inline-code">=COUNTIFS(C2:C100, "الشمال", D2:D100, "تم التسليم")</code></li>
+<li>4.  <strong>ما هو متوسط الكمية المباعة؟</strong></li>
+<li><code class="inline-code">=AVERAGE(B2:B100)</code></li>
+<li>5.  <strong>ما هي ثاني أكبر كمية مباعة؟</strong></li>
+<li><code class="inline-code">=LARGE(B2:B100, 2)</code></li>
+</ol>
+<p><strong>سؤال 1:</strong> ما هي الدالة التي تستخدمها لعد الخلايا التي تحتوي على أرقام فقط؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">COUNT</code>.</p>
+<p><strong>سؤال 2:</strong> إذا أردت عد عدد الخلايا غير الفارغة في نطاق <code class="inline-code">A1:A20</code>، فما هي الدالة التي ستستخدمها؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">COUNTA(A1:A20)</code>.</p>
+<p><strong>سؤال 3:</strong> كيف يمكنك عد عدد الطلاب الذين حصلوا على درجة أعلى من 90 في عمود الدرجات <code class="inline-code">F2:F50</code>؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">=COUNTIF(F2:F50, ">90")</code>.</p>
+<p><strong>سؤال 4:</strong> ما الفرق بين <code class="inline-code">STDEV</code> و <code class="inline-code">STDEVP</code>؟</p>
+<p><strong>الإجابة:</strong> <code class="inline-code">STDEV</code> تحسب الانحراف المعياري بناءً على <strong>عينة</strong> من السكان، بينما <code class="inline-code">STDEVP</code> تحسب الانحراف المعياري بناءً على <strong>السكان بأكمله</strong>. يعتمد الاختيار بينهما على ما إذا كانت بياناتك تمثل عينة أو كل السكان.</p>
+<h2 class="section-title" id="section-46"><span class="section-number">7.18</span>4. ملاحظات احترافية</h2>
+<ul class="content-list">
+<li>  <strong>فهم البيانات:</strong> قبل استخدام أي دالة إحصائية، تأكد من فهمك لطبيعة بياناتك وما إذا كانت تمثل عينة أم كل السكان. هذا سيساعدك على اختيار الدالة الصحيحة (مثل <code class="inline-code">STDEV</code> مقابل <code class="inline-code">STDEVP</code>).</li>
+<li>  <strong>التعامل مع الخلايا الفارغة والنصوص:</strong> تذكر أن بعض دوال العد والإحصاء تتجاهل الخلايا الفارغة أو التي تحتوي على نصوص. كن على دراية بهذا السلوك عند تحليل بياناتك.</li>
+<li>  <strong>استخدام المعايير بذكاء:</strong> عند استخدام <code class="inline-code">COUNTIF</code> و <code class="inline-code">COUNTIFS</code>، يمكنك استخدام عوامل التشغيل (مثل <code class="inline-code">></code>, <code class="inline-code"><</code>, <code class="inline-code">>=</code>, <code class="inline-code"><=</code>, <code class="inline-code"><></code>) وعلامات البدل (<code class="inline-code">*</code> للنصوص المتعددة، <code class="inline-code">?</code> لحرف واحد) لجعل معاييرك أكثر مرونة وقوة.</li>
+<li>  <strong>تجنب الأخطاء:</strong> تأكد من أن النطاقات التي تحددها للدوال صحيحة. الأخطاء الشائعة تشمل تحديد نطاق خاطئ أو نسيان علامات الاقتباس حول المعايير النصية.</li>
+<li>  <strong>الجمع بين الدوال:</strong> يمكنك دمج دوال العداد والإحصاء مع دوال أخرى (مثل دوال البحث أو المنطق) لإجراء تحليلات أكثر تعقيدًا واستخلاص رؤى أعمق.</li>
+<li>  <strong>التحليل الوصفي:</strong> هذه الدوال هي أساس التحليل الوصفي للبيانات، حيث تساعدك على فهم الخصائص الأساسية لمجموعة بياناتك قبل الانتقال إلى تحليلات أكثر تقدمًا.</li>
+</ul>
+<h2 class="section-title" id="section-48"><span class="section-number">7.19</span>5. ملخص المحور السادس</h2>
+<p>في هذا المحور، استكشفنا مجموعة واسعة من دوال العداد والإحصاء في Google Sheets. تعلمنا كيفية استخدام دوال العد مثل <code class="inline-code">COUNT</code>, <code class="inline-code">COUNTA</code>, <code class="inline-code">COUNTBLANK</code>, <code class="inline-code">COUNTIF</code>, و <code class="inline-code">COUNTIFS</code> لحساب الخلايا بناءً على شروط مختلفة. كما تعمقنا في دوال الإحصاء مثل <code class="inline-code">AVERAGE</code>, <code class="inline-code">MEDIAN</code>, <code class="inline-code">MODE</code>, <code class="inline-code">STDEV</code>, <code class="inline-code">STDEVP</code>, <code class="inline-code">VAR</code>, <code class="inline-code">VARP</code>, <code class="inline-code">LARGE</code>, و <code class="inline-code">SMALL</code> لفهم الخصائص الإحصائية لبياناتنا. من خلال الأمثلة والأسئلة، اكتسبنا فهمًا عمليًا لكيفية تطبيق هذه الدوال لتحليل البيانات بفعالية، استخلاص معلومات قيمة، واتخاذ قرارات مستنيرة. إتقان هذه الدوال سيعزز قدرتك على التعامل مع البيانات الكبيرة والمعقدة في Google Sheets.</p>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">💻</span>محاكي Google Sheets</h2>
+        <p style="margin-bottom: 16px; color: var(--text-secondary);">تدرب على الصيغ مباشرة في هذا المحاكي التفاعلي:</p>
+        <div id="simulator-7"></div>
+        <div style="margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('budget')">مثال الميزانية</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('grades')">مثال الدرجات</button>
+          <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;" onclick="simulator.loadExample('inventory')">مثال المخزون</button>
+        </div>
+      </div>
+
+      <div style="margin: 48px 0;">
+        <h2 class="section-title"><span class="section-number">📝</span>اختبر معرفتك</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('quiz-lesson-7').classList.remove('hidden'); quiz.init(); this.style.display='none';">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          بدء الاختبار
+        </button>
+        <div id="quiz-lesson-7" class="hidden"></div>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; margin: 48px 0; padding-top: 32px; border-top: 1px solid var(--border-color);">
+        <a href="lesson-6.html" class="btn btn-secondary" style="text-decoration: none;">← مشاريع عملية</a>
+        <a href="lesson-8.html" class="btn btn-primary" style="text-decoration: none;">دوال النصوص →</a>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="toc-title">فهرس المحتوى</div>
+      <ul class="toc-list">
+        <li class="toc-item"><a href="#section-0" class="toc-link">مقدمة</a></li><li class="toc-item"><a href="#section-1" class="toc-link">1. دوال العد (Counting Functions)</a></li><li class="toc-item"><a href="#section-2" class="toc-link">2. دوال الإحصاء (Statistical Functions)</a></li><li class="toc-item"><a href="#section-3" class="toc-link">3. أمثلة وأسئلة</a></li><li class="toc-item"><a href="#section-4" class="toc-link">4. ملاحظات احترافية</a></li><li class="toc-item"><a href="#section-5" class="toc-link">5. ملخص المحور السادس</a></li>
+        <li class="toc-item"><a href="#simulator-7" class="toc-link">المحاكي</a></li>
+        <li class="toc-item"><a href="#quiz-lesson-7" class="toc-link">الاختبار</a></li>
+      </ul>
+      <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+        <div class="toc-title">الدوال في هذا الدرس</div>
+        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+          <a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=COUNT</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=VARP</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=STDEV</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=MEDIAN</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=AVERAGE</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=COUNTBLANK</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=COUNTIFS</a><a href="#" style="font-size: 0.8rem; padding: 4px 10px; background: var(--code-bg); border-radius: 4px; color: var(--accent-red); text-decoration: none; font-family: var(--font-mono); direction: ltr; display: inline-block;">=MODE</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-secondary);"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" class="search-modal-input" placeholder="ابحث في الدروس والصيغ..." id="searchInput" autocomplete="off">
+        <kbd style="padding: 4px 8px; background: var(--bg-secondary); border-radius: 4px; font-size: 0.75rem; color: var(--text-secondary); border: 1px solid var(--border-color);">ESC</kbd>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="../assets/app.js"></script>
+  <script src="../assets/search.js"></script>
+  <script src="../assets/quiz.js"></script>
+  <script src="../assets/simulator.js"></script>
+  <script src="../assets/tracker.js"></script>
+  <script>
+    initSimulator('simulator-7', { rows: 6, cols: 5 });
+    app.currentLesson = 7;
+    app.renderNavigation();
+  </script>
+</body>
+</html>
